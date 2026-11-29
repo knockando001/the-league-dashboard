@@ -1,59 +1,9 @@
 {
-  "generatedAt": "2026-11-28T23:36:36.823667+00:00",
+  "generatedAt": "2026-11-29T06:17:43.682110+00:00",
   "season": 2026,
   "week": 12,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873079",
-      "name": "GB @ LAR",
-      "kickoff": "2026-11-26T01:00Z",
-      "home": "LAR",
-      "away": "GB",
-      "homeScore": 26,
-      "awayScore": 13,
-      "final": true
-    },
-    {
-      "espnId": "401873081",
-      "name": "CHI @ DET",
-      "kickoff": "2026-11-26T18:00Z",
-      "home": "DET",
-      "away": "CHI",
-      "homeScore": 35,
-      "awayScore": 39,
-      "final": true
-    },
-    {
-      "espnId": "401873080",
-      "name": "PHI @ DAL",
-      "kickoff": "2026-11-26T21:30Z",
-      "home": "DAL",
-      "away": "PHI",
-      "homeScore": 38,
-      "awayScore": 39,
-      "final": true
-    },
-    {
-      "espnId": "401873082",
-      "name": "KC @ BUF",
-      "kickoff": "2026-11-27T01:20Z",
-      "home": "BUF",
-      "away": "KC",
-      "homeScore": 13,
-      "awayScore": 10,
-      "final": true
-    },
-    {
-      "espnId": "401873083",
-      "name": "DEN @ PIT",
-      "kickoff": "2026-11-27T20:00Z",
-      "home": "PIT",
-      "away": "DEN",
-      "homeScore": 27,
-      "awayScore": 5,
-      "final": true
-    },
     {
       "espnId": "401873087",
       "name": "NO @ CIN",
@@ -153,6 +103,56 @@
       "homeScore": 0,
       "awayScore": 0,
       "final": false
+    },
+    {
+      "espnId": "401873079",
+      "name": "GB @ LAR",
+      "kickoff": "2026-11-26T01:00Z",
+      "home": "LAR",
+      "away": "GB",
+      "homeScore": 26,
+      "awayScore": 13,
+      "final": true
+    },
+    {
+      "espnId": "401873081",
+      "name": "CHI @ DET",
+      "kickoff": "2026-11-26T18:00Z",
+      "home": "DET",
+      "away": "CHI",
+      "homeScore": 35,
+      "awayScore": 39,
+      "final": true
+    },
+    {
+      "espnId": "401873080",
+      "name": "PHI @ DAL",
+      "kickoff": "2026-11-26T21:30Z",
+      "home": "DAL",
+      "away": "PHI",
+      "homeScore": 38,
+      "awayScore": 39,
+      "final": true
+    },
+    {
+      "espnId": "401873082",
+      "name": "KC @ BUF",
+      "kickoff": "2026-11-27T01:20Z",
+      "home": "BUF",
+      "away": "KC",
+      "homeScore": 13,
+      "awayScore": 10,
+      "final": true
+    },
+    {
+      "espnId": "401873083",
+      "name": "DEN @ PIT",
+      "kickoff": "2026-11-27T20:00Z",
+      "home": "PIT",
+      "away": "DEN",
+      "homeScore": 27,
+      "awayScore": 5,
+      "final": true
     },
     {
       "espnId": "401873094",
