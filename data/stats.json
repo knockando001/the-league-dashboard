@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T06:17:43.767288+00:00",
+ "generatedAt": "2026-11-29T16:48:02.741606+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 12,
@@ -10101,6 +10101,30 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1432806201833328640",
+    "week": 12,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1795970128070,
+    "rosterIds": [
+     3
+    ],
+    "adds": [
+     {
+      "playerId": "5947",
+      "name": "Jakobi Meyers",
+      "position": "WR",
+      "rosterId": 3,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1431646636676747264",
     "week": 12,
     "type": "waiver",
@@ -10261,7 +10285,7 @@
       "position": "TE",
       "rosterId": 3,
       "startedPoints": 5.5,
-      "starts": 1,
+      "starts": 2,
       "weekPoints": 5.5
      }
     ],
@@ -16066,7 +16090,7 @@
    "3": {
     "waiverClaims": 14,
     "waiverWins": 9,
-    "freeAgents": 21,
+    "freeAgents": 22,
     "trades": 0,
     "pickupPoints": 369.94
    },

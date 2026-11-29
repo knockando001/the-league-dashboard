@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:17:42.955948+00:00",
+  "generatedAt": "2026-11-29T16:48:02.321913+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "in_season",
@@ -225,21 +225,20 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "sport": "nfl",
     "shard": 125,
-    "last_message_id": "1431951879092342784",
+    "sport": "nfl",
+    "last_message_id": "1432806201946554369",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1795766441657,
+    "last_message_time": 1795970128097,
     "last_pinned_message_id": "1398407155169656845",
-    "last_read_id": null,
     "draft_id": "1397593466170523648",
+    "last_read_id": null,
     "previous_league_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -260,6 +259,7 @@
     ],
     "bracket_id": null,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
@@ -541,6 +541,7 @@
         "5844",
         "5850",
         "5872",
+        "5947",
         "6801",
         "6804",
         "7042",
@@ -554,8 +555,8 @@
         "8138",
         "7588",
         "10229",
-        "6801",
-        "11604",
+        "5947",
+        "5844",
         "11584",
         "7042",
         "LAC"
@@ -9719,11 +9720,11 @@
             "points": 1.9
           },
           {
-            "playerId": "6801",
+            "playerId": "5947",
             "points": 0.0
           },
           {
-            "playerId": "11604",
+            "playerId": "5844",
             "points": 0.0
           },
           {
@@ -9741,6 +9742,10 @@
         ],
         "bench": [
           {
+            "playerId": "11604",
+            "points": 0.0
+          },
+          {
             "playerId": "12490",
             "points": 0.0
           },
@@ -9753,15 +9758,15 @@
             "points": 1.6
           },
           {
-            "playerId": "5844",
-            "points": 0.0
-          },
-          {
             "playerId": "5850",
             "points": 0.0
           },
           {
             "playerId": "5872",
+            "points": 0.0
+          },
+          {
+            "playerId": "6801",
             "points": 0.0
           },
           {
@@ -9779,6 +9784,7 @@
           "5844": 0.0,
           "5850": 0.0,
           "5872": 0.0,
+          "5947": 0.0,
           "6801": 0.0,
           "6804": 6.62,
           "7042": 11.0,
@@ -15777,6 +15783,30 @@
       {
         "week": 12,
         "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1795970128070,
+        "settings": null,
+        "leg": 12,
+        "draft_picks": [],
+        "creator": "1395937838859579392",
+        "transaction_id": "1432806201833328640",
+        "adds": {
+          "5947": 3
+        },
+        "drops": null,
+        "consenter_ids": [
+          3
+        ],
+        "roster_ids": [
+          3
+        ],
+        "status_updated": 1795970128070,
+        "waiver_budget": []
+      },
+      {
+        "week": 12,
+        "status": "complete",
         "type": "waiver",
         "metadata": {
           "notes": "Your waiver claim was processed successfully!"
@@ -15792,12 +15822,12 @@
         "adds": {
           "8408": 4
         },
-        "consenter_ids": [
-          4
-        ],
         "drops": {
           "11564": 4
         },
+        "consenter_ids": [
+          4
+        ],
         "roster_ids": [
           4
         ],
@@ -15822,12 +15852,12 @@
         "adds": {
           "TB": 1
         },
-        "consenter_ids": [
-          1
-        ],
         "drops": {
           "HOU": 1
         },
+        "consenter_ids": [
+          1
+        ],
         "roster_ids": [
           1
         ],
@@ -15848,12 +15878,12 @@
         "adds": {
           "LAC": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "TB": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -15874,12 +15904,12 @@
         "adds": {
           "9753": 6
         },
-        "consenter_ids": [
-          6
-        ],
         "drops": {
           "8408": 6
         },
+        "consenter_ids": [
+          6
+        ],
         "roster_ids": [
           6
         ],
