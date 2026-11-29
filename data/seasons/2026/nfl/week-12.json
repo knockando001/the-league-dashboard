@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:14:03.864522+00:00",
+  "generatedAt": "2026-11-29T23:47:36.268254+00:00",
   "season": 2026,
   "week": 12,
   "complete": false,
@@ -11,7 +11,7 @@
       "home": "LAC",
       "away": "NE",
       "homeScore": 10,
-      "awayScore": 28,
+      "awayScore": 35,
       "final": false
     },
     {
@@ -21,7 +21,7 @@
       "home": "ARI",
       "away": "WAS",
       "homeScore": 7,
-      "awayScore": 7,
+      "awayScore": 17,
       "final": false
     },
     {
@@ -30,7 +30,7 @@
       "kickoff": "2026-11-29T21:25Z",
       "home": "SF",
       "away": "SEA",
-      "homeScore": 3,
+      "homeScore": 10,
       "awayScore": 17,
       "final": false
     },

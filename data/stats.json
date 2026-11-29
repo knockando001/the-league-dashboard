@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T23:14:03.965382+00:00",
+ "generatedAt": "2026-11-29T23:47:36.405867+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 12,
@@ -9430,18 +9430,18 @@
      "teams": [
       {
        "rosterId": 2,
-       "points": 85.18,
-       "optimal": 135.68,
-       "coach": 0.6278,
-       "benchPoints": 93.66,
+       "points": 91.98,
+       "optimal": 148.08,
+       "coach": 0.6212,
+       "benchPoints": 99.46,
        "timeline": [
         3.9,
         3.9,
         11.1,
         75.88,
-        85.18,
-        85.18,
-        85.18
+        91.98,
+        91.98,
+        91.98
        ],
        "topStarters": [
         {
@@ -9457,24 +9457,24 @@
          "points": 18.0
         },
         {
-         "playerId": "8112",
-         "name": "Drake London",
-         "position": "WR",
-         "points": 10.8
+         "playerId": "12533",
+         "name": "Jacory Croskey-Merritt",
+         "position": "RB",
+         "points": 13.7
         }
        ],
        "topBench": [
+        {
+         "playerId": "7611",
+         "name": "Rhamondre Stevenson",
+         "position": "RB",
+         "points": 35.8
+        },
         {
          "playerId": "PIT",
          "name": "Pittsburgh Steelers",
          "position": "DEF",
          "points": 33.24
-        },
-        {
-         "playerId": "7611",
-         "name": "Rhamondre Stevenson",
-         "position": "RB",
-         "points": 30.0
         }
        ]
       },
@@ -9483,7 +9483,7 @@
        "points": 69.74,
        "optimal": 89.04,
        "coach": 0.7832,
-       "benchPoints": 27.82,
+       "benchPoints": 32.9,
        "timeline": [
         0.0,
         31.24,
@@ -9531,8 +9531,8 @@
      ],
      "winner": null,
      "leader": 2,
-     "margin": 15.44,
-     "total": 154.92
+     "margin": 22.24,
+     "total": 161.72
     },
     {
      "matchupId": 2,
@@ -9589,31 +9589,31 @@
       },
       {
        "rosterId": 4,
-       "points": 69.7,
-       "optimal": 94.48,
-       "coach": 0.7377,
-       "benchPoints": 51.78,
+       "points": 72.8,
+       "optimal": 97.38,
+       "coach": 0.7476,
+       "benchPoints": 53.78,
        "timeline": [
         0.0,
         12.5,
         24.9,
         48.2,
-        69.7,
-        69.7,
-        69.7
+        72.8,
+        72.8,
+        72.8
        ],
        "topStarters": [
+        {
+         "playerId": "9488",
+         "name": "Jaxon Smith-Njigba",
+         "position": "WR",
+         "points": 19.8
+        },
         {
          "playerId": "9997",
          "name": "Zay Flowers",
          "position": "WR",
          "points": 17.0
-        },
-        {
-         "playerId": "9488",
-         "name": "Jaxon Smith-Njigba",
-         "position": "WR",
-         "points": 16.9
         },
         {
          "playerId": "2020",
@@ -9640,26 +9640,26 @@
      ],
      "winner": null,
      "leader": 8,
-     "margin": 16.76,
-     "total": 156.16
+     "margin": 13.66,
+     "total": 159.26
     },
     {
      "matchupId": 3,
      "teams": [
       {
        "rosterId": 5,
-       "points": 82.54,
-       "optimal": 91.24,
-       "coach": 0.9046,
+       "points": 82.84,
+       "optimal": 91.54,
+       "coach": 0.905,
        "benchPoints": 29.26,
        "timeline": [
         0.0,
         11.54,
         21.14,
         64.94,
-        82.54,
-        82.54,
-        82.54
+        82.84,
+        82.84,
+        82.84
        ],
        "topStarters": [
         {
@@ -9672,7 +9672,7 @@
          "playerId": "12507",
          "name": "Omarion Hampton",
          "position": "RB",
-         "points": 17.6
+         "points": 17.9
         },
         {
          "playerId": "8144",
@@ -9701,7 +9701,7 @@
        "points": 80.02,
        "optimal": 107.82,
        "coach": 0.7422,
-       "benchPoints": 45.04,
+       "benchPoints": 46.74,
        "timeline": [
         0.0,
         11.6,
@@ -9749,26 +9749,26 @@
      ],
      "winner": null,
      "leader": 5,
-     "margin": 2.52,
-     "total": 162.56
+     "margin": 2.82,
+     "total": 162.86
     },
     {
      "matchupId": 4,
      "teams": [
       {
        "rosterId": 1,
-       "points": 147.3,
-       "optimal": 163.7,
-       "coach": 0.8998,
-       "benchPoints": 21.3,
+       "points": 158.8,
+       "optimal": 166.8,
+       "coach": 0.952,
+       "benchPoints": 23.3,
        "timeline": [
         39.0,
         122.1,
         122.1,
         147.3,
-        147.3,
-        147.3,
-        147.3
+        158.8,
+        158.8,
+        158.8
        ],
        "topStarters": [
         {
@@ -9801,24 +9801,24 @@
          "playerId": "SF",
          "name": "San Francisco 49ers",
          "position": "DEF",
-         "points": 6.0
+         "points": 8.0
         }
        ]
       },
       {
        "rosterId": 3,
-       "points": 92.62,
-       "optimal": 108.32,
-       "coach": 0.8551,
-       "benchPoints": 19.2,
+       "points": 90.62,
+       "optimal": 111.72,
+       "coach": 0.8111,
+       "benchPoints": 24.6,
        "timeline": [
         6.62,
         68.32,
         68.32,
         87.62,
-        92.62,
-        92.62,
-        92.62
+        90.62,
+        90.62,
+        90.62
        ],
        "topStarters": [
         {
@@ -9851,38 +9851,38 @@
          "playerId": "5872",
          "name": "Deebo Samuel Sr.",
          "position": "WR",
-         "points": 2.7
+         "points": 8.1
         }
        ]
       }
      ],
      "winner": null,
      "leader": 1,
-     "margin": 54.68,
-     "total": 239.92
+     "margin": 68.18,
+     "total": 249.42
     }
    ],
    "awards": {
     "topScore": {
      "rosterId": 1,
      "team": "Zamek Pancerne Dziki",
-     "points": 147.3
+     "points": 158.8
     },
     "lowScore": {
-     "rosterId": 4,
-     "team": "Gdynia Moustache Admirers",
-     "points": 69.7
+     "rosterId": 7,
+     "team": "Potega Wesiory",
+     "points": 69.74
     },
     "bestCoach": {
-     "rosterId": 5,
-     "team": "DonTeam Kielce",
-     "coach": 0.9046
+     "rosterId": 1,
+     "team": "Zamek Pancerne Dziki",
+     "coach": 0.952
     },
     "mostLeftOnBench": {
      "rosterId": 2,
      "team": "Vegablanca Boars",
-     "left": 50.5,
-     "coach": 0.6278
+     "left": 56.1,
+     "coach": 0.6212
     },
     "playerOfWeek": {
      "playerId": "9221",
@@ -9893,10 +9893,10 @@
      "team": "Zamek Pancerne Dziki"
     },
     "benchOfWeek": {
-     "playerId": "PIT",
-     "name": "Pittsburgh Steelers",
-     "position": "DEF",
-     "points": 33.24,
+     "playerId": "7611",
+     "name": "Rhamondre Stevenson",
+     "position": "RB",
+     "points": 35.8,
      "rosterId": 2,
      "team": "Vegablanca Boars"
     },
@@ -9959,18 +9959,18 @@
      0
     ],
     "2": [
-     4,
-     3,
-     0
-    ],
-    "3": [
      6,
      1,
      0
     ],
+    "3": [
+     5,
+     2,
+     0
+    ],
     "4": [
-     0,
-     7,
+     1,
+     6,
      0
     ],
     "5": [
@@ -9984,13 +9984,13 @@
      0
     ],
     "7": [
-     1,
-     6,
+     0,
+     7,
      0
     ],
     "8": [
-     5,
-     2,
+     4,
+     3,
      0
     ]
    }
@@ -10249,9 +10249,9 @@
       "name": "Los Angeles Chargers",
       "position": "DEF",
       "rosterId": 3,
-      "startedPoints": 5.0,
+      "startedPoints": 3.0,
       "starts": 1,
-      "weekPoints": 5.0
+      "weekPoints": 3.0
      }
     ],
     "drops": [
@@ -16140,7 +16140,7 @@
     "waiverWins": 9,
     "freeAgents": 22,
     "trades": 0,
-    "pickupPoints": 394.24
+    "pickupPoints": 392.24
    },
    "2": {
     "waiverClaims": 34,
