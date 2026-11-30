@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:22:07.554668+00:00",
+  "generatedAt": "2026-11-30T06:57:22.603733+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "in_season",
@@ -71,8 +71,8 @@
       "daily_waivers_last_ran": 8
     },
     "avatar": "8da7991069e3a7217718ff56366005c6",
-    "company_id": null,
     "league_id": "1397593463293239296",
+    "company_id": null,
     "shard": 125,
     "season": "2026",
     "season_type": "regular",

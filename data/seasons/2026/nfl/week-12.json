@@ -1,17 +1,67 @@
 {
-  "generatedAt": "2026-11-30T04:22:07.922304+00:00",
+  "generatedAt": "2026-11-30T06:57:23.267293+00:00",
   "season": 2026,
   "week": 12,
   "complete": false,
   "games": [
     {
-      "espnId": "401873086",
-      "name": "LV @ CLE",
-      "kickoff": "2026-11-30T01:20Z",
-      "home": "CLE",
-      "away": "LV",
+      "espnId": "401873094",
+      "name": "CAR @ TB",
+      "kickoff": "2026-12-01T01:15Z",
+      "home": "TB",
+      "away": "CAR",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873079",
+      "name": "GB @ LAR",
+      "kickoff": "2026-11-26T01:00Z",
+      "home": "LAR",
+      "away": "GB",
+      "homeScore": 26,
+      "awayScore": 13,
+      "final": true
+    },
+    {
+      "espnId": "401873081",
+      "name": "CHI @ DET",
+      "kickoff": "2026-11-26T18:00Z",
+      "home": "DET",
+      "away": "CHI",
+      "homeScore": 35,
+      "awayScore": 39,
+      "final": true
+    },
+    {
+      "espnId": "401873080",
+      "name": "PHI @ DAL",
+      "kickoff": "2026-11-26T21:30Z",
+      "home": "DAL",
+      "away": "PHI",
+      "homeScore": 38,
+      "awayScore": 39,
+      "final": true
+    },
+    {
+      "espnId": "401873082",
+      "name": "KC @ BUF",
+      "kickoff": "2026-11-27T01:20Z",
+      "home": "BUF",
+      "away": "KC",
       "homeScore": 13,
-      "awayScore": 16,
+      "awayScore": 10,
+      "final": true
+    },
+    {
+      "espnId": "401873083",
+      "name": "DEN @ PIT",
+      "kickoff": "2026-11-27T20:00Z",
+      "home": "PIT",
+      "away": "DEN",
+      "homeScore": 27,
+      "awayScore": 5,
       "final": true
     },
     {
@@ -105,64 +155,14 @@
       "final": true
     },
     {
-      "espnId": "401873079",
-      "name": "GB @ LAR",
-      "kickoff": "2026-11-26T01:00Z",
-      "home": "LAR",
-      "away": "GB",
-      "homeScore": 26,
-      "awayScore": 13,
-      "final": true
-    },
-    {
-      "espnId": "401873081",
-      "name": "CHI @ DET",
-      "kickoff": "2026-11-26T18:00Z",
-      "home": "DET",
-      "away": "CHI",
-      "homeScore": 35,
-      "awayScore": 39,
-      "final": true
-    },
-    {
-      "espnId": "401873080",
-      "name": "PHI @ DAL",
-      "kickoff": "2026-11-26T21:30Z",
-      "home": "DAL",
-      "away": "PHI",
-      "homeScore": 38,
-      "awayScore": 39,
-      "final": true
-    },
-    {
-      "espnId": "401873082",
-      "name": "KC @ BUF",
-      "kickoff": "2026-11-27T01:20Z",
-      "home": "BUF",
-      "away": "KC",
+      "espnId": "401873086",
+      "name": "LV @ CLE",
+      "kickoff": "2026-11-30T01:20Z",
+      "home": "CLE",
+      "away": "LV",
       "homeScore": 13,
-      "awayScore": 10,
+      "awayScore": 16,
       "final": true
-    },
-    {
-      "espnId": "401873083",
-      "name": "DEN @ PIT",
-      "kickoff": "2026-11-27T20:00Z",
-      "home": "PIT",
-      "away": "DEN",
-      "homeScore": 27,
-      "awayScore": 5,
-      "final": true
-    },
-    {
-      "espnId": "401873094",
-      "name": "CAR @ TB",
-      "kickoff": "2026-12-01T01:15Z",
-      "home": "TB",
-      "away": "CAR",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
     }
   ],
   "players": {
