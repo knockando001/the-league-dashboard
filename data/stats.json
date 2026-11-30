@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T23:47:36.405867+00:00",
+ "generatedAt": "2026-11-30T04:22:08.036269+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 12,
@@ -9430,18 +9430,18 @@
      "teams": [
       {
        "rosterId": 2,
-       "points": 91.98,
-       "optimal": 148.08,
-       "coach": 0.6212,
-       "benchPoints": 99.46,
+       "points": 102.28,
+       "optimal": 159.58,
+       "coach": 0.6409,
+       "benchPoints": 100.66,
        "timeline": [
         3.9,
         3.9,
         11.1,
         75.88,
-        91.98,
-        91.98,
-        91.98
+        102.28,
+        102.28,
+        102.28
        ],
        "topStarters": [
         {
@@ -9468,7 +9468,7 @@
          "playerId": "7611",
          "name": "Rhamondre Stevenson",
          "position": "RB",
-         "points": 35.8
+         "points": 37.0
         },
         {
          "playerId": "PIT",
@@ -9480,31 +9480,31 @@
       },
       {
        "rosterId": 7,
-       "points": 69.74,
-       "optimal": 89.04,
-       "coach": 0.7832,
+       "points": 78.46,
+       "optimal": 97.76,
+       "coach": 0.8026,
        "benchPoints": 32.9,
        "timeline": [
         0.0,
         31.24,
         35.84,
         51.34,
-        69.74,
-        69.74,
-        69.74
+        78.46,
+        78.46,
+        78.46
        ],
        "topStarters": [
+        {
+         "playerId": "WAS",
+         "name": "Washington Commanders",
+         "position": "DEF",
+         "points": 27.12
+        },
         {
          "playerId": "3294",
          "name": "Dak Prescott",
          "position": "QB",
          "points": 24.54
-        },
-        {
-         "playerId": "WAS",
-         "name": "Washington Commanders",
-         "position": "DEF",
-         "points": 18.4
         },
         {
          "playerId": "7839",
@@ -9531,17 +9531,67 @@
      ],
      "winner": null,
      "leader": 2,
-     "margin": 22.24,
-     "total": 161.72
+     "margin": 23.82,
+     "total": 180.74
     },
     {
      "matchupId": 2,
      "teams": [
       {
+       "rosterId": 4,
+       "points": 99.5,
+       "optimal": 120.88,
+       "coach": 0.8231,
+       "benchPoints": 53.78,
+       "timeline": [
+        0.0,
+        12.5,
+        24.9,
+        48.2,
+        82.1,
+        99.5,
+        99.5
+       ],
+       "topStarters": [
+        {
+         "playerId": "9488",
+         "name": "Jaxon Smith-Njigba",
+         "position": "WR",
+         "points": 19.8
+        },
+        {
+         "playerId": "4017",
+         "name": "Deshaun Watson",
+         "position": "QB",
+         "points": 17.4
+        },
+        {
+         "playerId": "9997",
+         "name": "Zay Flowers",
+         "position": "WR",
+         "points": 17.0
+        }
+       ],
+       "topBench": [
+        {
+         "playerId": "KC",
+         "name": "Kansas City Chiefs",
+         "position": "DEF",
+         "points": 13.28
+        },
+        {
+         "playerId": "8150",
+         "name": "Kyren Williams",
+         "position": "RB",
+         "points": 12.5
+        }
+       ]
+      },
+      {
        "rosterId": 8,
-       "points": 86.46,
-       "optimal": 125.96,
-       "coach": 0.6864,
+       "points": 99.46,
+       "optimal": 138.96,
+       "coach": 0.7157,
        "benchPoints": 70.76,
        "timeline": [
         0.0,
@@ -9549,8 +9599,8 @@
         49.62,
         86.46,
         86.46,
-        86.46,
-        86.46
+        99.46,
+        99.46
        ],
        "topStarters": [
         {
@@ -9586,62 +9636,12 @@
          "points": 20.7
         }
        ]
-      },
-      {
-       "rosterId": 4,
-       "points": 72.8,
-       "optimal": 97.38,
-       "coach": 0.7476,
-       "benchPoints": 53.78,
-       "timeline": [
-        0.0,
-        12.5,
-        24.9,
-        48.2,
-        72.8,
-        72.8,
-        72.8
-       ],
-       "topStarters": [
-        {
-         "playerId": "9488",
-         "name": "Jaxon Smith-Njigba",
-         "position": "WR",
-         "points": 19.8
-        },
-        {
-         "playerId": "9997",
-         "name": "Zay Flowers",
-         "position": "WR",
-         "points": 17.0
-        },
-        {
-         "playerId": "2020",
-         "name": "Cairo Santos",
-         "position": "K",
-         "points": 8.0
-        }
-       ],
-       "topBench": [
-        {
-         "playerId": "KC",
-         "name": "Kansas City Chiefs",
-         "position": "DEF",
-         "points": 13.28
-        },
-        {
-         "playerId": "8150",
-         "name": "Kyren Williams",
-         "position": "RB",
-         "points": 12.5
-        }
-       ]
       }
      ],
      "winner": null,
-     "leader": 8,
-     "margin": 13.66,
-     "total": 159.26
+     "leader": 4,
+     "margin": 0.04,
+     "total": 198.96
     },
     {
      "matchupId": 3,
@@ -9649,9 +9649,9 @@
       {
        "rosterId": 5,
        "points": 82.84,
-       "optimal": 91.54,
-       "coach": 0.905,
-       "benchPoints": 29.26,
+       "optimal": 94.44,
+       "coach": 0.8772,
+       "benchPoints": 34.76,
        "timeline": [
         0.0,
         11.54,
@@ -9701,7 +9701,7 @@
        "points": 80.02,
        "optimal": 107.82,
        "coach": 0.7422,
-       "benchPoints": 46.74,
+       "benchPoints": 51.24,
        "timeline": [
         0.0,
         11.6,
@@ -9758,9 +9758,9 @@
       {
        "rosterId": 1,
        "points": 158.8,
-       "optimal": 166.8,
-       "coach": 0.952,
-       "benchPoints": 23.3,
+       "optimal": 177.0,
+       "coach": 0.8972,
+       "benchPoints": 50.9,
        "timeline": [
         39.0,
         122.1,
@@ -9792,33 +9792,33 @@
        ],
        "topBench": [
         {
-         "playerId": "10859",
-         "name": "Sam LaPorta",
-         "position": "TE",
-         "points": 10.4
-        },
-        {
          "playerId": "SF",
          "name": "San Francisco 49ers",
          "position": "DEF",
-         "points": 8.0
+         "points": 18.2
+        },
+        {
+         "playerId": "12527",
+         "name": "Ashton Jeanty",
+         "position": "RB",
+         "points": 10.8
         }
        ]
       },
       {
        "rosterId": 3,
-       "points": 90.62,
-       "optimal": 111.72,
-       "coach": 0.8111,
-       "benchPoints": 24.6,
+       "points": 89.62,
+       "optimal": 113.52,
+       "coach": 0.7895,
+       "benchPoints": 27.4,
        "timeline": [
         6.62,
         68.32,
         68.32,
         87.62,
-        90.62,
-        90.62,
-        90.62
+        89.62,
+        89.62,
+        89.62
        ],
        "topStarters": [
         {
@@ -9851,15 +9851,15 @@
          "playerId": "5872",
          "name": "Deebo Samuel Sr.",
          "position": "WR",
-         "points": 8.1
+         "points": 10.9
         }
        ]
       }
      ],
      "winner": null,
      "leader": 1,
-     "margin": 68.18,
-     "total": 249.42
+     "margin": 69.18,
+     "total": 248.42
     }
    ],
    "awards": {
@@ -9871,18 +9871,18 @@
     "lowScore": {
      "rosterId": 7,
      "team": "Potega Wesiory",
-     "points": 69.74
+     "points": 78.46
     },
     "bestCoach": {
      "rosterId": 1,
      "team": "Zamek Pancerne Dziki",
-     "coach": 0.952
+     "coach": 0.8972
     },
     "mostLeftOnBench": {
      "rosterId": 2,
      "team": "Vegablanca Boars",
-     "left": 56.1,
-     "coach": 0.6212
+     "left": 57.3,
+     "coach": 0.6409
     },
     "playerOfWeek": {
      "playerId": "9221",
@@ -9896,20 +9896,20 @@
      "playerId": "7611",
      "name": "Rhamondre Stevenson",
      "position": "RB",
-     "points": 35.8,
+     "points": 37.0,
      "rosterId": 2,
      "team": "Vegablanca Boars"
     },
     "moveOfWeek": {
-     "playerId": "5947",
-     "name": "Jakobi Meyers",
-     "position": "WR",
-     "rosterId": 3,
-     "startedPoints": 6.0,
+     "playerId": "4017",
+     "name": "Deshaun Watson",
+     "position": "QB",
+     "rosterId": 4,
+     "startedPoints": 17.4,
      "starts": 1,
-     "weekPoints": 6.0,
+     "weekPoints": 17.4,
      "type": "free_agent",
-     "team": "Flota Oksywie"
+     "team": "Gdynia Moustache Admirers"
     }
    },
    "curse": {
@@ -9964,23 +9964,23 @@
      0
     ],
     "3": [
-     5,
-     2,
-     0
-    ],
-    "4": [
-     1,
-     6,
-     0
-    ],
-    "5": [
      3,
      4,
      0
     ],
-    "6": [
+    "4": [
+     5,
+     2,
+     0
+    ],
+    "5": [
      2,
      5,
+     0
+    ],
+    "6": [
+     1,
+     6,
      0
     ],
     "7": [
@@ -10132,9 +10132,9 @@
       "name": "Deshaun Watson",
       "position": "QB",
       "rosterId": 4,
-      "startedPoints": 0.0,
+      "startedPoints": 17.4,
       "starts": 1,
-      "weekPoints": 0.0
+      "weekPoints": 17.4
      }
     ],
     "drops": [
@@ -10249,9 +10249,9 @@
       "name": "Los Angeles Chargers",
       "position": "DEF",
       "rosterId": 3,
-      "startedPoints": 3.0,
+      "startedPoints": 2.0,
       "starts": 1,
-      "weekPoints": 3.0
+      "weekPoints": 2.0
      }
     ],
     "drops": [
@@ -15220,7 +15220,7 @@
       "name": "Matt Gay",
       "position": "K",
       "rosterId": 8,
-      "startedPoints": 94.0,
+      "startedPoints": 107.0,
       "starts": 11,
       "weekPoints": 8.0
      }
@@ -15815,6 +15815,18 @@
     "team": "Potega Wesiory"
    },
    {
+    "playerId": "6083",
+    "name": "Matt Gay",
+    "position": "K",
+    "rosterId": 8,
+    "startedPoints": 107.0,
+    "starts": 11,
+    "weekPoints": 8.0,
+    "week": 2,
+    "type": "free_agent",
+    "team": "Kiki Owls"
+   },
+   {
     "playerId": "9758",
     "name": "C.J. Stroud",
     "position": "QB",
@@ -15823,18 +15835,6 @@
     "starts": 5,
     "weekPoints": null,
     "week": 4,
-    "type": "free_agent",
-    "team": "Kiki Owls"
-   },
-   {
-    "playerId": "6083",
-    "name": "Matt Gay",
-    "position": "K",
-    "rosterId": 8,
-    "startedPoints": 94.0,
-    "starts": 11,
-    "weekPoints": 8.0,
-    "week": 2,
     "type": "free_agent",
     "team": "Kiki Owls"
    },
@@ -16119,7 +16119,7 @@
     "waiverWins": 12,
     "freeAgents": 5,
     "trades": 0,
-    "pickupPoints": 377.76
+    "pickupPoints": 395.16
    },
    "1": {
     "waiverClaims": 18,
@@ -16140,7 +16140,7 @@
     "waiverWins": 9,
     "freeAgents": 22,
     "trades": 0,
-    "pickupPoints": 392.24
+    "pickupPoints": 391.24
    },
    "2": {
     "waiverClaims": 34,
@@ -16168,7 +16168,7 @@
     "waiverWins": 1,
     "freeAgents": 18,
     "trades": 0,
-    "pickupPoints": 497.12
+    "pickupPoints": 510.12
    }
   }
  },
