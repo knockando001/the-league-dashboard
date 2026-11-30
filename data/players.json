@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:48:00.806545+00:00",
+  "generatedAt": "2026-11-30T20:55:48.914889+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -448,7 +448,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "CLE",
+      "team": null,
       "active": true
     },
     "11282": {
@@ -2834,7 +2834,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "TEN",
+      "team": null,
       "active": true
     },
     "194": {
@@ -4085,7 +4085,7 @@
       "fantasyPositions": [
         "QB"
       ],
-      "team": null,
+      "team": "ATL",
       "active": true
     },
     "8905": {
@@ -4634,7 +4634,7 @@
       "fantasyPositions": [
         "QB"
       ],
-      "team": "ATL",
+      "team": null,
       "active": true
     },
     "6130": {
@@ -11512,7 +11512,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "DEN",
+      "team": null,
       "active": true
     },
     "6465": {
@@ -18812,7 +18812,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "LV",
+      "team": null,
       "active": true
     },
     "2238": {
@@ -23251,7 +23251,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "CHI",
       "active": true
     },
     "8434": {
@@ -30948,7 +30948,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "SF",
       "active": true
     },
     "7903": {
@@ -35601,7 +35601,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "PIT",
+      "team": null,
       "active": true
     },
     "11568": {

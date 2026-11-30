@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T08:53:23.027558+00:00",
+ "generatedAt": "2026-11-30T20:55:50.763678+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 12,
@@ -10118,6 +10118,30 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1433067881570000896",
+    "week": 12,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796032517381,
+    "rosterIds": [
+     8
+    ],
+    "adds": [
+     {
+      "playerId": "2505",
+      "name": "Darren Waller",
+      "position": "TE",
+      "rosterId": 8,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1432837042080858127",
     "week": 12,
     "type": "free_agent",
@@ -16166,7 +16190,7 @@
    "8": {
     "waiverClaims": 1,
     "waiverWins": 1,
-    "freeAgents": 18,
+    "freeAgents": 19,
     "trades": 0,
     "pickupPoints": 510.12
    }
