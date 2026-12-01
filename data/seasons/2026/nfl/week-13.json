@@ -1,0 +1,149 @@
+{
+  "generatedAt": "2026-12-01T10:28:18.105560+00:00",
+  "season": 2026,
+  "week": 13,
+  "complete": false,
+  "games": [
+    {
+      "espnId": "401873096",
+      "name": "KC @ LAR",
+      "kickoff": "2026-12-04T01:15Z",
+      "home": "LAR",
+      "away": "KC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873098",
+      "name": "DET @ ATL",
+      "kickoff": "2026-12-06T18:00Z",
+      "home": "ATL",
+      "away": "DET",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873100",
+      "name": "JAX @ CHI",
+      "kickoff": "2026-12-06T18:00Z",
+      "home": "CHI",
+      "away": "JAX",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873097",
+      "name": "CIN @ CLE",
+      "kickoff": "2026-12-06T18:00Z",
+      "home": "CLE",
+      "away": "CIN",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873102",
+      "name": "WSH @ TEN",
+      "kickoff": "2026-12-06T18:00Z",
+      "home": "TEN",
+      "away": "WAS",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873099",
+      "name": "GB @ NO",
+      "kickoff": "2026-12-06T18:00Z",
+      "home": "NO",
+      "away": "GB",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873095",
+      "name": "SF @ NYG",
+      "kickoff": "2026-12-06T18:00Z",
+      "home": "NYG",
+      "away": "SF",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873101",
+      "name": "LAC @ TB",
+      "kickoff": "2026-12-06T18:00Z",
+      "home": "TB",
+      "away": "LAC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873103",
+      "name": "MIA @ DEN",
+      "kickoff": "2026-12-06T21:05Z",
+      "home": "DEN",
+      "away": "MIA",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873104",
+      "name": "PHI @ ARI",
+      "kickoff": "2026-12-06T21:05Z",
+      "home": "ARI",
+      "away": "PHI",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873106",
+      "name": "CAR @ MIN",
+      "kickoff": "2026-12-06T21:25Z",
+      "home": "MIN",
+      "away": "CAR",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873105",
+      "name": "BUF @ NE",
+      "kickoff": "2026-12-06T21:25Z",
+      "home": "NE",
+      "away": "BUF",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873107",
+      "name": "HOU @ PIT",
+      "kickoff": "2026-12-07T01:20Z",
+      "home": "PIT",
+      "away": "HOU",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873108",
+      "name": "DAL @ SEA",
+      "kickoff": "2026-12-08T01:15Z",
+      "home": "SEA",
+      "away": "DAL",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    }
+  ],
+  "players": {}
+}

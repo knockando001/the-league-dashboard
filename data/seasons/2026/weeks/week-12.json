@@ -1,0 +1,1294 @@
+{
+  "generatedAt": "2026-12-01T10:28:16.979964+00:00",
+  "leagueId": "1397593463293239296",
+  "leagueName": "The League",
+  "leagueStatus": "in_season",
+  "season": 2026,
+  "week": 12,
+  "currentWeekAtFetch": 13,
+  "lastScoredWeekAtFetch": 12,
+  "nflState": {
+    "week": 13,
+    "leg": 13,
+    "season": "2026",
+    "season_type": "regular",
+    "league_season": "2026",
+    "previous_season": "2025",
+    "season_start_date": "2026-09-09",
+    "display_week": 12,
+    "league_create_season": "2027",
+    "season_has_scores": true
+  },
+  "teams": {
+    "1": {
+      "rosterId": 1,
+      "ownerId": "1397299609897836544",
+      "ownerName": "milijon",
+      "teamName": "Zamek Pancerne Dziki",
+      "players": [
+        "10859",
+        "11560",
+        "11586",
+        "11786",
+        "12512",
+        "12526",
+        "12527",
+        "13337",
+        "4217",
+        "4881",
+        "5892",
+        "7569",
+        "8151",
+        "8167",
+        "9221",
+        "SF",
+        "TB"
+      ],
+      "starters": [
+        "11560",
+        "13337",
+        "9221",
+        "8167",
+        "7569",
+        "4217",
+        "11586",
+        "11786",
+        "TB"
+      ]
+    },
+    "2": {
+      "rosterId": 2,
+      "ownerId": "1397712793855139840",
+      "ownerName": "Saszewski",
+      "teamName": "Vegablanca Boars",
+      "players": [
+        "11783",
+        "12501",
+        "12533",
+        "13281",
+        "13345",
+        "3163",
+        "3198",
+        "3451",
+        "6770",
+        "7611",
+        "8112",
+        "8130",
+        "8146",
+        "9502",
+        "NYG",
+        "PIT"
+      ],
+      "starters": [
+        "6770",
+        "3198",
+        "13345",
+        "12501",
+        "8112",
+        "8130",
+        "12533",
+        "3451",
+        "NYG"
+      ]
+    },
+    "3": {
+      "rosterId": 3,
+      "ownerId": "1395937838859579392",
+      "ownerName": "knockando",
+      "teamName": "Flota Oksywie",
+      "players": [
+        "10229",
+        "11584",
+        "11604",
+        "12490",
+        "12534",
+        "421",
+        "5844",
+        "5850",
+        "5872",
+        "5947",
+        "6801",
+        "6804",
+        "7042",
+        "7588",
+        "8138",
+        "9228",
+        "LAC"
+      ],
+      "starters": [
+        "6804",
+        "8138",
+        "7588",
+        "10229",
+        "5947",
+        "5844",
+        "11584",
+        "7042",
+        "LAC"
+      ]
+    },
+    "4": {
+      "rosterId": 4,
+      "ownerId": "1398407279245524992",
+      "ownerName": "kiler7775",
+      "teamName": "Gdynia Moustache Admirers",
+      "players": [
+        "12518",
+        "12519",
+        "2020",
+        "2133",
+        "2449",
+        "4017",
+        "4034",
+        "5022",
+        "7021",
+        "8148",
+        "8150",
+        "8183",
+        "8408",
+        "9488",
+        "9997",
+        "DEN",
+        "KC"
+      ],
+      "starters": [
+        "4017",
+        "4034",
+        "7021",
+        "9488",
+        "12519",
+        "12518",
+        "9997",
+        "2020",
+        "DEN"
+      ]
+    },
+    "5": {
+      "rosterId": 5,
+      "ownerId": "1399810563806142464",
+      "ownerName": "DonTeamKielce",
+      "teamName": "DonTeam Kielce",
+      "players": [
+        "11533",
+        "11834",
+        "12481",
+        "12506",
+        "12507",
+        "13276",
+        "13346",
+        "4227",
+        "4984",
+        "5012",
+        "5846",
+        "8136",
+        "8144",
+        "9487",
+        "LAR",
+        "MIN"
+      ],
+      "starters": [
+        "4984",
+        "12481",
+        "12507",
+        "9487",
+        "5846",
+        "5012",
+        "8144",
+        "11533",
+        "MIN"
+      ]
+    },
+    "6": {
+      "rosterId": 6,
+      "ownerId": "1399409218053783552",
+      "ownerName": "AgroplonGluszyna",
+      "teamName": "Agroplon Gluszyna",
+      "players": [
+        "10236",
+        "11632",
+        "1166",
+        "11792",
+        "12517",
+        "2216",
+        "4866",
+        "5967",
+        "6786",
+        "6790",
+        "6794",
+        "6813",
+        "7523",
+        "9484",
+        "9753",
+        "JAX"
+      ],
+      "starters": [
+        "7523",
+        "6813",
+        "4866",
+        "6794",
+        "6786",
+        "12517",
+        "11632",
+        "11792",
+        "JAX"
+      ]
+    },
+    "7": {
+      "rosterId": 7,
+      "ownerId": "1398370307936354304",
+      "ownerName": "PotegaWesiory",
+      "teamName": "Potega Wesiory",
+      "players": [
+        "11566",
+        "11646",
+        "12495",
+        "1466",
+        "3294",
+        "4983",
+        "5859",
+        "7543",
+        "7564",
+        "7594",
+        "7839",
+        "8131",
+        "8137",
+        "8228",
+        "9224",
+        "WAS"
+      ],
+      "starters": [
+        "3294",
+        "7594",
+        "8228",
+        "7564",
+        "8137",
+        "8131",
+        "9224",
+        "7839",
+        "WAS"
+      ]
+    },
+    "8": {
+      "rosterId": 8,
+      "ownerId": "1398643051898880000",
+      "ownerName": "Janaka7",
+      "teamName": "Kiki Owls",
+      "players": [
+        "11581",
+        "11620",
+        "12474",
+        "13279",
+        "2505",
+        "4046",
+        "4199",
+        "6083",
+        "7002",
+        "7525",
+        "7547",
+        "7600",
+        "8134",
+        "8155",
+        "9509",
+        "9758",
+        "CHI"
+      ],
+      "starters": [
+        "9758",
+        "8155",
+        "4199",
+        "7547",
+        "8134",
+        "2505",
+        "7525",
+        "6083",
+        "CHI"
+      ]
+    }
+  },
+  "matchups": [
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 4,
+      "rosterId": 1,
+      "ownerId": "1397299609897836544",
+      "ownerName": "milijon",
+      "teamName": "Zamek Pancerne Dziki",
+      "points": 157.8,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "11560",
+          "points": 24.3
+        },
+        {
+          "playerId": "13337",
+          "points": 15.6
+        },
+        {
+          "playerId": "9221",
+          "points": 43.2
+        },
+        {
+          "playerId": "8167",
+          "points": 12.5
+        },
+        {
+          "playerId": "7569",
+          "points": 10.2
+        },
+        {
+          "playerId": "4217",
+          "points": 11.5
+        },
+        {
+          "playerId": "11586",
+          "points": 26.5
+        },
+        {
+          "playerId": "11786",
+          "points": 15.0
+        },
+        {
+          "playerId": "TB",
+          "points": -1.0
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "10859",
+          "points": 10.4
+        },
+        {
+          "playerId": "12512",
+          "points": 6.6
+        },
+        {
+          "playerId": "12526",
+          "points": 6.7
+        },
+        {
+          "playerId": "12527",
+          "points": 10.8
+        },
+        {
+          "playerId": "4881",
+          "points": 0.0
+        },
+        {
+          "playerId": "5892",
+          "points": 4.9
+        },
+        {
+          "playerId": "8151",
+          "points": 0.0
+        },
+        {
+          "playerId": "SF",
+          "points": 18.2
+        }
+      ],
+      "playersPoints": {
+        "10859": 10.4,
+        "11560": 24.3,
+        "11586": 26.5,
+        "11786": 15.0,
+        "12512": 6.6,
+        "12526": 6.7,
+        "12527": 10.8,
+        "13337": 15.6,
+        "4217": 11.5,
+        "4881": 0.0,
+        "5892": 4.9,
+        "7569": 10.2,
+        "8151": 0.0,
+        "8167": 12.5,
+        "9221": 43.2,
+        "SF": 18.2,
+        "TB": -1.0
+      }
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 1,
+      "rosterId": 2,
+      "ownerId": "1397712793855139840",
+      "ownerName": "Saszewski",
+      "teamName": "Vegablanca Boars",
+      "points": 102.28,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "6770",
+          "points": 19.14
+        },
+        {
+          "playerId": "3198",
+          "points": 8.6
+        },
+        {
+          "playerId": "13345",
+          "points": 7.2
+        },
+        {
+          "playerId": "12501",
+          "points": 3.9
+        },
+        {
+          "playerId": "8112",
+          "points": 10.8
+        },
+        {
+          "playerId": "8130",
+          "points": 12.7
+        },
+        {
+          "playerId": "12533",
+          "points": 13.7
+        },
+        {
+          "playerId": "3451",
+          "points": 18.0
+        },
+        {
+          "playerId": "NYG",
+          "points": 8.24
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "11783",
+          "points": 0.0
+        },
+        {
+          "playerId": "13281",
+          "points": 3.8
+        },
+        {
+          "playerId": "3163",
+          "points": 13.82
+        },
+        {
+          "playerId": "7611",
+          "points": 37.0
+        },
+        {
+          "playerId": "8146",
+          "points": 6.4
+        },
+        {
+          "playerId": "9502",
+          "points": 6.4
+        },
+        {
+          "playerId": "PIT",
+          "points": 33.24
+        }
+      ],
+      "playersPoints": {
+        "11783": 0.0,
+        "12501": 3.9,
+        "12533": 13.7,
+        "13281": 3.8,
+        "13345": 7.2,
+        "3163": 13.82,
+        "3198": 8.6,
+        "3451": 18.0,
+        "6770": 19.14,
+        "7611": 37.0,
+        "8112": 10.8,
+        "8130": 12.7,
+        "8146": 6.4,
+        "9502": 6.4,
+        "NYG": 8.24,
+        "PIT": 33.24
+      }
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 4,
+      "rosterId": 3,
+      "ownerId": "1395937838859579392",
+      "ownerName": "knockando",
+      "teamName": "Flota Oksywie",
+      "points": 116.32,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "6804",
+          "points": 6.62
+        },
+        {
+          "playerId": "8138",
+          "points": 18.5
+        },
+        {
+          "playerId": "7588",
+          "points": 30.3
+        },
+        {
+          "playerId": "10229",
+          "points": 1.9
+        },
+        {
+          "playerId": "5947",
+          "points": 6.0
+        },
+        {
+          "playerId": "5844",
+          "points": 13.3
+        },
+        {
+          "playerId": "11584",
+          "points": 26.7
+        },
+        {
+          "playerId": "7042",
+          "points": 11.0
+        },
+        {
+          "playerId": "LAC",
+          "points": 2.0
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "11604",
+          "points": 0.0
+        },
+        {
+          "playerId": "12490",
+          "points": 0.0
+        },
+        {
+          "playerId": "12534",
+          "points": 14.9
+        },
+        {
+          "playerId": "421",
+          "points": 1.6
+        },
+        {
+          "playerId": "5850",
+          "points": 0.0
+        },
+        {
+          "playerId": "5872",
+          "points": 10.9
+        },
+        {
+          "playerId": "6801",
+          "points": 0.0
+        },
+        {
+          "playerId": "9228",
+          "points": 20.16
+        }
+      ],
+      "playersPoints": {
+        "10229": 1.9,
+        "11584": 26.7,
+        "11604": 0.0,
+        "12490": 0.0,
+        "12534": 14.9,
+        "421": 1.6,
+        "5844": 13.3,
+        "5850": 0.0,
+        "5872": 10.9,
+        "5947": 6.0,
+        "6801": 0.0,
+        "6804": 6.62,
+        "7042": 11.0,
+        "7588": 30.3,
+        "8138": 18.5,
+        "9228": 20.16,
+        "LAC": 2.0
+      }
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 2,
+      "rosterId": 4,
+      "ownerId": "1398407279245524992",
+      "ownerName": "kiler7775",
+      "teamName": "Gdynia Moustache Admirers",
+      "points": 99.5,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "4017",
+          "points": 17.4
+        },
+        {
+          "playerId": "4034",
+          "points": 14.1
+        },
+        {
+          "playerId": "7021",
+          "points": 4.4
+        },
+        {
+          "playerId": "9488",
+          "points": 19.8
+        },
+        {
+          "playerId": "12519",
+          "points": 4.5
+        },
+        {
+          "playerId": "12518",
+          "points": 6.3
+        },
+        {
+          "playerId": "9997",
+          "points": 17.0
+        },
+        {
+          "playerId": "2020",
+          "points": 8.0
+        },
+        {
+          "playerId": "DEN",
+          "points": 8.0
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "2133",
+          "points": 0.0
+        },
+        {
+          "playerId": "2449",
+          "points": 6.6
+        },
+        {
+          "playerId": "5022",
+          "points": 0.9
+        },
+        {
+          "playerId": "8148",
+          "points": 8.0
+        },
+        {
+          "playerId": "8150",
+          "points": 12.5
+        },
+        {
+          "playerId": "8183",
+          "points": 0.0
+        },
+        {
+          "playerId": "8408",
+          "points": 12.5
+        },
+        {
+          "playerId": "KC",
+          "points": 13.28
+        }
+      ],
+      "playersPoints": {
+        "12518": 6.3,
+        "12519": 4.5,
+        "2020": 8.0,
+        "2133": 0.0,
+        "2449": 6.6,
+        "4017": 17.4,
+        "4034": 14.1,
+        "5022": 0.9,
+        "7021": 4.4,
+        "8148": 8.0,
+        "8150": 12.5,
+        "8183": 0.0,
+        "8408": 12.5,
+        "9488": 19.8,
+        "9997": 17.0,
+        "DEN": 8.0,
+        "KC": 13.28
+      }
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 3,
+      "rosterId": 5,
+      "ownerId": "1399810563806142464",
+      "ownerName": "DonTeamKielce",
+      "teamName": "DonTeam Kielce",
+      "points": 82.84,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "4984",
+          "points": 1.54
+        },
+        {
+          "playerId": "12481",
+          "points": 6.3
+        },
+        {
+          "playerId": "12507",
+          "points": 17.9
+        },
+        {
+          "playerId": "9487",
+          "points": 0.0
+        },
+        {
+          "playerId": "5846",
+          "points": 9.6
+        },
+        {
+          "playerId": "5012",
+          "points": 2.0
+        },
+        {
+          "playerId": "8144",
+          "points": 12.9
+        },
+        {
+          "playerId": "11533",
+          "points": 10.0
+        },
+        {
+          "playerId": "MIN",
+          "points": 22.6
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "11834",
+          "points": 8.7
+        },
+        {
+          "playerId": "12506",
+          "points": 4.9
+        },
+        {
+          "playerId": "13276",
+          "points": 0.0
+        },
+        {
+          "playerId": "13346",
+          "points": 0.0
+        },
+        {
+          "playerId": "4227",
+          "points": 4.0
+        },
+        {
+          "playerId": "8136",
+          "points": 1.6
+        },
+        {
+          "playerId": "LAR",
+          "points": 15.56
+        }
+      ],
+      "playersPoints": {
+        "11533": 10.0,
+        "11834": 8.7,
+        "12481": 6.3,
+        "12506": 4.9,
+        "12507": 17.9,
+        "13276": 0.0,
+        "13346": 0.0,
+        "4227": 4.0,
+        "4984": 1.54,
+        "5012": 2.0,
+        "5846": 9.6,
+        "8136": 1.6,
+        "8144": 12.9,
+        "9487": 0.0,
+        "LAR": 15.56,
+        "MIN": 22.6
+      }
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 3,
+      "rosterId": 6,
+      "ownerId": "1399409218053783552",
+      "ownerName": "AgroplonGluszyna",
+      "teamName": "Agroplon Gluszyna",
+      "points": 80.02,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "7523",
+          "points": 16.42
+        },
+        {
+          "playerId": "6813",
+          "points": 29.9
+        },
+        {
+          "playerId": "4866",
+          "points": 0.7
+        },
+        {
+          "playerId": "6794",
+          "points": 7.4
+        },
+        {
+          "playerId": "6786",
+          "points": 13.4
+        },
+        {
+          "playerId": "12517",
+          "points": -2.5
+        },
+        {
+          "playerId": "11632",
+          "points": 6.7
+        },
+        {
+          "playerId": "11792",
+          "points": 4.0
+        },
+        {
+          "playerId": "JAX",
+          "points": 4.0
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "10236",
+          "points": 1.3
+        },
+        {
+          "playerId": "1166",
+          "points": 8.24
+        },
+        {
+          "playerId": "2216",
+          "points": 3.9
+        },
+        {
+          "playerId": "5967",
+          "points": 9.2
+        },
+        {
+          "playerId": "6790",
+          "points": 22.2
+        },
+        {
+          "playerId": "9484",
+          "points": -0.6
+        },
+        {
+          "playerId": "9753",
+          "points": 7.0
+        }
+      ],
+      "playersPoints": {
+        "10236": 1.3,
+        "11632": 6.7,
+        "1166": 8.24,
+        "11792": 4.0,
+        "12517": -2.5,
+        "2216": 3.9,
+        "4866": 0.7,
+        "5967": 9.2,
+        "6786": 13.4,
+        "6790": 22.2,
+        "6794": 7.4,
+        "6813": 29.9,
+        "7523": 16.42,
+        "9484": -0.6,
+        "9753": 7.0,
+        "JAX": 4.0
+      }
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 1,
+      "rosterId": 7,
+      "ownerId": "1398370307936354304",
+      "ownerName": "PotegaWesiory",
+      "teamName": "Potega Wesiory",
+      "points": 118.46,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "3294",
+          "points": 24.54
+        },
+        {
+          "playerId": "7594",
+          "points": 40.0
+        },
+        {
+          "playerId": "8228",
+          "points": 4.6
+        },
+        {
+          "playerId": "7564",
+          "points": 1.5
+        },
+        {
+          "playerId": "8137",
+          "points": 6.7
+        },
+        {
+          "playerId": "8131",
+          "points": 3.0
+        },
+        {
+          "playerId": "9224",
+          "points": 3.0
+        },
+        {
+          "playerId": "7839",
+          "points": 8.0
+        },
+        {
+          "playerId": "WAS",
+          "points": 27.12
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "11566",
+          "points": 6.1
+        },
+        {
+          "playerId": "11646",
+          "points": 22.2
+        },
+        {
+          "playerId": "12495",
+          "points": 11.3
+        },
+        {
+          "playerId": "1466",
+          "points": 7.1
+        },
+        {
+          "playerId": "4983",
+          "points": 1.5
+        },
+        {
+          "playerId": "5859",
+          "points": 0.0
+        },
+        {
+          "playerId": "7543",
+          "points": 6.9
+        }
+      ],
+      "playersPoints": {
+        "11566": 6.1,
+        "11646": 22.2,
+        "12495": 11.3,
+        "1466": 7.1,
+        "3294": 24.54,
+        "4983": 1.5,
+        "5859": 0.0,
+        "7543": 6.9,
+        "7564": 1.5,
+        "7594": 40.0,
+        "7839": 8.0,
+        "8131": 3.0,
+        "8137": 6.7,
+        "8228": 4.6,
+        "9224": 3.0,
+        "WAS": 27.12
+      }
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "matchupId": 2,
+      "rosterId": 8,
+      "ownerId": "1398643051898880000",
+      "ownerName": "Janaka7",
+      "teamName": "Kiki Owls",
+      "points": 100.86,
+      "customPoints": null,
+      "starters": [
+        {
+          "playerId": "9758",
+          "points": 23.54
+        },
+        {
+          "playerId": "8155",
+          "points": 2.3
+        },
+        {
+          "playerId": "4199",
+          "points": 11.0
+        },
+        {
+          "playerId": "7547",
+          "points": 14.6
+        },
+        {
+          "playerId": "8134",
+          "points": 3.3
+        },
+        {
+          "playerId": "2505",
+          "points": 1.4
+        },
+        {
+          "playerId": "7525",
+          "points": 32.0
+        },
+        {
+          "playerId": "6083",
+          "points": 13.0
+        },
+        {
+          "playerId": "CHI",
+          "points": -0.28
+        }
+      ],
+      "bench": [
+        {
+          "playerId": "11581",
+          "points": 1.6
+        },
+        {
+          "playerId": "11620",
+          "points": 20.7
+        },
+        {
+          "playerId": "12474",
+          "points": 4.8
+        },
+        {
+          "playerId": "13279",
+          "points": 14.1
+        },
+        {
+          "playerId": "4046",
+          "points": 5.16
+        },
+        {
+          "playerId": "7002",
+          "points": 0.0
+        },
+        {
+          "playerId": "7600",
+          "points": 0.1
+        },
+        {
+          "playerId": "9509",
+          "points": 24.3
+        }
+      ],
+      "playersPoints": {
+        "11581": 1.6,
+        "11620": 20.7,
+        "12474": 4.8,
+        "13279": 14.1,
+        "2505": 1.4,
+        "4046": 5.16,
+        "4199": 11.0,
+        "6083": 13.0,
+        "7002": 0.0,
+        "7525": 32.0,
+        "7547": 14.6,
+        "7600": 0.1,
+        "8134": 3.3,
+        "8155": 2.3,
+        "9509": 24.3,
+        "9758": 23.54,
+        "CHI": -0.28
+      }
+    }
+  ],
+  "transactions": [
+    {
+      "week": 12,
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796032517381,
+      "settings": null,
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "1398643051898880000",
+      "transaction_id": "1433067881570000896",
+      "adds": {
+        "2505": 8
+      },
+      "drops": null,
+      "consenter_ids": [
+        8
+      ],
+      "roster_ids": [
+        8
+      ],
+      "status_updated": 1796032517381,
+      "waiver_budget": []
+    },
+    {
+      "week": 12,
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1795977480958,
+      "settings": null,
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "1398407279245524992",
+      "transaction_id": "1432837042080858127",
+      "adds": {
+        "4017": 4
+      },
+      "drops": {
+        "13287": 4
+      },
+      "consenter_ids": [
+        4
+      ],
+      "roster_ids": [
+        4
+      ],
+      "status_updated": 1795977480958,
+      "waiver_budget": []
+    },
+    {
+      "week": 12,
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1795970128070,
+      "settings": null,
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "1395937838859579392",
+      "transaction_id": "1432806201833328640",
+      "adds": {
+        "5947": 3
+      },
+      "drops": null,
+      "consenter_ids": [
+        3
+      ],
+      "roster_ids": [
+        3
+      ],
+      "status_updated": 1795970128070,
+      "waiver_budget": []
+    },
+    {
+      "week": 12,
+      "status": "complete",
+      "type": "waiver",
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "created": 1795707656097,
+      "settings": {
+        "seq": 0
+      },
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "1398407279245524992",
+      "transaction_id": "1431705314587086848",
+      "adds": {
+        "8408": 4
+      },
+      "drops": {
+        "11564": 4
+      },
+      "consenter_ids": [
+        4
+      ],
+      "roster_ids": [
+        4
+      ],
+      "status_updated": 1795764043828,
+      "waiver_budget": []
+    },
+    {
+      "week": 12,
+      "status": "complete",
+      "type": "waiver",
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "created": 1795693666194,
+      "settings": {
+        "seq": 0
+      },
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "1397299609897836544",
+      "transaction_id": "1431646636676747264",
+      "adds": {
+        "TB": 1
+      },
+      "drops": {
+        "HOU": 1
+      },
+      "consenter_ids": [
+        1
+      ],
+      "roster_ids": [
+        1
+      ],
+      "status_updated": 1795766441633,
+      "waiver_budget": []
+    },
+    {
+      "week": 12,
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1795683201672,
+      "settings": null,
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "1395937838859579392",
+      "transaction_id": "1431602745290280960",
+      "adds": {
+        "LAC": 3
+      },
+      "drops": {
+        "TB": 3
+      },
+      "consenter_ids": [
+        3
+      ],
+      "roster_ids": [
+        3
+      ],
+      "status_updated": 1795683201672,
+      "waiver_budget": []
+    },
+    {
+      "week": 12,
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1795680798157,
+      "settings": null,
+      "leg": 12,
+      "draft_picks": [],
+      "creator": "1399409218053783552",
+      "transaction_id": "1431592664221908992",
+      "adds": {
+        "9753": 6
+      },
+      "drops": {
+        "8408": 6
+      },
+      "consenter_ids": [
+        6
+      ],
+      "roster_ids": [
+        6
+      ],
+      "status_updated": 1795680798157,
+      "waiver_budget": []
+    }
+  ]
+}

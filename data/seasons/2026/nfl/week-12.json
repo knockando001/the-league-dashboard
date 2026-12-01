@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-11-30T20:55:50.674886+00:00",
+  "generatedAt": "2026-12-01T10:28:18.007615+00:00",
   "season": 2026,
   "week": 12,
-  "complete": false,
+  "complete": true,
   "games": [
-    {
-      "espnId": "401873094",
-      "name": "CAR @ TB",
-      "kickoff": "2026-12-01T01:15Z",
-      "home": "TB",
-      "away": "CAR",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
-    },
     {
       "espnId": "401873079",
       "name": "GB @ LAR",
@@ -162,6 +152,16 @@
       "away": "LV",
       "homeScore": 13,
       "awayScore": 16,
+      "final": true
+    },
+    {
+      "espnId": "401873094",
+      "name": "CAR @ TB",
+      "kickoff": "2026-12-01T01:15Z",
+      "home": "TB",
+      "away": "CAR",
+      "homeScore": 20,
+      "awayScore": 38,
       "final": true
     }
   ],
@@ -740,6 +740,41 @@
       "team": "WAS",
       "opponent": "ARI",
       "date": "2026-11-29"
+    },
+    "12526": {
+      "team": "CAR",
+      "opponent": "TB",
+      "date": "2026-11-30"
+    },
+    "2505": {
+      "team": "CAR",
+      "opponent": "TB",
+      "date": "2026-11-30"
+    },
+    "11646": {
+      "team": "CAR",
+      "opponent": "TB",
+      "date": "2026-11-30"
+    },
+    "TB": {
+      "team": "TB",
+      "opponent": "CAR",
+      "date": "2026-11-30"
+    },
+    "7594": {
+      "team": "CAR",
+      "opponent": "TB",
+      "date": "2026-11-30"
+    },
+    "9228": {
+      "team": "CAR",
+      "opponent": "TB",
+      "date": "2026-11-30"
+    },
+    "11584": {
+      "team": "TB",
+      "opponent": "CAR",
+      "date": "2026-11-30"
     }
   }
 }
