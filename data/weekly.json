@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:30:30.448364+00:00",
+  "generatedAt": "2026-12-02T10:22:53.156916+00:00",
   "leagueId": "1397593463293239296",
   "leagueName": "The League",
   "leagueStatus": "in_season",
@@ -12,7 +12,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 12,
+    "display_week": 13,
     "league_create_season": "2027",
     "season_has_scores": true
   },
@@ -43,7 +43,7 @@
       ],
       "starters": [
         "11560",
-        "13337",
+        "8151",
         "9221",
         "8167",
         "7569",
@@ -187,9 +187,9 @@
         "4984",
         "12481",
         "12507",
-        "9487",
+        "11834",
         "5846",
-        "5012",
+        "12506",
         "8144",
         "11533",
         "MIN"

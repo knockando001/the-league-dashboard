@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:55:48.914889+00:00",
+  "generatedAt": "2026-12-02T10:22:53.156916+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -448,7 +448,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "LAC",
       "active": true
     },
     "11282": {
@@ -691,7 +691,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "NYG",
       "active": true
     },
     "3488": {
@@ -1340,7 +1340,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "CIN",
+      "team": "ARI",
       "active": true
     },
     "6381": {
@@ -2501,7 +2501,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "MIN",
+      "team": null,
       "active": true
     },
     "3338": {
@@ -11512,7 +11512,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "DEN",
       "active": true
     },
     "6465": {
@@ -14599,7 +14599,7 @@
       "fantasyPositions": [
         "QB"
       ],
-      "team": null,
+      "team": "BUF",
       "active": true
     },
     "3392": {
@@ -16085,7 +16085,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "PIT",
       "active": true
     },
     "3485": {
@@ -17453,7 +17453,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "TEN",
       "active": true
     },
     "3357": {
@@ -17480,7 +17480,7 @@
       "fantasyPositions": [
         "K"
       ],
-      "team": "TEN",
+      "team": null,
       "active": true
     },
     "10229": {
@@ -18812,7 +18812,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "MIN",
       "active": true
     },
     "2238": {
@@ -37141,7 +37141,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "MIN",
+      "team": "CLE",
       "active": true
     },
     "4152": {
@@ -38518,7 +38518,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "CAR",
+      "team": null,
       "active": true
     },
     "804": {

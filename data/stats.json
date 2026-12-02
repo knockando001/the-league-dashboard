@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T16:30:32.806284+00:00",
+ "generatedAt": "2026-12-02T10:22:55.329894+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 13,
@@ -13741,7 +13741,7 @@
       "position": "RB",
       "rosterId": 1,
       "startedPoints": 44.4,
-      "starts": 2,
+      "starts": 3,
       "weekPoints": null
      }
     ],
@@ -14177,7 +14177,7 @@
       "position": "WR",
       "rosterId": 5,
       "startedPoints": 11.4,
-      "starts": 1,
+      "starts": 2,
       "weekPoints": null
      }
     ],

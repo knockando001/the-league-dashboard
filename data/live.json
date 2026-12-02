@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:30:32.543221+00:00",
+  "generatedAt": "2026-12-02T10:22:54.902123+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "in_season",
@@ -19,7 +19,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 11,
+      "last_report": 12,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -72,11 +72,6 @@
     },
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
-    "league_id": "1397593463293239296",
-    "shard": 125,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -227,18 +222,26 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "last_message_id": "1433067881670664192",
+    "season": "2026",
+    "league_id": "1397593463293239296",
+    "season_type": "regular",
+    "shard": 125,
+    "sport": "nfl",
+    "last_message_id": "1433531625932615680",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
+    "draft_id": "1397593466170523648",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796032517406,
+    "last_message_time": 1796143082654,
     "last_pinned_message_id": "1398407155169656845",
     "last_read_id": null,
-    "draft_id": "1397593466170523648",
     "previous_league_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -257,9 +260,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
@@ -272,7 +272,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 12,
+    "display_week": 13,
     "league_create_season": "2027",
     "season_has_scores": true
   },
@@ -430,7 +430,7 @@
       ],
       "starters": [
         "11560",
-        "13337",
+        "8151",
         "9221",
         "8167",
         "7569",
@@ -674,9 +674,9 @@
         "4984",
         "12481",
         "12507",
-        "9487",
+        "11834",
         "5846",
-        "5012",
+        "12506",
         "8144",
         "11533",
         "MIN"
@@ -10328,7 +10328,7 @@
             "points": 0.0
           },
           {
-            "playerId": "12512",
+            "playerId": "11586",
             "points": 0.0
           },
           {
@@ -10346,7 +10346,7 @@
             "points": 0.0
           },
           {
-            "playerId": "11586",
+            "playerId": "12512",
             "points": 0.0
           },
           {
@@ -10719,7 +10719,7 @@
             "points": 0.0
           },
           {
-            "playerId": "9487",
+            "playerId": "11834",
             "points": 0.0
           },
           {
@@ -10727,7 +10727,7 @@
             "points": 0.0
           },
           {
-            "playerId": "5012",
+            "playerId": "12506",
             "points": 0.0
           },
           {
@@ -10745,14 +10745,6 @@
         ],
         "bench": [
           {
-            "playerId": "11834",
-            "points": 0.0
-          },
-          {
-            "playerId": "12506",
-            "points": 0.0
-          },
-          {
             "playerId": "13276",
             "points": 0.0
           },
@@ -10765,7 +10757,15 @@
             "points": 0.0
           },
           {
+            "playerId": "5012",
+            "points": 0.0
+          },
+          {
             "playerId": "8136",
+            "points": 0.0
+          },
+          {
+            "playerId": "9487",
             "points": 0.0
           },
           {
