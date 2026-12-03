@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:22:53.156916+00:00",
+  "generatedAt": "2026-12-03T14:43:07.081732+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -4841,7 +4841,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "PHI",
+      "team": null,
       "active": true
     },
     "7376": {
@@ -9334,7 +9334,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "ARI",
       "active": true
     },
     "2346": {
@@ -10162,7 +10162,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "TB",
       "active": true
     },
     "887": {
@@ -12637,7 +12637,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "MIN",
       "active": true
     },
     "3695": {
@@ -13186,7 +13186,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "ARI",
+      "team": null,
       "active": true
     },
     "14071": {
@@ -18677,7 +18677,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "PHI",
+      "team": null,
       "active": true
     },
     "7578": {
@@ -22378,7 +22378,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "ARI",
+      "team": null,
       "active": true
     },
     "7103": {
@@ -23800,7 +23800,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": "ARI",
+      "team": null,
       "active": true
     },
     "3213": {
@@ -28471,7 +28471,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "PHI",
       "active": true
     },
     "8559": {
@@ -31398,7 +31398,7 @@
       "fantasyPositions": [
         "QB"
       ],
-      "team": null,
+      "team": "JAX",
       "active": true
     },
     "397": {
@@ -32271,7 +32271,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "HOU",
       "active": true
     },
     "7855": {
@@ -35043,7 +35043,7 @@
       "fantasyPositions": [
         "QB"
       ],
-      "team": "JAX",
+      "team": "SEA",
       "active": true
     },
     "13011": {
@@ -35601,7 +35601,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "DAL",
       "active": true
     },
     "11568": {
@@ -38518,7 +38518,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "PHI",
       "active": true
     },
     "804": {

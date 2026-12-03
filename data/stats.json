@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T10:22:55.329894+00:00",
+ "generatedAt": "2026-12-03T14:43:09.199805+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 13,
@@ -10194,8 +10194,8 @@
          "points": 0.0
         },
         {
-         "playerId": "3198",
-         "name": "Derrick Henry",
+         "playerId": "7611",
+         "name": "Rhamondre Stevenson",
          "position": "RB",
          "points": 0.0
         },
@@ -10393,9 +10393,9 @@
          "points": 0.0
         },
         {
-         "playerId": "7021",
-         "name": "Rico Dowdle",
-         "position": "RB",
+         "playerId": "0",
+         "name": "0",
+         "position": null,
          "points": 0.0
         }
        ],
@@ -10472,8 +10472,8 @@
          "points": 0.0
         },
         {
-         "playerId": "4866",
-         "name": "Saquon Barkley",
+         "playerId": "6790",
+         "name": "D'Andre Swift",
          "position": "RB",
          "points": 0.0
         }
@@ -10680,6 +10680,61 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1434188685888204800",
+    "week": 13,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796299737955,
+    "rosterIds": [
+     6
+    ],
+    "adds": [
+     {
+      "playerId": "BUF",
+      "name": "Buffalo Bills",
+      "position": "DEF",
+      "rosterId": 6,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1434163192132542464",
+    "week": 13,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796293659770,
+    "rosterIds": [
+     7
+    ],
+    "adds": [
+     {
+      "playerId": "CIN",
+      "name": "Cincinnati Bengals",
+      "position": "DEF",
+      "rosterId": 7,
+      "startedPoints": 0.0,
+      "starts": 0,
+      "weekPoints": null
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "WAS",
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "rosterId": 7
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1433067881570000896",
     "week": 12,
     "type": "free_agent",
@@ -10750,7 +10805,7 @@
       "position": "WR",
       "rosterId": 3,
       "startedPoints": 6.0,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 6.0
      }
     ],
@@ -10836,7 +10891,7 @@
       "position": "DEF",
       "rosterId": 3,
       "startedPoints": 2.0,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 2.0
      }
     ],
@@ -10867,7 +10922,7 @@
       "position": "RB",
       "rosterId": 6,
       "startedPoints": 0.0,
-      "starts": 0,
+      "starts": 1,
       "weekPoints": null
      }
     ],
@@ -11713,7 +11768,7 @@
       "position": "RB",
       "rosterId": 4,
       "startedPoints": 7.8,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": null
      }
     ],
@@ -12826,7 +12881,7 @@
       "position": "DEF",
       "rosterId": 6,
       "startedPoints": 55.44,
-      "starts": 6,
+      "starts": 5,
       "weekPoints": null
      }
     ],
@@ -12912,7 +12967,7 @@
       "position": "RB",
       "rosterId": 6,
       "startedPoints": 0.7,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": null
      }
     ],
@@ -14353,7 +14408,7 @@
       "position": "RB",
       "rosterId": 2,
       "startedPoints": 41.4,
-      "starts": 5,
+      "starts": 6,
       "weekPoints": null
      }
     ],
@@ -16490,7 +16545,7 @@
     "position": "DEF",
     "rosterId": 6,
     "startedPoints": 55.44,
-    "starts": 6,
+    "starts": 5,
     "weekPoints": null,
     "week": 7,
     "type": "free_agent",
@@ -16717,7 +16772,7 @@
    "6": {
     "waiverClaims": 15,
     "waiverWins": 7,
-    "freeAgents": 12,
+    "freeAgents": 13,
     "trades": 0,
     "pickupPoints": 169.14
    },
@@ -16731,7 +16786,7 @@
    "7": {
     "waiverClaims": 19,
     "waiverWins": 15,
-    "freeAgents": 6,
+    "freeAgents": 7,
     "trades": 0,
     "pickupPoints": 432.14
    },
