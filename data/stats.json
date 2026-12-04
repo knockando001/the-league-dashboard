@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T14:43:09.199805+00:00",
+ "generatedAt": "2026-12-04T08:53:42.194562+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 13,
@@ -10211,9 +10211,9 @@
       {
        "rosterId": 8,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 11.2,
+       "coach": 0.0,
+       "benchPoints": 11.2,
        "timeline": [
         0.0,
         0.0,
@@ -10229,8 +10229,8 @@
          "points": 0.0
         },
         {
-         "playerId": "8155",
-         "name": "Breece Hall",
+         "playerId": "9509",
+         "name": "Bijan Robinson",
          "position": "RB",
          "points": 0.0
         },
@@ -10241,7 +10241,14 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "4046",
+         "name": "Patrick Mahomes",
+         "position": "QB",
+         "points": 11.2
+        }
+       ]
       }
      ],
      "winner": null,
@@ -10255,9 +10262,9 @@
       {
        "rosterId": 5,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 7.12,
+       "coach": 0.0,
+       "benchPoints": 7.12,
        "timeline": [
         0.0,
         0.0,
@@ -10285,14 +10292,21 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "LAR",
+         "name": "Los Angeles Rams",
+         "position": "DEF",
+         "points": 7.12
+        }
+       ]
       },
       {
        "rosterId": 7,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 3.4,
+       "coach": 0.0,
+       "benchPoints": 3.4,
        "timeline": [
         0.0,
         0.0,
@@ -10320,7 +10334,14 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "1466",
+         "name": "Travis Kelce",
+         "position": "TE",
+         "points": 3.4
+        }
+       ]
       }
      ],
      "winner": null,
@@ -10333,45 +10354,52 @@
      "teams": [
       {
        "rosterId": 1,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "points": 27.0,
+       "optimal": 30.0,
+       "coach": 0.9,
+       "benchPoints": 3.0,
        "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        27.0,
+        27.0,
+        27.0,
+        27.0,
+        27.0
        ],
        "topStarters": [
+        {
+         "playerId": "8151",
+         "name": "Kenneth Walker III",
+         "position": "RB",
+         "points": 16.0
+        },
+        {
+         "playerId": "11586",
+         "name": "Blake Corum",
+         "position": "RB",
+         "points": 11.0
+        },
         {
          "playerId": "11560",
          "name": "Caleb Williams",
          "position": "QB",
          "points": 0.0
-        },
-        {
-         "playerId": "8151",
-         "name": "Kenneth Walker III",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "9221",
-         "name": "Jahmyr Gibbs",
-         "position": "RB",
-         "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "13337",
+         "name": "Emmett Johnson",
+         "position": "RB",
+         "points": 3.0
+        }
+       ]
       },
       {
        "rosterId": 4,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 9.5,
+       "coach": 0.0,
+       "benchPoints": 9.5,
        "timeline": [
         0.0,
         0.0,
@@ -10399,31 +10427,50 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "KC",
+         "name": "Kansas City Chiefs",
+         "position": "DEF",
+         "points": 8.0
+        },
+        {
+         "playerId": "8150",
+         "name": "Kyren Williams",
+         "position": "RB",
+         "points": 1.5
+        }
+       ]
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 1,
+     "margin": 27.0,
+     "total": 27.0
     },
     {
      "matchupId": 4,
      "teams": [
       {
        "rosterId": 3,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "points": 5.2,
+       "optimal": 15.44,
+       "coach": 0.3368,
+       "benchPoints": 10.24,
        "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        5.2,
+        5.2,
+        5.2,
+        5.2,
+        5.2
        ],
        "topStarters": [
+        {
+         "playerId": "10229",
+         "name": "Rashee Rice",
+         "position": "WR",
+         "points": 5.2
+        },
         {
          "playerId": "6804",
          "name": "Jordan Love",
@@ -10435,15 +10482,16 @@
          "name": "James Cook III",
          "position": "RB",
          "points": 0.0
-        },
-        {
-         "playerId": "7588",
-         "name": "Javonte Williams",
-         "position": "RB",
-         "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "421",
+         "name": "Matthew Stafford",
+         "position": "QB",
+         "points": 10.24
+        }
+       ]
       },
       {
        "rosterId": 6,
@@ -10482,78 +10530,114 @@
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 3,
+     "margin": 5.2,
+     "total": 5.2
     }
    ],
    "awards": {
     "topScore": {
      "rosterId": 1,
      "team": "Zamek Pancerne Dziki",
-     "points": 0.0
+     "points": 27.0
     },
     "lowScore": {
      "rosterId": 8,
      "team": "Kiki Owls",
      "points": 0.0
     },
+    "bestCoach": {
+     "rosterId": 1,
+     "team": "Zamek Pancerne Dziki",
+     "coach": 0.9
+    },
+    "mostLeftOnBench": {
+     "rosterId": 8,
+     "team": "Kiki Owls",
+     "left": 11.2,
+     "coach": 0.0
+    },
     "playerOfWeek": {
-     "playerId": "11560",
-     "name": "Caleb Williams",
-     "position": "QB",
-     "points": 0.0,
+     "playerId": "8151",
+     "name": "Kenneth Walker III",
+     "position": "RB",
+     "points": 16.0,
      "rosterId": 1,
      "team": "Zamek Pancerne Dziki"
+    },
+    "benchOfWeek": {
+     "playerId": "4046",
+     "name": "Patrick Mahomes",
+     "position": "QB",
+     "points": 11.2,
+     "rosterId": 8,
+     "team": "Kiki Owls"
     }
    },
    "curse": {
     "window": "Thursday",
-    "leaders": [],
+    "leaders": [
+     {
+      "rosterId": 1,
+      "team": "Zamek Pancerne Dziki",
+      "opponent": 4,
+      "opponentTeam": "Gdynia Moustache Admirers",
+      "lead": 27.0,
+      "held": null
+     },
+     {
+      "rosterId": 3,
+      "team": "Flota Oksywie",
+      "opponent": 6,
+      "opponentTeam": "Agroplon Gluszyna",
+      "lead": 5.2,
+      "held": null
+     }
+    ],
     "leadersLost": 0,
     "leadersDecided": 0,
     "biggestComeback": null
    },
    "allPlay": {
     "1": [
+     7,
      0,
-     0,
-     7
+     0
     ],
     "2": [
      0,
-     0,
-     7
+     2,
+     5
     ],
     "3": [
-     0,
-     0,
-     7
+     6,
+     1,
+     0
     ],
     "4": [
      0,
-     0,
-     7
+     2,
+     5
     ],
     "5": [
      0,
-     0,
-     7
+     2,
+     5
     ],
     "6": [
      0,
-     0,
-     7
+     2,
+     5
     ],
     "7": [
      0,
-     0,
-     7
+     2,
+     5
     ],
     "8": [
      0,
-     0,
-     7
+     2,
+     5
     ]
    }
   }
@@ -10680,6 +10764,58 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1434308041821401088",
+    "week": 13,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796328194626,
+    "rosterIds": [
+     8
+    ],
+    "adds": [
+     {
+      "playerId": "4993",
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "rosterId": 8,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "2505",
+      "name": "Darren Waller",
+      "position": "TE",
+      "rosterId": 8
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1434285694854918144",
+    "week": 13,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796322866694,
+    "rosterIds": [
+     8
+    ],
+    "adds": [],
+    "drops": [
+     {
+      "playerId": "7002",
+      "name": "Juwan Johnson",
+      "position": "TE",
+      "rosterId": 8
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1434188685888204800",
     "week": 13,
     "type": "free_agent",
@@ -10750,7 +10886,7 @@
       "position": "TE",
       "rosterId": 8,
       "startedPoints": 1.4,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 1.4
      }
     ],
@@ -12724,7 +12860,7 @@
       "name": "Rashee Rice",
       "position": "WR",
       "rosterId": 3,
-      "startedPoints": 15.4,
+      "startedPoints": 20.6,
       "starts": 4,
       "weekPoints": null
      }
@@ -13795,7 +13931,7 @@
       "name": "Blake Corum",
       "position": "RB",
       "rosterId": 1,
-      "startedPoints": 44.4,
+      "startedPoints": 55.4,
       "starts": 3,
       "weekPoints": null
      }
@@ -16760,7 +16896,7 @@
     "waiverWins": 12,
     "freeAgents": 8,
     "trades": 0,
-    "pickupPoints": 264.86
+    "pickupPoints": 275.86
    },
    "4": {
     "waiverClaims": 19,
@@ -16781,7 +16917,7 @@
     "waiverWins": 9,
     "freeAgents": 22,
     "trades": 0,
-    "pickupPoints": 391.24
+    "pickupPoints": 396.44
    },
    "7": {
     "waiverClaims": 19,
@@ -16807,7 +16943,7 @@
    "8": {
     "waiverClaims": 1,
     "waiverWins": 1,
-    "freeAgents": 19,
+    "freeAgents": 21,
     "trades": 0,
     "pickupPoints": 511.52
    }
