@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:53:42.194562+00:00",
+ "generatedAt": "2026-12-04T13:28:31.197518+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 13,
@@ -10316,8 +10316,8 @@
        ],
        "topStarters": [
         {
-         "playerId": "3294",
-         "name": "Dak Prescott",
+         "playerId": "11566",
+         "name": "Jayden Daniels",
          "position": "QB",
          "points": 0.0
         },
@@ -10764,6 +10764,68 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1434542842138607616",
+    "week": 13,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796384175384,
+    "rosterIds": [
+     8
+    ],
+    "adds": [
+     {
+      "playerId": "DET",
+      "name": "Detroit Lions",
+      "position": "DEF",
+      "rosterId": 8,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "CHI",
+      "name": "Chicago Bears",
+      "position": "DEF",
+      "rosterId": 8
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1434542138690904064",
+    "week": 13,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796384007669,
+    "rosterIds": [
+     8
+    ],
+    "adds": [
+     {
+      "playerId": "13968",
+      "name": "Drew Stevens",
+      "position": "K",
+      "rosterId": 8,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "6083",
+      "name": "Matt Gay",
+      "position": "K",
+      "rosterId": 8
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1434308041821401088",
     "week": 13,
     "type": "free_agent",
@@ -10855,8 +10917,8 @@
       "position": "DEF",
       "rosterId": 7,
       "startedPoints": 0.0,
-      "starts": 0,
-      "weekPoints": null
+      "starts": 1,
+      "weekPoints": 0.0
      }
     ],
     "drops": [
@@ -14876,7 +14938,7 @@
       "position": "DEF",
       "rosterId": 8,
       "startedPoints": 58.04,
-      "starts": 7,
+      "starts": 6,
       "weekPoints": 9.0
      }
     ],
@@ -15759,7 +15821,7 @@
       "position": "QB",
       "rosterId": 7,
       "startedPoints": 124.72,
-      "starts": 8,
+      "starts": 7,
       "weekPoints": null
      }
     ],
@@ -15998,7 +16060,7 @@
       "position": "K",
       "rosterId": 8,
       "startedPoints": 107.0,
-      "starts": 12,
+      "starts": 11,
       "weekPoints": 8.0
      }
     ],
@@ -16585,7 +16647,7 @@
     "position": "QB",
     "rosterId": 7,
     "startedPoints": 124.72,
-    "starts": 8,
+    "starts": 7,
     "weekPoints": null,
     "week": 2,
     "type": "waiver",
@@ -16597,7 +16659,7 @@
     "position": "K",
     "rosterId": 8,
     "startedPoints": 107.0,
-    "starts": 12,
+    "starts": 11,
     "weekPoints": 8.0,
     "week": 2,
     "type": "free_agent",
@@ -16657,7 +16719,7 @@
     "position": "DEF",
     "rosterId": 8,
     "startedPoints": 58.04,
-    "starts": 7,
+    "starts": 6,
     "weekPoints": 9.0,
     "week": 4,
     "type": "free_agent",
@@ -16943,7 +17005,7 @@
    "8": {
     "waiverClaims": 1,
     "waiverWins": 1,
-    "freeAgents": 21,
+    "freeAgents": 23,
     "trades": 0,
     "pickupPoints": 511.52
    }
