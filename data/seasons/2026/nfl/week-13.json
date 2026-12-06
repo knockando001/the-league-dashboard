@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:39:24.985779+00:00",
+  "generatedAt": "2026-12-06T23:29:22.102923+00:00",
   "season": 2026,
   "week": 13,
   "complete": false,
@@ -10,7 +10,7 @@
       "kickoff": "2026-12-06T21:05Z",
       "home": "DEN",
       "away": "MIA",
-      "homeScore": 6,
+      "homeScore": 34,
       "awayScore": 3,
       "final": false
     },
@@ -20,8 +20,8 @@
       "kickoff": "2026-12-06T21:05Z",
       "home": "ARI",
       "away": "PHI",
-      "homeScore": 7,
-      "awayScore": 7,
+      "homeScore": 27,
+      "awayScore": 35,
       "final": false
     },
     {
@@ -30,8 +30,8 @@
       "kickoff": "2026-12-06T21:25Z",
       "home": "MIN",
       "away": "CAR",
-      "homeScore": 3,
-      "awayScore": 0,
+      "homeScore": 20,
+      "awayScore": 3,
       "final": false
     },
     {
@@ -40,8 +40,8 @@
       "kickoff": "2026-12-06T21:25Z",
       "home": "NE",
       "away": "BUF",
-      "homeScore": 7,
-      "awayScore": 0,
+      "homeScore": 23,
+      "awayScore": 10,
       "final": false
     },
     {
