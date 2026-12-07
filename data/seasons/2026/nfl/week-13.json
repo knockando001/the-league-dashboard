@@ -1,47 +1,17 @@
 {
-  "generatedAt": "2026-12-06T23:29:22.102923+00:00",
+  "generatedAt": "2026-12-07T03:05:23.347134+00:00",
   "season": 2026,
   "week": 13,
   "complete": false,
   "games": [
     {
-      "espnId": "401873103",
-      "name": "MIA @ DEN",
-      "kickoff": "2026-12-06T21:05Z",
-      "home": "DEN",
-      "away": "MIA",
-      "homeScore": 34,
+      "espnId": "401873107",
+      "name": "HOU @ PIT",
+      "kickoff": "2026-12-07T01:20Z",
+      "home": "PIT",
+      "away": "HOU",
+      "homeScore": 7,
       "awayScore": 3,
-      "final": false
-    },
-    {
-      "espnId": "401873104",
-      "name": "PHI @ ARI",
-      "kickoff": "2026-12-06T21:05Z",
-      "home": "ARI",
-      "away": "PHI",
-      "homeScore": 27,
-      "awayScore": 35,
-      "final": false
-    },
-    {
-      "espnId": "401873106",
-      "name": "CAR @ MIN",
-      "kickoff": "2026-12-06T21:25Z",
-      "home": "MIN",
-      "away": "CAR",
-      "homeScore": 20,
-      "awayScore": 3,
-      "final": false
-    },
-    {
-      "espnId": "401873105",
-      "name": "BUF @ NE",
-      "kickoff": "2026-12-06T21:25Z",
-      "home": "NE",
-      "away": "BUF",
-      "homeScore": 23,
-      "awayScore": 10,
       "final": false
     },
     {
@@ -115,14 +85,44 @@
       "final": true
     },
     {
-      "espnId": "401873107",
-      "name": "HOU @ PIT",
-      "kickoff": "2026-12-07T01:20Z",
-      "home": "PIT",
-      "away": "HOU",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
+      "espnId": "401873103",
+      "name": "MIA @ DEN",
+      "kickoff": "2026-12-06T21:05Z",
+      "home": "DEN",
+      "away": "MIA",
+      "homeScore": 41,
+      "awayScore": 10,
+      "final": true
+    },
+    {
+      "espnId": "401873104",
+      "name": "PHI @ ARI",
+      "kickoff": "2026-12-06T21:05Z",
+      "home": "ARI",
+      "away": "PHI",
+      "homeScore": 39,
+      "awayScore": 38,
+      "final": true
+    },
+    {
+      "espnId": "401873106",
+      "name": "CAR @ MIN",
+      "kickoff": "2026-12-06T21:25Z",
+      "home": "MIN",
+      "away": "CAR",
+      "homeScore": 30,
+      "awayScore": 17,
+      "final": true
+    },
+    {
+      "espnId": "401873105",
+      "name": "BUF @ NE",
+      "kickoff": "2026-12-06T21:25Z",
+      "home": "NE",
+      "away": "BUF",
+      "homeScore": 26,
+      "awayScore": 24,
+      "final": true
     },
     {
       "espnId": "401873096",
@@ -306,6 +306,11 @@
       "opponent": "ARI",
       "date": "2026-12-06"
     },
+    "5846": {
+      "team": "PIT",
+      "opponent": "HOU",
+      "date": "2026-12-06"
+    },
     "5850": {
       "team": "GB",
       "opponent": "NO",
@@ -324,6 +329,11 @@
     "7547": {
       "team": "DET",
       "opponent": "ATL",
+      "date": "2026-12-06"
+    },
+    "7600": {
+      "team": "PIT",
+      "opponent": "HOU",
       "date": "2026-12-06"
     },
     "8112": {
@@ -396,6 +406,11 @@
       "opponent": "BUF",
       "date": "2026-12-06"
     },
+    "5892": {
+      "team": "HOU",
+      "opponent": "PIT",
+      "date": "2026-12-06"
+    },
     "5947": {
       "team": "JAX",
       "opponent": "CHI",
@@ -421,9 +436,19 @@
       "opponent": "PHI",
       "date": "2026-12-06"
     },
+    "8228": {
+      "team": "PIT",
+      "opponent": "HOU",
+      "date": "2026-12-06"
+    },
     "9221": {
       "team": "DET",
       "opponent": "ATL",
+      "date": "2026-12-06"
+    },
+    "9758": {
+      "team": "HOU",
+      "opponent": "PIT",
       "date": "2026-12-06"
     },
     "MIN": {
@@ -431,9 +456,19 @@
       "opponent": "CAR",
       "date": "2026-12-06"
     },
+    "PIT": {
+      "team": "PIT",
+      "opponent": "HOU",
+      "date": "2026-12-06"
+    },
     "10859": {
       "team": "DET",
       "opponent": "ATL",
+      "date": "2026-12-06"
+    },
+    "12474": {
+      "team": "HOU",
+      "opponent": "PIT",
       "date": "2026-12-06"
     },
     "12506": {
@@ -456,6 +491,11 @@
       "opponent": "ATL",
       "date": "2026-12-06"
     },
+    "3451": {
+      "team": "HOU",
+      "opponent": "PIT",
+      "date": "2026-12-06"
+    },
     "4034": {
       "team": "SF",
       "opponent": "NYG",
@@ -466,6 +506,11 @@
       "opponent": "CLE",
       "date": "2026-12-06"
     },
+    "7569": {
+      "team": "HOU",
+      "opponent": "PIT",
+      "date": "2026-12-06"
+    },
     "7594": {
       "team": "CAR",
       "opponent": "MIN",
@@ -474,6 +519,11 @@
     "8131": {
       "team": "NYG",
       "opponent": "SF",
+      "date": "2026-12-06"
+    },
+    "9502": {
+      "team": "HOU",
+      "opponent": "PIT",
       "date": "2026-12-06"
     },
     "9509": {
