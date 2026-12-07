@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:26:26.146297+00:00",
+  "generatedAt": "2026-12-07T08:47:53.117467+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "in_season",
@@ -239,6 +239,9 @@
     "last_pinned_message_id": "1398407155169656845",
     "last_read_id": null,
     "previous_league_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -257,9 +260,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
@@ -16782,12 +16782,12 @@
         "adds": {
           "7553": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "9487": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -16808,12 +16808,12 @@
         "adds": {
           "11635": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "11834": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -16834,12 +16834,12 @@
         "adds": {
           "6130": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "8136": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -16860,12 +16860,12 @@
         "adds": {
           "8132": 4
         },
-        "consenter_ids": [
-          4
-        ],
         "drops": {
           "4017": 4
         },
+        "consenter_ids": [
+          4
+        ],
         "roster_ids": [
           4
         ],
@@ -16886,12 +16886,12 @@
         "adds": {
           "DET": 8
         },
-        "consenter_ids": [
-          8
-        ],
         "drops": {
           "CHI": 8
         },
+        "consenter_ids": [
+          8
+        ],
         "roster_ids": [
           8
         ],
@@ -16912,12 +16912,12 @@
         "adds": {
           "13968": 8
         },
-        "consenter_ids": [
-          8
-        ],
         "drops": {
           "6083": 8
         },
+        "consenter_ids": [
+          8
+        ],
         "roster_ids": [
           8
         ],
@@ -16938,12 +16938,12 @@
         "adds": {
           "4993": 8
         },
-        "consenter_ids": [
-          8
-        ],
         "drops": {
           "2505": 8
         },
+        "consenter_ids": [
+          8
+        ],
         "roster_ids": [
           8
         ],
@@ -16962,12 +16962,12 @@
         "creator": "1398643051898880000",
         "transaction_id": "1434285694854918144",
         "adds": null,
-        "consenter_ids": [
-          8
-        ],
         "drops": {
           "7002": 8
         },
+        "consenter_ids": [
+          8
+        ],
         "roster_ids": [
           8
         ],
@@ -16988,10 +16988,10 @@
         "adds": {
           "BUF": 6
         },
+        "drops": null,
         "consenter_ids": [
           6
         ],
-        "drops": null,
         "roster_ids": [
           6
         ],
@@ -17012,12 +17012,12 @@
         "adds": {
           "CIN": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "WAS": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
