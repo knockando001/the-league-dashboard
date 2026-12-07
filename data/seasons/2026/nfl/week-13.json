@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-12-07T03:05:23.347134+00:00",
+  "generatedAt": "2026-12-07T04:26:26.617765+00:00",
   "season": 2026,
   "week": 13,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873107",
-      "name": "HOU @ PIT",
-      "kickoff": "2026-12-07T01:20Z",
-      "home": "PIT",
-      "away": "HOU",
-      "homeScore": 7,
-      "awayScore": 3,
-      "final": false
-    },
     {
       "espnId": "401873098",
       "name": "DET @ ATL",
@@ -122,6 +112,16 @@
       "away": "BUF",
       "homeScore": 26,
       "awayScore": 24,
+      "final": true
+    },
+    {
+      "espnId": "401873107",
+      "name": "HOU @ PIT",
+      "kickoff": "2026-12-07T01:20Z",
+      "home": "PIT",
+      "away": "HOU",
+      "homeScore": 13,
+      "awayScore": 10,
       "final": true
     },
     {

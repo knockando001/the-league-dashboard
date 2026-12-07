@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:05:23.463064+00:00",
+ "generatedAt": "2026-12-07T04:26:26.709923+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 13,
@@ -10175,16 +10175,16 @@
      "teams": [
       {
        "rosterId": 2,
-       "points": 107.92,
-       "optimal": 114.0,
-       "coach": 0.9467,
-       "benchPoints": 32.5,
+       "points": 108.92,
+       "optimal": 115.0,
+       "coach": 0.9471,
+       "benchPoints": 31.1,
        "timeline": [
         0.0,
         68.62,
         104.92,
-        107.92,
-        107.92
+        108.92,
+        108.92
        ],
        "topStarters": [
         {
@@ -10217,22 +10217,22 @@
          "playerId": "PIT",
          "name": "Pittsburgh Steelers",
          "position": "DEF",
-         "points": 11.48
+         "points": 9.48
         }
        ]
       },
       {
        "rosterId": 8,
-       "points": 86.12,
-       "optimal": 129.58,
-       "coach": 0.6646,
-       "benchPoints": 71.5,
+       "points": 91.8,
+       "optimal": 131.28,
+       "coach": 0.6993,
+       "benchPoints": 75.5,
        "timeline": [
         0.0,
         39.18,
         80.98,
-        86.12,
-        86.12
+        91.8,
+        91.8
        ],
        "topStarters": [
         {
@@ -10272,24 +10272,24 @@
      ],
      "winner": null,
      "leader": 2,
-     "margin": 21.8,
-     "total": 194.04
+     "margin": 17.12,
+     "total": 200.72
     },
     {
      "matchupId": 2,
      "teams": [
       {
        "rosterId": 5,
-       "points": 63.68,
-       "optimal": 66.8,
-       "coach": 0.9533,
+       "points": 63.88,
+       "optimal": 67.0,
+       "coach": 0.9534,
        "benchPoints": 13.42,
        "timeline": [
         0.0,
         32.3,
         57.98,
-        63.68,
-        63.68
+        63.88,
+        63.88
        ],
        "topStarters": [
         {
@@ -10328,16 +10328,16 @@
       },
       {
        "rosterId": 7,
-       "points": 55.4,
-       "optimal": 68.7,
-       "coach": 0.8064,
+       "points": 61.5,
+       "optimal": 71.1,
+       "coach": 0.865,
        "benchPoints": 23.9,
        "timeline": [
         0.0,
         43.6,
         52.8,
-        55.4,
-        55.4
+        61.5,
+        61.5
        ],
        "topStarters": [
         {
@@ -10377,8 +10377,8 @@
      ],
      "winner": null,
      "leader": 5,
-     "margin": 8.28,
-     "total": 119.08
+     "margin": 2.38,
+     "total": 125.38
     },
     {
      "matchupId": 3,
@@ -10388,7 +10388,7 @@
        "points": 111.46,
        "optimal": 127.36,
        "coach": 0.8752,
-       "benchPoints": 41.3,
+       "benchPoints": 43.6,
        "timeline": [
         27.0,
         109.96,
@@ -10600,12 +10600,12 @@
     "lowScore": {
      "rosterId": 7,
      "team": "Potega Wesiory",
-     "points": 55.4
+     "points": 61.5
     },
     "bestCoach": {
      "rosterId": 5,
      "team": "DonTeam Kielce",
-     "coach": 0.9533
+     "coach": 0.9534
     },
     "mostLeftOnBench": {
      "rosterId": 6,
@@ -12781,7 +12781,7 @@
       "name": "DK Metcalf",
       "position": "WR",
       "rosterId": 5,
-      "startedPoints": 29.3,
+      "startedPoints": 29.5,
       "starts": 5,
       "weekPoints": 0.4
      }
@@ -15066,7 +15066,7 @@
       "name": "C.J. Stroud",
       "position": "QB",
       "rosterId": 8,
-      "startedPoints": 104.04,
+      "startedPoints": 109.72,
       "starts": 6,
       "weekPoints": null
      }
@@ -16845,6 +16845,18 @@
     "team": "Potega Wesiory"
    },
    {
+    "playerId": "9758",
+    "name": "C.J. Stroud",
+    "position": "QB",
+    "rosterId": 8,
+    "startedPoints": 109.72,
+    "starts": 6,
+    "weekPoints": null,
+    "week": 4,
+    "type": "free_agent",
+    "team": "Kiki Owls"
+   },
+   {
     "playerId": "6083",
     "name": "Matt Gay",
     "position": "K",
@@ -16853,18 +16865,6 @@
     "starts": 11,
     "weekPoints": 8.0,
     "week": 2,
-    "type": "free_agent",
-    "team": "Kiki Owls"
-   },
-   {
-    "playerId": "9758",
-    "name": "C.J. Stroud",
-    "position": "QB",
-    "rosterId": 8,
-    "startedPoints": 104.04,
-    "starts": 6,
-    "weekPoints": null,
-    "week": 4,
     "type": "free_agent",
     "team": "Kiki Owls"
    },
@@ -17191,14 +17191,14 @@
     "waiverWins": 0,
     "freeAgents": 11,
     "trades": 0,
-    "pickupPoints": 118.88
+    "pickupPoints": 119.08
    },
    "8": {
     "waiverClaims": 1,
     "waiverWins": 1,
     "freeAgents": 23,
     "trades": 0,
-    "pickupPoints": 583.34
+    "pickupPoints": 589.02
    }
   }
  },
