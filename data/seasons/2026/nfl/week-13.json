@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-12-08T04:51:24.939724+00:00",
+  "generatedAt": "2026-12-08T11:09:38.670811+00:00",
   "season": 2026,
   "week": 13,
-  "complete": false,
+  "complete": true,
   "games": [
-    {
-      "espnId": "401873108",
-      "name": "DAL @ SEA",
-      "kickoff": "2026-12-08T01:15Z",
-      "home": "SEA",
-      "away": "DAL",
-      "homeScore": 36,
-      "awayScore": 10,
-      "final": true
-    },
     {
       "espnId": "401873096",
       "name": "KC @ LAR",
@@ -141,6 +131,16 @@
       "home": "PIT",
       "away": "HOU",
       "homeScore": 13,
+      "awayScore": 10,
+      "final": true
+    },
+    {
+      "espnId": "401873108",
+      "name": "DAL @ SEA",
+      "kickoff": "2026-12-08T01:15Z",
+      "home": "SEA",
+      "away": "DAL",
+      "homeScore": 36,
       "awayScore": 10,
       "final": true
     }
