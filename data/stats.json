@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T14:50:15.936710+00:00",
+ "generatedAt": "2026-12-08T04:51:25.075704+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 13,
@@ -10178,7 +10178,7 @@
        "points": 108.92,
        "optimal": 115.0,
        "coach": 0.9471,
-       "benchPoints": 31.1,
+       "benchPoints": 34.4,
        "timeline": [
         0.0,
         68.62,
@@ -10280,16 +10280,16 @@
      "teams": [
       {
        "rosterId": 5,
-       "points": 63.88,
-       "optimal": 67.0,
-       "coach": 0.9534,
+       "points": 67.88,
+       "optimal": 71.0,
+       "coach": 0.9561,
        "benchPoints": 13.42,
        "timeline": [
         0.0,
         32.3,
         57.98,
         63.88,
-        63.88
+        67.88
        ],
        "topStarters": [
         {
@@ -10328,16 +10328,16 @@
       },
       {
        "rosterId": 7,
-       "points": 61.5,
-       "optimal": 71.1,
-       "coach": 0.865,
-       "benchPoints": 23.9,
+       "points": 63.8,
+       "optimal": 75.52,
+       "coach": 0.8448,
+       "benchPoints": 28.72,
        "timeline": [
         0.0,
         43.6,
         52.8,
         61.5,
-        61.5
+        63.8
        ],
        "topStarters": [
         {
@@ -10367,18 +10367,18 @@
          "points": 12.4
         },
         {
-         "playerId": "12495",
-         "name": "Ollie Gordon II",
-         "position": "RB",
-         "points": 3.6
+         "playerId": "3294",
+         "name": "Dak Prescott",
+         "position": "QB",
+         "points": 4.82
         }
        ]
       }
      ],
      "winner": null,
      "leader": 5,
-     "margin": 2.38,
-     "total": 125.38
+     "margin": 4.08,
+     "total": 131.68
     },
     {
      "matchupId": 3,
@@ -10433,16 +10433,16 @@
       },
       {
        "rosterId": 4,
-       "points": 94.82,
-       "optimal": 107.12,
-       "coach": 0.8852,
+       "points": 98.02,
+       "optimal": 107.32,
+       "coach": 0.9133,
        "benchPoints": 26.4,
        "timeline": [
         0.0,
         65.02,
         94.82,
         94.82,
-        94.82
+        98.02
        ],
        "topStarters": [
         {
@@ -10482,24 +10482,72 @@
      ],
      "winner": null,
      "leader": 1,
-     "margin": 16.64,
-     "total": 206.28
+     "margin": 13.44,
+     "total": 209.48
     },
     {
      "matchupId": 4,
      "teams": [
       {
+       "rosterId": 6,
+       "points": 108.76,
+       "optimal": 151.58,
+       "coach": 0.7175,
+       "benchPoints": 63.68,
+       "timeline": [
+        0.0,
+        21.46,
+        69.36,
+        69.36,
+        108.76
+       ],
+       "topStarters": [
+        {
+         "playerId": "6794",
+         "name": "Justin Jefferson",
+         "position": "WR",
+         "points": 27.9
+        },
+        {
+         "playerId": "9753",
+         "name": "Zach Charbonnet",
+         "position": "RB",
+         "points": 23.5
+        },
+        {
+         "playerId": "6786",
+         "name": "CeeDee Lamb",
+         "position": "WR",
+         "points": 15.9
+        }
+       ],
+       "topBench": [
+        {
+         "playerId": "4866",
+         "name": "Saquon Barkley",
+         "position": "RB",
+         "points": 22.8
+        },
+        {
+         "playerId": "1166",
+         "name": "Kirk Cousins",
+         "position": "QB",
+         "points": 20.68
+        }
+       ]
+      },
+      {
        "rosterId": 3,
-       "points": 94.84,
+       "points": 99.44,
        "optimal": 102.54,
-       "coach": 0.9249,
+       "coach": 0.9698,
        "benchPoints": 43.94,
        "timeline": [
         5.2,
         54.06,
         94.84,
         94.84,
-        94.84
+        99.44
        ],
        "topStarters": [
         {
@@ -10535,60 +10583,12 @@
          "points": 10.24
         }
        ]
-      },
-      {
-       "rosterId": 6,
-       "points": 69.36,
-       "optimal": 121.08,
-       "coach": 0.5728,
-       "benchPoints": 63.68,
-       "timeline": [
-        0.0,
-        21.46,
-        69.36,
-        69.36,
-        69.36
-       ],
-       "topStarters": [
-        {
-         "playerId": "6794",
-         "name": "Justin Jefferson",
-         "position": "WR",
-         "points": 27.9
-        },
-        {
-         "playerId": "11792",
-         "name": "Will Reichard",
-         "position": "K",
-         "points": 14.0
-        },
-        {
-         "playerId": "5967",
-         "name": "Tony Pollard",
-         "position": "RB",
-         "points": 10.7
-        }
-       ],
-       "topBench": [
-        {
-         "playerId": "4866",
-         "name": "Saquon Barkley",
-         "position": "RB",
-         "points": 22.8
-        },
-        {
-         "playerId": "1166",
-         "name": "Kirk Cousins",
-         "position": "QB",
-         "points": 20.68
-        }
-       ]
       }
      ],
      "winner": null,
-     "leader": 3,
-     "margin": 25.48,
-     "total": 164.2
+     "leader": 6,
+     "margin": 9.32,
+     "total": 208.2
     }
    ],
    "awards": {
@@ -10600,18 +10600,18 @@
     "lowScore": {
      "rosterId": 7,
      "team": "Potega Wesiory",
-     "points": 61.5
+     "points": 63.8
     },
     "bestCoach": {
-     "rosterId": 5,
-     "team": "DonTeam Kielce",
-     "coach": 0.9534
+     "rosterId": 3,
+     "team": "Flota Oksywie",
+     "coach": 0.9698
     },
     "mostLeftOnBench": {
      "rosterId": 6,
      "team": "Agroplon Gluszyna",
-     "left": 51.72,
-     "coach": 0.5728
+     "left": 42.82,
+     "coach": 0.7175
     },
     "playerOfWeek": {
      "playerId": "8183",
@@ -10677,13 +10677,13 @@
      0
     ],
     "3": [
-     5,
-     2,
+     4,
+     3,
      0
     ],
     "4": [
-     4,
      3,
+     4,
      0
     ],
     "5": [
@@ -10692,8 +10692,8 @@
      0
     ],
     "6": [
-     2,
      5,
+     2,
      0
     ],
     "7": [
@@ -10702,8 +10702,8 @@
      0
     ],
     "8": [
-     3,
-     4,
+     2,
+     5,
      0
     ]
    }
@@ -11310,7 +11310,7 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "rosterId": 6,
-      "startedPoints": 0.0,
+      "startedPoints": 23.5,
       "starts": 1,
       "weekPoints": null
      }
@@ -17163,7 +17163,7 @@
     "waiverWins": 7,
     "freeAgents": 13,
     "trades": 0,
-    "pickupPoints": 189.14
+    "pickupPoints": 212.64
    },
    "3": {
     "waiverClaims": 14,

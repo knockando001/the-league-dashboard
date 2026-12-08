@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:50:15.412149+00:00",
+  "generatedAt": "2026-12-08T04:51:24.467734+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "in_season",
@@ -73,10 +73,6 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
-    "shard": 125,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -227,8 +223,11 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 125,
+    "sport": "nfl",
     "last_message_id": "1435359086404177920",
-    "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -238,10 +237,10 @@
     "last_message_time": 1796578783182,
     "last_pinned_message_id": "1398407155169656845",
     "last_read_id": null,
+    "draft_id": "1397593466170523648",
     "previous_league_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -260,15 +259,16 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
     "week": 13,
-    "leg": 13,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 13,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -10445,7 +10445,7 @@
         "bench": [
           {
             "playerId": "11783",
-            "points": 0.0
+            "points": 3.3
           },
           {
             "playerId": "13281",
@@ -10473,7 +10473,7 @@
           }
         ],
         "playersPoints": {
-          "11783": 0.0,
+          "11783": 3.3,
           "12501": 19.6,
           "12533": 10.9,
           "13281": 3.8,
@@ -10499,7 +10499,7 @@
         "ownerId": "1395937838859579392",
         "ownerName": "knockando",
         "teamName": "Flota Oksywie",
-        "points": 94.84,
+        "points": 99.44,
         "customPoints": null,
         "starters": [
           {
@@ -10512,7 +10512,7 @@
           },
           {
             "playerId": "7588",
-            "points": 0.0
+            "points": 4.6
           },
           {
             "playerId": "10229",
@@ -10587,7 +10587,7 @@
           "6801": 0.0,
           "6804": 22.76,
           "7042": 7.0,
-          "7588": 0.0,
+          "7588": 4.6,
           "8138": 12.3,
           "9228": 20.2,
           "PHI": 14.68
@@ -10601,7 +10601,7 @@
         "ownerId": "1398407279245524992",
         "ownerName": "kiler7775",
         "teamName": "Gdynia Moustache Admirers",
-        "points": 94.82,
+        "points": 98.02,
         "customPoints": null,
         "starters": [
           {
@@ -10618,7 +10618,7 @@
           },
           {
             "playerId": "9488",
-            "points": 0.0
+            "points": 3.2
           },
           {
             "playerId": "12519",
@@ -10689,7 +10689,7 @@
           "8183": 28.32,
           "8210": 1.2,
           "8408": 11.5,
-          "9488": 0.0,
+          "9488": 3.2,
           "9997": 0.0,
           "DEN": 10.0,
           "KC": 8.0
@@ -10703,7 +10703,7 @@
         "ownerId": "1399810563806142464",
         "ownerName": "DonTeamKielce",
         "teamName": "DonTeam Kielce",
-        "points": 63.88,
+        "points": 67.88,
         "customPoints": null,
         "starters": [
           {
@@ -10736,7 +10736,7 @@
           },
           {
             "playerId": "11533",
-            "points": 0.0
+            "points": 4.0
           },
           {
             "playerId": "MIN",
@@ -10774,7 +10774,7 @@
           }
         ],
         "playersPoints": {
-          "11533": 0.0,
+          "11533": 4.0,
           "11635": 11.2,
           "12481": 0.0,
           "12506": 6.1,
@@ -10800,7 +10800,7 @@
         "ownerId": "1399409218053783552",
         "ownerName": "AgroplonGluszyna",
         "teamName": "Agroplon Gluszyna",
-        "points": 69.36,
+        "points": 108.76,
         "customPoints": null,
         "starters": [
           {
@@ -10821,7 +10821,7 @@
           },
           {
             "playerId": "6786",
-            "points": 0.0
+            "points": 15.9
           },
           {
             "playerId": "9484",
@@ -10829,7 +10829,7 @@
           },
           {
             "playerId": "9753",
-            "points": 0.0
+            "points": 23.5
           },
           {
             "playerId": "11792",
@@ -10883,13 +10883,13 @@
           "2216": 5.4,
           "4866": 22.8,
           "5967": 10.7,
-          "6786": 0.0,
+          "6786": 15.9,
           "6790": 3.5,
           "6794": 27.9,
           "6813": 0.0,
           "7523": 5.56,
           "9484": 1.7,
-          "9753": 0.0,
+          "9753": 23.5,
           "BUF": 6.0,
           "JAX": 2.0
         }
@@ -10902,7 +10902,7 @@
         "ownerId": "1398370307936354304",
         "ownerName": "PotegaWesiory",
         "teamName": "Potega Wesiory",
-        "points": 61.5,
+        "points": 63.8,
         "customPoints": null,
         "starters": [
           {
@@ -10923,7 +10923,7 @@
           },
           {
             "playerId": "8137",
-            "points": 0.0
+            "points": 2.3
           },
           {
             "playerId": "8131",
@@ -10957,7 +10957,7 @@
           },
           {
             "playerId": "3294",
-            "points": 0.0
+            "points": 4.82
           },
           {
             "playerId": "4983",
@@ -10977,7 +10977,7 @@
           "11646": 1.0,
           "12495": 3.6,
           "1466": 3.4,
-          "3294": 0.0,
+          "3294": 4.82,
           "4983": 3.5,
           "5859": 0.0,
           "7543": 12.4,
@@ -10985,7 +10985,7 @@
           "7594": 9.2,
           "7839": 4.0,
           "8131": 11.7,
-          "8137": 0.0,
+          "8137": 2.3,
           "8228": 8.7,
           "9224": 6.3,
           "CIN": 4.0
