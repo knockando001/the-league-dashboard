@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:51:23.436528+00:00",
+  "generatedAt": "2026-12-09T17:42:44.089361+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -5750,7 +5750,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "IND",
+      "team": null,
       "active": true
     },
     "810": {
@@ -9334,7 +9334,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "ARI",
+      "team": null,
       "active": true
     },
     "2346": {
@@ -17462,7 +17462,7 @@
       "fantasyPositions": [
         "QB"
       ],
-      "team": null,
+      "team": "NE",
       "active": true
     },
     "7573": {
@@ -18677,7 +18677,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "PHI",
+      "team": null,
       "active": true
     },
     "7578": {
@@ -23521,7 +23521,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "MIA",
       "active": true
     },
     "4997": {
@@ -27076,7 +27076,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "SEA",
       "active": true
     },
     "13227": {
@@ -28426,7 +28426,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "PHI",
       "active": true
     },
     "11637": {
@@ -28471,7 +28471,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "PHI",
+      "team": null,
       "active": true
     },
     "8559": {
@@ -31866,7 +31866,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "NO",
       "active": true
     },
     "4342": {
@@ -32298,7 +32298,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "BAL",
       "active": true
     },
     "11536": {
@@ -35205,7 +35205,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "NO",
       "active": true
     },
     "13778": {
@@ -36187,7 +36187,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": "NO",
+      "team": null,
       "active": true
     },
     "2065": {
@@ -36371,12 +36371,12 @@
       "active": true
     },
     "12826": {
-      "name": "Ulysses Bentley",
+      "name": "Ulysses Bentley IV",
       "position": "RB",
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "CLE",
       "active": true
     },
     "11566": {
@@ -37942,7 +37942,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "MIA",
       "active": true
     },
     "2217": {

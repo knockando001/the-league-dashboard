@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T03:24:39.595003+00:00",
+  "generatedAt": "2026-12-09T17:42:45.721429+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
-  "status": "in_season",
+  "status": "post_season",
   "league": {
     "name": "The League",
-    "status": "in_season",
+    "status": "post_season",
     "metadata": {
       "auto_continue": "on",
       "imported_history": "true",
@@ -73,6 +73,11 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
+    "last_message_id": "1436317046496305152",
+    "sport": "nfl",
+    "shard": 125,
+    "season": "2026",
+    "season_type": "regular",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -223,22 +228,20 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 125,
-    "sport": "nfl",
-    "last_message_id": "1436068257940389888",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796747862853,
+    "last_message_time": 1796807178666,
     "last_pinned_message_id": "1398407155169656845",
     "last_read_id": null,
     "draft_id": "1397593466170523648",
     "previous_league_id": null,
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -257,10 +260,7 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
+    "loser_bracket_id": 1436273869739560960,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
@@ -272,7 +272,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 13,
+    "display_week": 14,
     "league_create_season": "2027",
     "season_has_scores": true
   },
@@ -435,7 +435,7 @@
         "8167",
         "7569",
         "4217",
-        "12527",
+        "11586",
         "11786",
         "TB"
       ]
@@ -472,11 +472,11 @@
       "starters": [
         "8183",
         "4034",
-        "10219",
+        "8150",
         "9488",
-        "12519",
-        "8210",
-        "8132",
+        "8148",
+        "12518",
+        "9997",
         "2020",
         "DEN"
       ]
@@ -551,13 +551,13 @@
         "PIT"
       ],
       "starters": [
-        "6770",
+        "3163",
         "7611",
         "13345",
         "12501",
         "8112",
         "8130",
-        "12533",
+        "3198",
         "3451",
         "GB"
       ]
@@ -578,7 +578,6 @@
         "11604",
         "12490",
         "12534",
-        "421",
         "5844",
         "5850",
         "5872",
@@ -596,8 +595,8 @@
         "8138",
         "11584",
         "10229",
-        "5947",
-        "5844",
+        "6801",
+        "11604",
         "12534",
         "7042",
         "PHI"
@@ -11093,7 +11092,7 @@
       {
         "season": 2026,
         "week": 14,
-        "matchupId": 2,
+        "matchupId": 1,
         "rosterId": 1,
         "ownerId": "1397299609897836544",
         "ownerName": "milijon",
@@ -11126,7 +11125,7 @@
             "points": 0.0
           },
           {
-            "playerId": "12527",
+            "playerId": "11586",
             "points": 0.0
           },
           {
@@ -11144,15 +11143,15 @@
             "points": 0.0
           },
           {
-            "playerId": "11586",
-            "points": 0.0
-          },
-          {
             "playerId": "12512",
             "points": 0.0
           },
           {
             "playerId": "12526",
+            "points": 0.0
+          },
+          {
+            "playerId": "12527",
             "points": 0.0
           },
           {
@@ -11204,7 +11203,7 @@
         "customPoints": null,
         "starters": [
           {
-            "playerId": "6770",
+            "playerId": "3163",
             "points": 0.0
           },
           {
@@ -11228,7 +11227,7 @@
             "points": 0.0
           },
           {
-            "playerId": "12533",
+            "playerId": "3198",
             "points": 0.0
           },
           {
@@ -11246,15 +11245,15 @@
             "points": 0.0
           },
           {
+            "playerId": "12533",
+            "points": 0.0
+          },
+          {
             "playerId": "13281",
             "points": 0.0
           },
           {
-            "playerId": "3163",
-            "points": 0.0
-          },
-          {
-            "playerId": "3198",
+            "playerId": "6770",
             "points": 0.0
           },
           {
@@ -11317,11 +11316,11 @@
             "points": 0.0
           },
           {
-            "playerId": "5947",
+            "playerId": "6801",
             "points": 0.0
           },
           {
-            "playerId": "5844",
+            "playerId": "11604",
             "points": 0.0
           },
           {
@@ -11339,15 +11338,11 @@
         ],
         "bench": [
           {
-            "playerId": "11604",
-            "points": 0.0
-          },
-          {
             "playerId": "12490",
             "points": 0.0
           },
           {
-            "playerId": "421",
+            "playerId": "5844",
             "points": 0.0
           },
           {
@@ -11359,7 +11354,7 @@
             "points": 0.0
           },
           {
-            "playerId": "6801",
+            "playerId": "5947",
             "points": 0.0
           },
           {
@@ -11377,7 +11372,6 @@
           "11604": 0.0,
           "12490": 0.0,
           "12534": 0.0,
-          "421": 0.0,
           "5844": 0.0,
           "5850": 0.0,
           "5872": 0.0,
@@ -11394,7 +11388,7 @@
       {
         "season": 2026,
         "week": 14,
-        "matchupId": 4,
+        "matchupId": 2,
         "rosterId": 4,
         "ownerId": "1398407279245524992",
         "ownerName": "kiler7775",
@@ -11411,7 +11405,7 @@
             "points": 0.0
           },
           {
-            "playerId": "10219",
+            "playerId": "8150",
             "points": 0.0
           },
           {
@@ -11419,15 +11413,15 @@
             "points": 0.0
           },
           {
-            "playerId": "12519",
+            "playerId": "8148",
             "points": 0.0
           },
           {
-            "playerId": "8210",
+            "playerId": "12518",
             "points": 0.0
           },
           {
-            "playerId": "8132",
+            "playerId": "9997",
             "points": 0.0
           },
           {
@@ -11441,7 +11435,11 @@
         ],
         "bench": [
           {
-            "playerId": "12518",
+            "playerId": "10219",
+            "points": 0.0
+          },
+          {
+            "playerId": "12519",
             "points": 0.0
           },
           {
@@ -11453,19 +11451,15 @@
             "points": 0.0
           },
           {
-            "playerId": "8148",
+            "playerId": "8132",
             "points": 0.0
           },
           {
-            "playerId": "8150",
+            "playerId": "8210",
             "points": 0.0
           },
           {
             "playerId": "8408",
-            "points": 0.0
-          },
-          {
-            "playerId": "9997",
             "points": 0.0
           },
           {
@@ -11496,7 +11490,7 @@
       {
         "season": 2026,
         "week": 14,
-        "matchupId": 1,
+        "matchupId": 4,
         "rosterId": 5,
         "ownerId": "1399810563806142464",
         "ownerName": "DonTeamKielce",
@@ -11593,7 +11587,7 @@
       {
         "season": 2026,
         "week": 14,
-        "matchupId": 4,
+        "matchupId": 2,
         "rosterId": 6,
         "ownerId": "1399409218053783552",
         "ownerName": "AgroplonGluszyna",
@@ -11695,7 +11689,7 @@
       {
         "season": 2026,
         "week": 14,
-        "matchupId": 3,
+        "matchupId": 4,
         "rosterId": 7,
         "ownerId": "1398370307936354304",
         "ownerName": "PotegaWesiory",
@@ -11792,7 +11786,7 @@
       {
         "season": 2026,
         "week": 14,
-        "matchupId": 2,
+        "matchupId": 3,
         "rosterId": 8,
         "ownerId": "1398643051898880000",
         "ownerName": "Janaka7",

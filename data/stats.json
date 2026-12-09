@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:24:40.096376+00:00",
+ "generatedAt": "2026-12-09T17:42:46.212733+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 14,
@@ -10692,7 +10692,7 @@
      "position": "RB",
      "rosterId": 4,
      "startedPoints": 19.8,
-     "starts": 2,
+     "starts": 1,
      "weekPoints": 19.8,
      "type": "free_agent",
      "team": "Gdynia Moustache Admirers"
@@ -10801,85 +10801,6 @@
      "matchupId": 1,
      "teams": [
       {
-       "rosterId": 2,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
-        {
-         "playerId": "6770",
-         "name": "Joe Burrow",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "7611",
-         "name": "Rhamondre Stevenson",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "13345",
-         "name": "Jonah Coleman",
-         "position": "RB",
-         "points": 0.0
-        }
-       ],
-       "topBench": []
-      },
-      {
-       "rosterId": 5,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
-        {
-         "playerId": "4984",
-         "name": "Josh Allen",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "6130",
-         "name": "Devin Singletary",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "12507",
-         "name": "Omarion Hampton",
-         "position": "RB",
-         "points": 0.0
-        }
-       ],
-       "topBench": []
-      }
-     ],
-     "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
-    },
-    {
-     "matchupId": 2,
-     "teams": [
-      {
        "rosterId": 1,
        "points": 0.0,
        "optimal": 0.0,
@@ -10915,7 +10836,7 @@
        "topBench": []
       },
       {
-       "rosterId": 8,
+       "rosterId": 2,
        "points": 0.0,
        "optimal": 0.0,
        "coach": null,
@@ -10929,20 +10850,99 @@
        ],
        "topStarters": [
         {
-         "playerId": "9758",
-         "name": "C.J. Stroud",
+         "playerId": "3163",
+         "name": "Jared Goff",
          "position": "QB",
          "points": 0.0
         },
         {
-         "playerId": "9509",
-         "name": "Bijan Robinson",
+         "playerId": "7611",
+         "name": "Rhamondre Stevenson",
          "position": "RB",
          "points": 0.0
         },
         {
-         "playerId": "4199",
-         "name": "Aaron Jones Sr.",
+         "playerId": "13345",
+         "name": "Jonah Coleman",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      }
+     ],
+     "winner": null,
+     "leader": null,
+     "margin": 0.0,
+     "total": 0.0
+    },
+    {
+     "matchupId": 2,
+     "teams": [
+      {
+       "rosterId": 4,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "8183",
+         "name": "Brock Purdy",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "4034",
+         "name": "Christian McCaffrey",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "8150",
+         "name": "Kyren Williams",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
+       "rosterId": 6,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "7523",
+         "name": "Trevor Lawrence",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "5967",
+         "name": "Tony Pollard",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "6813",
+         "name": "Jonathan Taylor",
          "position": "RB",
          "points": 0.0
         }
@@ -10994,6 +10994,85 @@
        "topBench": []
       },
       {
+       "rosterId": 8,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "9758",
+         "name": "C.J. Stroud",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "9509",
+         "name": "Bijan Robinson",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "4199",
+         "name": "Aaron Jones Sr.",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      }
+     ],
+     "winner": null,
+     "leader": null,
+     "margin": 0.0,
+     "total": 0.0
+    },
+    {
+     "matchupId": 4,
+     "teams": [
+      {
+       "rosterId": 5,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "4984",
+         "name": "Josh Allen",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "6130",
+         "name": "Devin Singletary",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "12507",
+         "name": "Omarion Hampton",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
        "rosterId": 7,
        "points": 0.0,
        "optimal": 0.0,
@@ -11022,85 +11101,6 @@
         {
          "playerId": "8228",
          "name": "Jaylen Warren",
-         "position": "RB",
-         "points": 0.0
-        }
-       ],
-       "topBench": []
-      }
-     ],
-     "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
-    },
-    {
-     "matchupId": 4,
-     "teams": [
-      {
-       "rosterId": 4,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
-        {
-         "playerId": "8183",
-         "name": "Brock Purdy",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "4034",
-         "name": "Christian McCaffrey",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "10219",
-         "name": "Chris Rodriguez Jr.",
-         "position": "RB",
-         "points": 0.0
-        }
-       ],
-       "topBench": []
-      },
-      {
-       "rosterId": 6,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
-        {
-         "playerId": "7523",
-         "name": "Trevor Lawrence",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "5967",
-         "name": "Tony Pollard",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "6813",
-         "name": "Jonathan Taylor",
          "position": "RB",
          "points": 0.0
         }
@@ -11415,7 +11415,7 @@
       "position": "RB",
       "rosterId": 4,
       "startedPoints": 19.8,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 19.8
      }
     ],
@@ -11670,7 +11670,7 @@
       "position": "WR",
       "rosterId": 3,
       "startedPoints": 14.3,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": 6.0
      }
     ],
@@ -11839,7 +11839,7 @@
       "position": "TE",
       "rosterId": 3,
       "startedPoints": 25.6,
-      "starts": 4,
+      "starts": 3,
       "weekPoints": 5.5
      }
     ],
@@ -14609,7 +14609,7 @@
       "position": "WR",
       "rosterId": 4,
       "startedPoints": 24.3,
-      "starts": 3,
+      "starts": 4,
       "weekPoints": null
      }
     ],
@@ -14661,7 +14661,7 @@
       "position": "RB",
       "rosterId": 1,
       "startedPoints": 55.4,
-      "starts": 3,
+      "starts": 4,
       "weekPoints": null
      }
     ],
@@ -15991,7 +15991,7 @@
       "position": "QB",
       "rosterId": 2,
       "startedPoints": 48.42,
-      "starts": 2,
+      "starts": 3,
       "weekPoints": null
      }
     ],
