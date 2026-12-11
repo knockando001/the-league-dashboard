@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T07:25:38.415883+00:00",
+ "generatedAt": "2026-12-11T01:15:17.329679+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 14,
@@ -8189,7 +8189,7 @@
      "position": "K",
      "rosterId": 7,
      "startedPoints": 43.0,
-     "starts": 6,
+     "starts": 5,
      "weekPoints": 13.0,
      "type": "waiver",
      "team": "Potega Wesiory"
@@ -11307,6 +11307,82 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1436850502741553154",
+    "week": 14,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796934364546,
+    "rosterIds": [
+     7
+    ],
+    "adds": [
+     {
+      "playerId": "12492",
+      "name": "Pat Bryant",
+      "position": "WR",
+      "rosterId": 7,
+      "startedPoints": 0.0,
+      "starts": 0,
+      "weekPoints": null
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "11646",
+      "name": "Jalen Coker",
+      "position": "WR",
+      "rosterId": 7
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1436696022301556736",
+    "week": 14,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796897533540,
+    "rosterIds": [
+     6
+    ],
+    "adds": [
+     {
+      "playerId": "12522",
+      "name": "Cam Ward",
+      "position": "QB",
+      "rosterId": 6,
+      "startedPoints": 0.0,
+      "starts": 0,
+      "weekPoints": null
+     }
+    ],
+    "drops": [],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1436695998255616000",
+    "week": 14,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796897527806,
+    "rosterIds": [
+     6
+    ],
+    "adds": [],
+    "drops": [
+     {
+      "playerId": "JAX",
+      "name": "Jacksonville Jaguars",
+      "position": "DEF",
+      "rosterId": 6
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1435359086228033536",
     "week": 13,
     "type": "free_agent",
@@ -11584,7 +11660,7 @@
       "position": "DEF",
       "rosterId": 7,
       "startedPoints": 4.0,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 4.0
      }
     ],
@@ -11694,7 +11770,7 @@
       "position": "DEF",
       "rosterId": 1,
       "startedPoints": 12.2,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": -1.0
      }
     ],
@@ -12664,7 +12740,7 @@
       "position": "K",
       "rosterId": 7,
       "startedPoints": 43.0,
-      "starts": 6,
+      "starts": 5,
       "weekPoints": 13.0
      }
     ],
@@ -17637,7 +17713,7 @@
    "6": {
     "waiverClaims": 15,
     "waiverWins": 7,
-    "freeAgents": 13,
+    "freeAgents": 15,
     "trades": 0,
     "pickupPoints": 212.64
    },
@@ -17658,7 +17734,7 @@
    "7": {
     "waiverClaims": 19,
     "waiverWins": 15,
-    "freeAgents": 7,
+    "freeAgents": 8,
     "trades": 0,
     "pickupPoints": 451.84
    },
