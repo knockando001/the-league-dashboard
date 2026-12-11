@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:15:17.176161+00:00",
+  "generatedAt": "2026-12-11T15:36:52.300673+00:00",
   "season": 2026,
   "week": 14,
   "complete": false,
@@ -10,9 +10,9 @@
       "kickoff": "2026-12-11T01:15Z",
       "home": "NE",
       "away": "MIN",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
+      "homeScore": 9,
+      "awayScore": 10,
+      "final": true
     },
     {
       "espnId": "401873119",
@@ -155,5 +155,51 @@
       "final": false
     }
   ],
-  "players": {}
+  "players": {
+    "1166": {
+      "team": "MIN",
+      "opponent": "NE",
+      "date": "2026-12-10"
+    },
+    "6794": {
+      "team": "MIN",
+      "opponent": "NE",
+      "date": "2026-12-10"
+    },
+    "5859": {
+      "team": "NE",
+      "opponent": "MIN",
+      "date": "2026-12-10"
+    },
+    "MIN": {
+      "team": "MIN",
+      "opponent": "NE",
+      "date": "2026-12-10"
+    },
+    "11792": {
+      "team": "MIN",
+      "opponent": "NE",
+      "date": "2026-12-10"
+    },
+    "7611": {
+      "team": "NE",
+      "opponent": "MIN",
+      "date": "2026-12-10"
+    },
+    "8408": {
+      "team": "MIN",
+      "opponent": "NE",
+      "date": "2026-12-10"
+    },
+    "4199": {
+      "team": "MIN",
+      "opponent": "NE",
+      "date": "2026-12-10"
+    },
+    "5844": {
+      "team": "MIN",
+      "opponent": "NE",
+      "date": "2026-12-10"
+    }
+  }
 }

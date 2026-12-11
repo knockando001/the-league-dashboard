@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T01:15:17.329679+00:00",
+ "generatedAt": "2026-12-11T15:36:52.436616+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 14,
@@ -10801,6 +10801,41 @@
      "matchupId": 1,
      "teams": [
       {
+       "rosterId": 2,
+       "points": 3.5,
+       "optimal": 3.5,
+       "coach": 1.0,
+       "benchPoints": 0.0,
+       "timeline": [
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+       ],
+       "topStarters": [
+        {
+         "playerId": "7611",
+         "name": "Rhamondre Stevenson",
+         "position": "RB",
+         "points": 3.5
+        },
+        {
+         "playerId": "3163",
+         "name": "Jared Goff",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "13345",
+         "name": "Jonah Coleman",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
        "rosterId": 1,
        "points": 0.0,
        "optimal": 0.0,
@@ -10834,57 +10869,64 @@
         }
        ],
        "topBench": []
-      },
-      {
-       "rosterId": 2,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
-        {
-         "playerId": "3163",
-         "name": "Jared Goff",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "7611",
-         "name": "Rhamondre Stevenson",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "13345",
-         "name": "Jonah Coleman",
-         "position": "RB",
-         "points": 0.0
-        }
-       ],
-       "topBench": []
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 2,
+     "margin": 3.5,
+     "total": 3.5
     },
     {
      "matchupId": 2,
      "teams": [
       {
+       "rosterId": 6,
+       "points": 14.3,
+       "optimal": 15.84,
+       "coach": 0.9028,
+       "benchPoints": 1.54,
+       "timeline": [
+        14.3,
+        14.3,
+        14.3,
+        14.3,
+        14.3
+       ],
+       "topStarters": [
+        {
+         "playerId": "6794",
+         "name": "Justin Jefferson",
+         "position": "WR",
+         "points": 8.3
+        },
+        {
+         "playerId": "11792",
+         "name": "Will Reichard",
+         "position": "K",
+         "points": 6.0
+        },
+        {
+         "playerId": "7523",
+         "name": "Trevor Lawrence",
+         "position": "QB",
+         "points": 0.0
+        }
+       ],
+       "topBench": [
+        {
+         "playerId": "1166",
+         "name": "Kirk Cousins",
+         "position": "QB",
+         "points": 1.54
+        }
+       ]
+      },
+      {
        "rosterId": 4,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 10.0,
+       "coach": 0.0,
+       "benchPoints": 10.0,
        "timeline": [
         0.0,
         0.0,
@@ -10912,58 +10954,65 @@
          "points": 0.0
         }
        ],
-       "topBench": []
-      },
-      {
-       "rosterId": 6,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
+       "topBench": [
         {
-         "playerId": "7523",
-         "name": "Trevor Lawrence",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "5967",
-         "name": "Tony Pollard",
+         "playerId": "8408",
+         "name": "Jordan Mason",
          "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "6813",
-         "name": "Jonathan Taylor",
-         "position": "RB",
-         "points": 0.0
+         "points": 10.0
         }
-       ],
-       "topBench": []
+       ]
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 6,
+     "margin": 14.3,
+     "total": 14.3
     },
     {
      "matchupId": 3,
      "teams": [
       {
+       "rosterId": 8,
+       "points": 6.7,
+       "optimal": 6.7,
+       "coach": 1.0,
+       "benchPoints": 0.0,
+       "timeline": [
+        6.7,
+        6.7,
+        6.7,
+        6.7,
+        6.7
+       ],
+       "topStarters": [
+        {
+         "playerId": "4199",
+         "name": "Aaron Jones Sr.",
+         "position": "RB",
+         "points": 6.7
+        },
+        {
+         "playerId": "9758",
+         "name": "C.J. Stroud",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "9509",
+         "name": "Bijan Robinson",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
        "rosterId": 3,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 4.8,
+       "coach": 0.0,
+       "benchPoints": 4.8,
        "timeline": [
         0.0,
         0.0,
@@ -10991,66 +11040,44 @@
          "points": 0.0
         }
        ],
-       "topBench": []
-      },
-      {
-       "rosterId": 8,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
+       "topBench": [
         {
-         "playerId": "9758",
-         "name": "C.J. Stroud",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "9509",
-         "name": "Bijan Robinson",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "4199",
-         "name": "Aaron Jones Sr.",
-         "position": "RB",
-         "points": 0.0
+         "playerId": "5844",
+         "name": "T.J. Hockenson",
+         "position": "TE",
+         "points": 4.8
         }
-       ],
-       "topBench": []
+       ]
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 8,
+     "margin": 6.7,
+     "total": 6.7
     },
     {
      "matchupId": 4,
      "teams": [
       {
        "rosterId": 5,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
+       "points": 15.56,
+       "optimal": 15.56,
+       "coach": 1.0,
        "benchPoints": 0.0,
        "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        15.56,
+        15.56,
+        15.56,
+        15.56,
+        15.56
        ],
        "topStarters": [
+        {
+         "playerId": "MIN",
+         "name": "Minnesota Vikings",
+         "position": "DEF",
+         "points": 15.56
+        },
         {
          "playerId": "4984",
          "name": "Josh Allen",
@@ -11058,14 +11085,8 @@
          "points": 0.0
         },
         {
-         "playerId": "6130",
-         "name": "Devin Singletary",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "12507",
-         "name": "Omarion Hampton",
+         "playerId": "11576",
+         "name": "Braelon Allen",
          "position": "RB",
          "points": 0.0
         }
@@ -11109,34 +11130,86 @@
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 5,
+     "margin": 15.56,
+     "total": 15.56
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 1,
-     "team": "Zamek Pancerne Dziki",
-     "points": 0.0
+     "rosterId": 5,
+     "team": "DonTeam Kielce",
+     "points": 15.56
     },
     "lowScore": {
-     "rosterId": 8,
-     "team": "Kiki Owls",
+     "rosterId": 7,
+     "team": "Potega Wesiory",
      "points": 0.0
     },
+    "bestCoach": {
+     "rosterId": 2,
+     "team": "Vegablanca Boars",
+     "coach": 1.0
+    },
+    "mostLeftOnBench": {
+     "rosterId": 4,
+     "team": "Gdynia Moustache Admirers",
+     "left": 10.0,
+     "coach": 0.0
+    },
     "playerOfWeek": {
-     "playerId": "11560",
-     "name": "Caleb Williams",
-     "position": "QB",
-     "points": 0.0,
-     "rosterId": 1,
-     "team": "Zamek Pancerne Dziki"
+     "playerId": "MIN",
+     "name": "Minnesota Vikings",
+     "position": "DEF",
+     "points": 15.56,
+     "rosterId": 5,
+     "team": "DonTeam Kielce"
+    },
+    "benchOfWeek": {
+     "playerId": "8408",
+     "name": "Jordan Mason",
+     "position": "RB",
+     "points": 10.0,
+     "rosterId": 4,
+     "team": "Gdynia Moustache Admirers"
     }
    },
    "curse": {
     "window": "Thursday",
-    "leaders": [],
+    "leaders": [
+     {
+      "rosterId": 5,
+      "team": "DonTeam Kielce",
+      "opponent": 7,
+      "opponentTeam": "Potega Wesiory",
+      "lead": 15.56,
+      "held": null
+     },
+     {
+      "rosterId": 6,
+      "team": "Agroplon Gluszyna",
+      "opponent": 4,
+      "opponentTeam": "Gdynia Moustache Admirers",
+      "lead": 14.3,
+      "held": null
+     },
+     {
+      "rosterId": 8,
+      "team": "Kiki Owls",
+      "opponent": 3,
+      "opponentTeam": "Flota Oksywie",
+      "lead": 6.7,
+      "held": null
+     },
+     {
+      "rosterId": 2,
+      "team": "Vegablanca Boars",
+      "opponent": 1,
+      "opponentTeam": "Zamek Pancerne Dziki",
+      "lead": 3.5,
+      "held": null
+     }
+    ],
     "leadersLost": 0,
     "leadersDecided": 0,
     "biggestComeback": null
@@ -11144,43 +11217,43 @@
    "allPlay": {
     "1": [
      0,
-     0,
-     7
+     4,
+     3
     ],
     "2": [
-     0,
-     0,
-     7
+     4,
+     3,
+     0
     ],
     "3": [
      0,
-     0,
-     7
+     4,
+     3
     ],
     "4": [
      0,
-     0,
-     7
+     4,
+     3
     ],
     "5": [
+     7,
      0,
-     0,
-     7
+     0
     ],
     "6": [
-     0,
-     0,
-     7
+     6,
+     1,
+     0
     ],
     "7": [
      0,
-     0,
-     7
+     4,
+     3
     ],
     "8": [
-     0,
-     0,
-     7
+     5,
+     2,
+     0
     ]
    }
   }
@@ -11306,6 +11379,37 @@
  ],
  "transactions": {
   "feed": [
+   {
+    "transactionId": "1437017551740604416",
+    "week": 14,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1796974192132,
+    "rosterIds": [
+     5
+    ],
+    "adds": [
+     {
+      "playerId": "11576",
+      "name": "Braelon Allen",
+      "position": "RB",
+      "rosterId": 5,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "LAR",
+      "name": "Los Angeles Rams",
+      "position": "DEF",
+      "rosterId": 5
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
    {
     "transactionId": "1436850502741553154",
     "week": 14,
@@ -11460,7 +11564,7 @@
       "position": "RB",
       "rosterId": 5,
       "startedPoints": 9.2,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 9.2
      }
     ],
@@ -12007,7 +12111,7 @@
       "name": "Aaron Jones Sr.",
       "position": "RB",
       "rosterId": 8,
-      "startedPoints": 36.1,
+      "startedPoints": 42.8,
       "starts": 4,
       "weekPoints": 10.3
      }
@@ -14975,7 +15079,7 @@
       "name": "Will Reichard",
       "position": "K",
       "rosterId": 6,
-      "startedPoints": 58.0,
+      "startedPoints": 64.0,
       "starts": 8,
       "weekPoints": null
      }
@@ -15348,7 +15452,7 @@
       "name": "Rhamondre Stevenson",
       "position": "RB",
       "rosterId": 2,
-      "startedPoints": 53.0,
+      "startedPoints": 56.5,
       "starts": 7,
       "weekPoints": null
      }
@@ -17481,16 +17585,16 @@
     "team": "Zamek Pancerne Dziki"
    },
    {
-    "playerId": "CHI",
-    "name": "Chicago Bears",
-    "position": "DEF",
-    "rosterId": 8,
-    "startedPoints": 58.04,
-    "starts": 6,
-    "weekPoints": 9.0,
-    "week": 4,
-    "type": "free_agent",
-    "team": "Kiki Owls"
+    "playerId": "11792",
+    "name": "Will Reichard",
+    "position": "K",
+    "rosterId": 6,
+    "startedPoints": 64.0,
+    "starts": 8,
+    "weekPoints": null,
+    "week": 5,
+    "type": "waiver",
+    "team": "Agroplon Gluszyna"
    }
   ],
   "waiverBattles": [
@@ -17715,14 +17819,14 @@
     "waiverWins": 7,
     "freeAgents": 15,
     "trades": 0,
-    "pickupPoints": 212.64
+    "pickupPoints": 218.64
    },
    "2": {
     "waiverClaims": 34,
     "waiverWins": 21,
     "freeAgents": 3,
     "trades": 0,
-    "pickupPoints": 358.52
+    "pickupPoints": 362.02
    },
    "3": {
     "waiverClaims": 14,
@@ -17741,7 +17845,7 @@
    "5": {
     "waiverClaims": 0,
     "waiverWins": 0,
-    "freeAgents": 11,
+    "freeAgents": 12,
     "trades": 0,
     "pickupPoints": 119.08
    },
@@ -17750,7 +17854,7 @@
     "waiverWins": 1,
     "freeAgents": 23,
     "trades": 0,
-    "pickupPoints": 589.02
+    "pickupPoints": 595.72
    }
   }
  },
