@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:15:15.340168+00:00",
+  "generatedAt": "2026-12-12T09:14:32.439528+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -11296,7 +11296,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "DEN",
+      "team": null,
       "active": true
     },
     "8252": {
