@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:14:32.439528+00:00",
+  "generatedAt": "2026-12-13T15:42:02.221365+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -11296,7 +11296,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "DEN",
       "active": true
     },
     "8252": {
@@ -33874,7 +33874,7 @@
         "QB"
       ],
       "team": "BAL",
-      "active": true
+      "active": false
     },
     "13842": {
       "name": "Ethan Sanchez",

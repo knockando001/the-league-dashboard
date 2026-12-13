@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:52:09.948823+00:00",
+  "generatedAt": "2026-12-13T15:42:03.982616+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -233,23 +233,18 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "last_message_id": "1437017551858053120",
-    "draft_id": "1397593466170523648",
+    "last_message_id": "1437864755883692032",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
+    "draft_id": "1397593466170523648",
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796974192160,
+    "last_message_time": 1797176181339,
     "last_pinned_message_id": "1398407155169656845",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -268,6 +263,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -437,11 +437,11 @@
       "starters": [
         "11560",
         "8151",
-        "9221",
+        "11586",
         "8167",
         "7569",
         "4217",
-        "11586",
+        "12527",
         "11786",
         "SEA"
       ]
@@ -668,10 +668,10 @@
         "12507",
         "13276",
         "13346",
-        "4227",
         "4984",
         "5012",
         "5846",
+        "6083",
         "6130",
         "7553",
         "8144",
@@ -679,13 +679,13 @@
       ],
       "starters": [
         "4984",
-        "11576",
+        "12481",
         "12507",
         "11635",
         "5846",
         "12506",
         "8144",
-        "4227",
+        "6083",
         "MIN"
       ]
     },
@@ -11116,7 +11116,7 @@
             "points": 0.0
           },
           {
-            "playerId": "9221",
+            "playerId": "11586",
             "points": 0.0
           },
           {
@@ -11132,7 +11132,7 @@
             "points": 0.0
           },
           {
-            "playerId": "11586",
+            "playerId": "12527",
             "points": 0.0
           },
           {
@@ -11158,15 +11158,15 @@
             "points": 0.0
           },
           {
-            "playerId": "12527",
-            "points": 0.0
-          },
-          {
             "playerId": "13337",
             "points": 0.0
           },
           {
             "playerId": "4881",
+            "points": 0.0
+          },
+          {
+            "playerId": "9221",
             "points": 0.0
           },
           {
@@ -11510,7 +11510,7 @@
             "points": 0.0
           },
           {
-            "playerId": "11576",
+            "playerId": "12481",
             "points": 0.0
           },
           {
@@ -11534,7 +11534,7 @@
             "points": 0.0
           },
           {
-            "playerId": "4227",
+            "playerId": "6083",
             "points": 0.0
           },
           {
@@ -11548,7 +11548,7 @@
             "points": 0.0
           },
           {
-            "playerId": "12481",
+            "playerId": "11576",
             "points": 0.0
           },
           {
@@ -11581,10 +11581,10 @@
           "12507": 0.0,
           "13276": 0.0,
           "13346": 0.0,
-          "4227": 0.0,
           "4984": 0.0,
           "5012": 0.0,
           "5846": 0.0,
+          "6083": 0.0,
           "6130": 0.0,
           "7553": 0.0,
           "8144": 0.0,
@@ -17830,6 +17830,32 @@
       }
     ],
     "14": [
+      {
+        "week": 14,
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797176181314,
+        "settings": null,
+        "leg": 14,
+        "draft_picks": [],
+        "creator": "1399810563806142464",
+        "transaction_id": "1437864755778834432",
+        "adds": {
+          "6083": 5
+        },
+        "drops": {
+          "4227": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "roster_ids": [
+          5
+        ],
+        "status_updated": 1797176181314,
+        "waiver_budget": []
+      },
       {
         "week": 14,
         "status": "complete",

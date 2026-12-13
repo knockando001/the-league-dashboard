@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:52:10.466577+00:00",
+ "generatedAt": "2026-12-13T15:42:04.445774+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 14,
@@ -10862,8 +10862,8 @@
          "points": 0.0
         },
         {
-         "playerId": "9221",
-         "name": "Jahmyr Gibbs",
+         "playerId": "11586",
+         "name": "Blake Corum",
          "position": "RB",
          "points": 0.0
         }
@@ -11085,8 +11085,8 @@
          "points": 0.0
         },
         {
-         "playerId": "11576",
-         "name": "Braelon Allen",
+         "playerId": "12481",
+         "name": "Cam Skattebo",
          "position": "RB",
          "points": 0.0
         }
@@ -11380,6 +11380,37 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1437864755778834432",
+    "week": 14,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1797176181314,
+    "rosterIds": [
+     5
+    ],
+    "adds": [
+     {
+      "playerId": "6083",
+      "name": "Matt Gay",
+      "position": "K",
+      "rosterId": 5,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "4227",
+      "name": "Harrison Butker",
+      "position": "K",
+      "rosterId": 5
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1437017551740604416",
     "week": 14,
     "type": "free_agent",
@@ -11395,8 +11426,8 @@
       "position": "RB",
       "rosterId": 5,
       "startedPoints": 0.0,
-      "starts": 1,
-      "weekPoints": 0.0
+      "starts": 0,
+      "weekPoints": null
      }
     ],
     "drops": [
@@ -17845,7 +17876,7 @@
    "5": {
     "waiverClaims": 0,
     "waiverWins": 0,
-    "freeAgents": 12,
+    "freeAgents": 13,
     "trades": 0,
     "pickupPoints": 119.08
    },
