@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:45:14.613630+00:00",
+  "generatedAt": "2026-12-15T19:46:14.444090+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -10378,7 +10378,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "LAC",
       "active": true
     },
     "10869": {
@@ -32298,7 +32298,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "BAL",
+      "team": null,
       "active": true
     },
     "11536": {
@@ -35628,7 +35628,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "CHI",
       "active": true
     },
     "1158": {
