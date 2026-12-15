@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:45:16.695703+00:00",
+ "generatedAt": "2026-12-15T04:39:50.345839+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 14,
@@ -10805,7 +10805,7 @@
        "points": 111.84,
        "optimal": 123.04,
        "coach": 0.909,
-       "benchPoints": 44.5,
+       "benchPoints": 50.78,
        "timeline": [
         3.5,
         89.44,
@@ -10850,16 +10850,16 @@
       },
       {
        "rosterId": 1,
-       "points": 91.08,
-       "optimal": 96.68,
-       "coach": 0.9421,
+       "points": 100.08,
+       "optimal": 105.68,
+       "coach": 0.947,
        "benchPoints": 44.86,
        "timeline": [
         0.0,
         31.68,
         80.28,
         91.08,
-        91.08
+        100.08
        ],
        "topStarters": [
         {
@@ -10899,8 +10899,8 @@
      ],
      "winner": null,
      "leader": 2,
-     "margin": 20.76,
-     "total": 202.92
+     "margin": 11.76,
+     "total": 211.92
     },
     {
      "matchupId": 2,
@@ -10958,7 +10958,7 @@
        "points": 78.74,
        "optimal": 94.34,
        "coach": 0.8346,
-       "benchPoints": 27.84,
+       "benchPoints": 33.04,
        "timeline": [
         14.3,
         58.44,
@@ -10994,10 +10994,10 @@
          "points": 19.8
         },
         {
-         "playerId": "9484",
-         "name": "Tucker Kraft",
-         "position": "TE",
-         "points": 4.7
+         "playerId": "7523",
+         "name": "Trevor Lawrence",
+         "position": "QB",
+         "points": 5.2
         }
        ]
       }
@@ -11013,9 +11013,9 @@
       {
        "rosterId": 3,
        "points": 95.58,
-       "optimal": 110.58,
-       "coach": 0.8644,
-       "benchPoints": 56.28,
+       "optimal": 120.78,
+       "coach": 0.7914,
+       "benchPoints": 84.98,
        "timeline": [
         0.0,
         35.1,
@@ -11061,9 +11061,9 @@
       {
        "rosterId": 8,
        "points": 74.76,
-       "optimal": 91.96,
-       "coach": 0.813,
-       "benchPoints": 44.52,
+       "optimal": 93.26,
+       "coach": 0.8016,
+       "benchPoints": 49.72,
        "timeline": [
         6.7,
         62.46,
@@ -11117,16 +11117,16 @@
      "teams": [
       {
        "rosterId": 5,
-       "points": 122.9,
-       "optimal": 130.2,
-       "coach": 0.9439,
+       "points": 132.0,
+       "optimal": 134.1,
+       "coach": 0.9843,
        "benchPoints": 13.4,
        "timeline": [
         15.56,
         46.66,
         89.76,
         122.9,
-        122.9
+        132.0
        ],
        "topStarters": [
         {
@@ -11165,16 +11165,16 @@
       },
       {
        "rosterId": 7,
-       "points": 107.66,
+       "points": 114.06,
        "optimal": 133.96,
-       "coach": 0.8037,
+       "coach": 0.8514,
        "benchPoints": 46.9,
        "timeline": [
         0.0,
         83.06,
         95.66,
         107.66,
-        107.66
+        114.06
        ],
        "topStarters": [
         {
@@ -11214,15 +11214,15 @@
      ],
      "winner": null,
      "leader": 5,
-     "margin": 15.24,
-     "total": 230.56
+     "margin": 17.94,
+     "total": 246.06
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 4,
-     "team": "Gdynia Moustache Admirers",
-     "points": 126.28
+     "rosterId": 5,
+     "team": "DonTeam Kielce",
+     "points": 132.0
     },
     "lowScore": {
      "rosterId": 8,
@@ -11232,13 +11232,13 @@
     "bestCoach": {
      "rosterId": 5,
      "team": "DonTeam Kielce",
-     "coach": 0.9439
+     "coach": 0.9843
     },
     "mostLeftOnBench": {
-     "rosterId": 7,
-     "team": "Potega Wesiory",
-     "left": 26.3,
-     "coach": 0.8037
+     "rosterId": 3,
+     "team": "Flota Oksywie",
+     "left": 25.2,
+     "coach": 0.7914
     },
     "playerOfWeek": {
      "playerId": "7594",
@@ -11310,28 +11310,28 @@
    },
    "allPlay": {
     "1": [
-     2,
-     5,
-     0
-    ],
-    "2": [
-     5,
-     2,
-     0
-    ],
-    "3": [
      3,
      4,
      0
     ],
+    "2": [
+     4,
+     3,
+     0
+    ],
+    "3": [
+     2,
+     5,
+     0
+    ],
     "4": [
-     7,
-     0,
+     6,
+     1,
      0
     ],
     "5": [
-     6,
-     1,
+     7,
+     0,
      0
     ],
     "6": [
@@ -11340,8 +11340,8 @@
      0
     ],
     "7": [
-     4,
-     3,
+     5,
+     2,
      0
     ],
     "8": [
@@ -13593,7 +13593,7 @@
       "name": "DK Metcalf",
       "position": "WR",
       "rosterId": 5,
-      "startedPoints": 29.5,
+      "startedPoints": 38.6,
       "starts": 6,
       "weekPoints": 0.4
      }
@@ -18003,7 +18003,7 @@
     "waiverWins": 0,
     "freeAgents": 13,
     "trades": 0,
-    "pickupPoints": 145.08
+    "pickupPoints": 154.18
    },
    "8": {
     "waiverClaims": 1,

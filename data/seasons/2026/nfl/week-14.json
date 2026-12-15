@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:45:16.537668+00:00",
+  "generatedAt": "2026-12-15T04:39:50.187619+00:00",
   "season": 2026,
   "week": 14,
   "complete": false,
@@ -10,9 +10,9 @@
       "kickoff": "2026-12-15T01:15Z",
       "home": "JAX",
       "away": "PIT",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
+      "homeScore": 27,
+      "awayScore": 9,
+      "final": true
     },
     {
       "espnId": "401873109",
@@ -705,6 +705,46 @@
       "team": "SEA",
       "opponent": "NYG",
       "date": "2026-12-13"
+    },
+    "5947": {
+      "team": "JAX",
+      "opponent": "PIT",
+      "date": "2026-12-14"
+    },
+    "PIT": {
+      "team": "PIT",
+      "opponent": "JAX",
+      "date": "2026-12-14"
+    },
+    "11786": {
+      "team": "JAX",
+      "opponent": "PIT",
+      "date": "2026-12-14"
+    },
+    "7523": {
+      "team": "JAX",
+      "opponent": "PIT",
+      "date": "2026-12-14"
+    },
+    "12490": {
+      "team": "JAX",
+      "opponent": "PIT",
+      "date": "2026-12-14"
+    },
+    "7600": {
+      "team": "PIT",
+      "opponent": "JAX",
+      "date": "2026-12-14"
+    },
+    "5846": {
+      "team": "PIT",
+      "opponent": "JAX",
+      "date": "2026-12-14"
+    },
+    "8228": {
+      "team": "PIT",
+      "opponent": "JAX",
+      "date": "2026-12-14"
     }
   }
 }
