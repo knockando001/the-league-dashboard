@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:46:14.444090+00:00",
+  "generatedAt": "2026-12-16T22:56:23.557194+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -1448,7 +1448,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "GB",
+      "team": null,
       "active": true
     },
     "6823": {
@@ -2834,7 +2834,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "LV",
       "active": true
     },
     "194": {
@@ -10373,7 +10373,7 @@
       "active": true
     },
     "13603": {
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "position": "RB",
       "fantasyPositions": [
         "RB"
@@ -14419,7 +14419,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "LAR",
       "active": true
     },
     "570": {
@@ -18281,7 +18281,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "HOU",
       "active": true
     },
     "411": {
@@ -18677,7 +18677,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": null,
+      "team": "NO",
       "active": true
     },
     "7578": {
@@ -23521,7 +23521,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "MIA",
+      "team": null,
       "active": true
     },
     "4997": {
@@ -24079,7 +24079,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "WAS",
       "active": true
     },
     "4636": {
@@ -25051,7 +25051,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "CAR",
       "active": true
     },
     "1642": {
@@ -26365,7 +26365,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "NE",
       "active": true
     },
     "3887": {
@@ -27814,7 +27814,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "LAC",
       "active": true
     },
     "223": {
@@ -28571,7 +28571,7 @@
       "fantasyPositions": [
         "K"
       ],
-      "team": null,
+      "team": "NYG",
       "active": true
     },
     "12725": {
@@ -30111,7 +30111,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "DEN",
+      "team": null,
       "active": true
     },
     "12471": {
@@ -32271,7 +32271,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "HOU",
+      "team": null,
       "active": true
     },
     "7855": {
@@ -33625,12 +33625,12 @@
       "active": true
     },
     "5113": {
-      "name": "Cedrick Wilson",
+      "name": "Cedrick Wilson Jr.",
       "position": "WR",
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "DET",
       "active": true
     },
     "11783": {
@@ -34800,7 +34800,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "MIA",
+      "team": null,
       "active": true
     },
     "1466": {
@@ -36056,9 +36056,9 @@
     },
     "12267": {
       "name": "Qadir Ismail",
-      "position": "WR",
+      "position": "TE",
       "fantasyPositions": [
-        "WR"
+        "TE"
       ],
       "team": "CHI",
       "active": true
@@ -36835,7 +36835,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": "NE",
+      "team": "GB",
       "active": true
     },
     "12658": {
@@ -38482,7 +38482,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "MIN",
       "active": true
     },
     "8581": {

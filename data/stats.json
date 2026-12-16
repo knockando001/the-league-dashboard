@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:09:58.599137+00:00",
+ "generatedAt": "2026-12-16T22:56:25.086191+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 15,
@@ -11724,8 +11724,8 @@
        ],
        "topStarters": [
         {
-         "playerId": "11566",
-         "name": "Jayden Daniels",
+         "playerId": "3294",
+         "name": "Dak Prescott",
          "position": "QB",
          "points": 0.0
         },
@@ -17294,7 +17294,7 @@
       "position": "QB",
       "rosterId": 7,
       "startedPoints": 124.72,
-      "starts": 7,
+      "starts": 8,
       "weekPoints": null
      }
     ],
@@ -18120,7 +18120,7 @@
     "position": "QB",
     "rosterId": 7,
     "startedPoints": 124.72,
-    "starts": 7,
+    "starts": 8,
     "weekPoints": null,
     "week": 2,
     "type": "waiver",
