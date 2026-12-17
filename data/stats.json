@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T05:03:01.836500+00:00",
+ "generatedAt": "2026-12-17T12:36:19.876910+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 15,
@@ -8194,7 +8194,7 @@
      "position": "K",
      "rosterId": 7,
      "startedPoints": 43.0,
-     "starts": 5,
+     "starts": 6,
      "weekPoints": 13.0,
      "type": "waiver",
      "team": "Potega Wesiory"
@@ -11944,6 +11944,68 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1439266775035289600",
+    "week": 15,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1797510448754,
+    "rosterIds": [
+     7
+    ],
+    "adds": [
+     {
+      "playerId": "NYG",
+      "name": "New York Giants",
+      "position": "DEF",
+      "rosterId": 7,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "CHI",
+      "name": "Chicago Bears",
+      "position": "DEF",
+      "rosterId": 7
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1439266579459096576",
+    "week": 15,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1797510402124,
+    "rosterIds": [
+     7
+    ],
+    "adds": [
+     {
+      "playerId": "7839",
+      "name": "Evan McPherson",
+      "position": "K",
+      "rosterId": 7,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "11539",
+      "name": "Jake Bates",
+      "position": "K",
+      "rosterId": 7
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1437899867966959616",
     "week": 14,
     "type": "free_agent",
@@ -12476,7 +12538,7 @@
       "position": "WR",
       "rosterId": 3,
       "startedPoints": 14.3,
-      "starts": 2,
+      "starts": 3,
       "weekPoints": 6.0
      }
     ],
@@ -12676,7 +12738,7 @@
       "position": "K",
       "rosterId": 4,
       "startedPoints": 38.0,
-      "starts": 5,
+      "starts": 4,
       "weekPoints": 7.0
      }
     ],
@@ -13470,7 +13532,7 @@
       "position": "K",
       "rosterId": 7,
       "startedPoints": 43.0,
-      "starts": 5,
+      "starts": 6,
       "weekPoints": 13.0
      }
     ],
@@ -14396,7 +14458,7 @@
       "position": "WR",
       "rosterId": 3,
       "startedPoints": 23.1,
-      "starts": 6,
+      "starts": 5,
       "weekPoints": null
      }
     ],
@@ -18464,7 +18526,7 @@
    "7": {
     "waiverClaims": 19,
     "waiverWins": 15,
-    "freeAgents": 8,
+    "freeAgents": 10,
     "trades": 0,
     "pickupPoints": 464.44
    },
