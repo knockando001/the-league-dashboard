@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:51:41.909938+00:00",
+  "generatedAt": "2026-12-17T23:25:02.256850+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -80,6 +80,10 @@
     "company_id": null,
     "league_id": "1397593463293239296",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 125,
+    "last_message_id": "1439415540182454272",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -230,26 +234,17 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "season_type": "regular",
-    "season": "2026",
-    "shard": 125,
-    "last_message_id": "1439266775144353792",
-    "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797510448779,
+    "last_message_time": 1797545917128,
     "last_pinned_message_id": "1398407155169656845",
+    "draft_id": "1397593466170523648",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -268,6 +263,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -506,26 +506,26 @@
         "12522",
         "2216",
         "4866",
+        "5119",
         "5967",
         "6786",
         "6790",
         "6794",
         "6813",
         "7523",
-        "9484",
         "9753",
-        "BUF"
+        "NYJ"
       ],
       "starters": [
         "12522",
-        "5967",
+        "9753",
         "6813",
         "6794",
         "6786",
         "10236",
-        "9753",
-        "11792",
-        "BUF"
+        "5967",
+        "5119",
+        "NYJ"
       ]
     },
     {
@@ -12409,7 +12409,7 @@
             "points": 0.0
           },
           {
-            "playerId": "5967",
+            "playerId": "9753",
             "points": 0.0
           },
           {
@@ -12429,15 +12429,15 @@
             "points": 0.0
           },
           {
-            "playerId": "9753",
+            "playerId": "5967",
             "points": 0.0
           },
           {
-            "playerId": "11792",
+            "playerId": "5119",
             "points": 0.0
           },
           {
-            "playerId": "BUF",
+            "playerId": "NYJ",
             "points": 0.0
           }
         ],
@@ -12448,6 +12448,10 @@
           },
           {
             "playerId": "1166",
+            "points": 0.0
+          },
+          {
+            "playerId": "11792",
             "points": 0.0
           },
           {
@@ -12469,10 +12473,6 @@
           {
             "playerId": "7523",
             "points": 0.0
-          },
-          {
-            "playerId": "9484",
-            "points": 0.0
           }
         ],
         "playersPoints": {
@@ -12484,15 +12484,15 @@
           "12522": 0.0,
           "2216": 0.0,
           "4866": 0.0,
+          "5119": 0.0,
           "5967": 0.0,
           "6786": 0.0,
           "6790": 0.0,
           "6794": 0.0,
           "6813": 0.0,
           "7523": 0.0,
-          "9484": 0.0,
           "9753": 0.0,
-          "BUF": 0.0
+          "NYJ": 0.0
         }
       },
       {
@@ -18791,6 +18791,58 @@
         "status": "complete",
         "type": "free_agent",
         "metadata": null,
+        "created": 1797545917096,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "1399409218053783552",
+        "transaction_id": "1439415540044038144",
+        "adds": {
+          "5119": 6
+        },
+        "drops": {
+          "BUF": 6
+        },
+        "consenter_ids": [
+          6
+        ],
+        "roster_ids": [
+          6
+        ],
+        "status_updated": 1797545917096,
+        "waiver_budget": []
+      },
+      {
+        "week": 15,
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797545825317,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "1399409218053783552",
+        "transaction_id": "1439415155099201536",
+        "adds": {
+          "NYJ": 6
+        },
+        "drops": {
+          "9484": 6
+        },
+        "consenter_ids": [
+          6
+        ],
+        "roster_ids": [
+          6
+        ],
+        "status_updated": 1797545825317,
+        "waiver_budget": []
+      },
+      {
+        "week": 15,
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
         "created": 1797510448754,
         "settings": null,
         "leg": 15,
@@ -18800,12 +18852,12 @@
         "adds": {
           "NYG": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "CHI": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -18826,12 +18878,12 @@
         "adds": {
           "7839": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "11539": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],

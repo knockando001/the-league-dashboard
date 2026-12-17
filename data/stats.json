@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:51:42.302813+00:00",
+ "generatedAt": "2026-12-17T23:25:02.606711+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 15,
@@ -11568,8 +11568,8 @@
          "points": 0.0
         },
         {
-         "playerId": "5967",
-         "name": "Tony Pollard",
+         "playerId": "9753",
+         "name": "Zach Charbonnet",
          "position": "RB",
          "points": 0.0
         },
@@ -11943,6 +11943,68 @@
  ],
  "transactions": {
   "feed": [
+   {
+    "transactionId": "1439415540044038144",
+    "week": 15,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1797545917096,
+    "rosterIds": [
+     6
+    ],
+    "adds": [
+     {
+      "playerId": "5119",
+      "name": "Jason Sanders",
+      "position": "K",
+      "rosterId": 6,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "BUF",
+      "name": "Buffalo Bills",
+      "position": "DEF",
+      "rosterId": 6
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1439415155099201536",
+    "week": 15,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1797545825317,
+    "rosterIds": [
+     6
+    ],
+    "adds": [
+     {
+      "playerId": "NYJ",
+      "name": "New York Jets",
+      "position": "DEF",
+      "rosterId": 6,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "9484",
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "rosterId": 6
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
    {
     "transactionId": "1439266775035289600",
     "week": 15,
@@ -12428,7 +12490,7 @@
       "position": "DEF",
       "rosterId": 6,
       "startedPoints": 1.0,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": 6.0
      }
     ],
@@ -15768,7 +15830,7 @@
       "position": "K",
       "rosterId": 6,
       "startedPoints": 64.0,
-      "starts": 9,
+      "starts": 8,
       "weekPoints": null
      }
     ],
@@ -18505,7 +18567,7 @@
    "6": {
     "waiverClaims": 15,
     "waiverWins": 7,
-    "freeAgents": 15,
+    "freeAgents": 17,
     "trades": 0,
     "pickupPoints": 257.98
    },
