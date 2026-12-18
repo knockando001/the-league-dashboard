@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:25:02.606711+00:00",
+ "generatedAt": "2026-12-18T04:30:04.353888+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 15,
@@ -11431,19 +11431,25 @@
      "teams": [
       {
        "rosterId": 1,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "points": 9.8,
+       "optimal": 19.8,
+       "coach": 0.4949,
+       "benchPoints": 10.0,
        "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        9.8,
+        9.8,
+        9.8,
+        9.8,
+        9.8,
+        9.8
        ],
        "topStarters": [
+        {
+         "playerId": "4217",
+         "name": "George Kittle",
+         "position": "TE",
+         "points": 9.8
+        },
         {
          "playerId": "11560",
          "name": "Caleb Williams",
@@ -11455,15 +11461,16 @@
          "name": "Blake Corum",
          "position": "RB",
          "points": 0.0
-        },
-        {
-         "playerId": "9221",
-         "name": "Jahmyr Gibbs",
-         "position": "RB",
-         "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "SF",
+         "name": "San Francisco 49ers",
+         "position": "DEF",
+         "points": 10.0
+        }
+       ]
       },
       {
        "rosterId": 2,
@@ -11503,39 +11510,39 @@
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 1,
+     "margin": 9.8,
+     "total": 9.8
     },
     {
      "matchupId": 2,
      "teams": [
       {
        "rosterId": 4,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
+       "points": 41.78,
+       "optimal": 41.78,
+       "coach": 1.0,
        "benchPoints": 0.0,
        "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        41.78,
+        41.78,
+        41.78,
+        41.78,
+        41.78,
+        41.78
        ],
        "topStarters": [
-        {
-         "playerId": "8183",
-         "name": "Brock Purdy",
-         "position": "QB",
-         "points": 0.0
-        },
         {
          "playerId": "4034",
          "name": "Christian McCaffrey",
          "position": "RB",
-         "points": 0.0
+         "points": 21.2
+        },
+        {
+         "playerId": "8183",
+         "name": "Brock Purdy",
+         "position": "QB",
+         "points": 20.58
         },
         {
          "playerId": "8150",
@@ -11549,9 +11556,9 @@
       {
        "rosterId": 6,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 10.6,
+       "coach": 0.0,
+       "benchPoints": 10.6,
        "timeline": [
         0.0,
         0.0,
@@ -11580,13 +11587,20 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "2216",
+         "name": "Mike Evans",
+         "position": "WR",
+         "points": 10.6
+        }
+       ]
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 4,
+     "margin": 41.78,
+     "total": 41.78
     },
     {
      "matchupId": 3,
@@ -11594,9 +11608,9 @@
       {
        "rosterId": 3,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 5.5,
+       "coach": 0.0,
+       "benchPoints": 5.5,
        "timeline": [
         0.0,
         0.0,
@@ -11625,7 +11639,14 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "5872",
+         "name": "Deebo Samuel Sr.",
+         "position": "WR",
+         "points": 5.5
+        }
+       ]
       },
       {
        "rosterId": 8,
@@ -11674,35 +11695,35 @@
      "teams": [
       {
        "rosterId": 5,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
+       "points": 3.9,
+       "optimal": 3.9,
+       "coach": 1.0,
        "benchPoints": 0.0,
        "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        3.9,
+        3.9,
+        3.9,
+        3.9,
+        3.9,
+        3.9
        ],
        "topStarters": [
-        {
-         "playerId": "4984",
-         "name": "Josh Allen",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "12481",
-         "name": "Cam Skattebo",
-         "position": "RB",
-         "points": 0.0
-        },
         {
          "playerId": "12507",
          "name": "Omarion Hampton",
          "position": "RB",
+         "points": 3.6
+        },
+        {
+         "playerId": "11635",
+         "name": "Ladd McConkey",
+         "position": "WR",
+         "points": 0.3
+        },
+        {
+         "playerId": "4984",
+         "name": "Josh Allen",
+         "position": "QB",
          "points": 0.0
         }
        ],
@@ -11746,78 +11767,122 @@
       }
      ],
      "winner": null,
-     "leader": null,
-     "margin": 0.0,
-     "total": 0.0
+     "leader": 5,
+     "margin": 3.9,
+     "total": 3.9
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 1,
-     "team": "Zamek Pancerne Dziki",
-     "points": 0.0
+     "rosterId": 4,
+     "team": "Gdynia Moustache Admirers",
+     "points": 41.78
     },
     "lowScore": {
      "rosterId": 8,
      "team": "Kiki Owls",
      "points": 0.0
     },
+    "bestCoach": {
+     "rosterId": 4,
+     "team": "Gdynia Moustache Admirers",
+     "coach": 1.0
+    },
+    "mostLeftOnBench": {
+     "rosterId": 6,
+     "team": "Agroplon Gluszyna",
+     "left": 10.6,
+     "coach": 0.0
+    },
     "playerOfWeek": {
-     "playerId": "11560",
-     "name": "Caleb Williams",
-     "position": "QB",
-     "points": 0.0,
-     "rosterId": 1,
-     "team": "Zamek Pancerne Dziki"
+     "playerId": "4034",
+     "name": "Christian McCaffrey",
+     "position": "RB",
+     "points": 21.2,
+     "rosterId": 4,
+     "team": "Gdynia Moustache Admirers"
+    },
+    "benchOfWeek": {
+     "playerId": "2216",
+     "name": "Mike Evans",
+     "position": "WR",
+     "points": 10.6,
+     "rosterId": 6,
+     "team": "Agroplon Gluszyna"
     }
    },
    "curse": {
     "window": "Thursday + Saturday",
-    "leaders": [],
+    "leaders": [
+     {
+      "rosterId": 4,
+      "team": "Gdynia Moustache Admirers",
+      "opponent": 6,
+      "opponentTeam": "Agroplon Gluszyna",
+      "lead": 41.78,
+      "held": null
+     },
+     {
+      "rosterId": 1,
+      "team": "Zamek Pancerne Dziki",
+      "opponent": 2,
+      "opponentTeam": "Vegablanca Boars",
+      "lead": 9.8,
+      "held": null
+     },
+     {
+      "rosterId": 5,
+      "team": "DonTeam Kielce",
+      "opponent": 7,
+      "opponentTeam": "Potega Wesiory",
+      "lead": 3.9,
+      "held": null
+     }
+    ],
     "leadersLost": 0,
     "leadersDecided": 0,
     "biggestComeback": null
    },
    "allPlay": {
     "1": [
-     0,
-     0,
-     7
+     6,
+     1,
+     0
     ],
     "2": [
      0,
-     0,
-     7
+     3,
+     4
     ],
     "3": [
      0,
-     0,
-     7
+     3,
+     4
     ],
     "4": [
+     7,
      0,
-     0,
-     7
+     0
     ],
     "5": [
-     0,
-     0,
-     7
+     5,
+     2,
+     0
     ],
     "6": [
      0,
-     0,
-     7
+     3,
+     4
     ],
     "7": [
      0,
-     0,
-     7
+     3,
+     4
     ],
     "8": [
      0,
-     0,
-     7
+     3,
+     4
     ]
    }
   }
@@ -12282,7 +12347,7 @@
       "name": "Ladd McConkey",
       "position": "WR",
       "rosterId": 5,
-      "startedPoints": 23.2,
+      "startedPoints": 23.5,
       "starts": 3,
       "weekPoints": 11.2
      }
@@ -17919,7 +17984,7 @@
       "name": "Brock Purdy",
       "position": "QB",
       "rosterId": 4,
-      "startedPoints": 232.7,
+      "startedPoints": 253.28,
       "starts": 11,
       "weekPoints": null
      }
@@ -18231,7 +18296,7 @@
     "name": "Brock Purdy",
     "position": "QB",
     "rosterId": 4,
-    "startedPoints": 232.7,
+    "startedPoints": 253.28,
     "starts": 11,
     "weekPoints": null,
     "week": 1,
@@ -18562,7 +18627,7 @@
     "waiverWins": 12,
     "freeAgents": 7,
     "trades": 0,
-    "pickupPoints": 515.66
+    "pickupPoints": 536.24
    },
    "6": {
     "waiverClaims": 15,
@@ -18597,7 +18662,7 @@
     "waiverWins": 0,
     "freeAgents": 13,
     "trades": 0,
-    "pickupPoints": 154.18
+    "pickupPoints": 154.48
    },
    "8": {
     "waiverClaims": 1,

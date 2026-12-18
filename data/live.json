@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:25:02.256850+00:00",
+  "generatedAt": "2026-12-18T04:30:03.968603+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,11 +79,10 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
     "shard": 125,
-    "last_message_id": "1439415540182454272",
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -234,6 +233,8 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
+    "last_message_id": "1439415540182454272",
+    "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -242,9 +243,13 @@
     "last_message_text_map": null,
     "last_message_time": 1797545917128,
     "last_pinned_message_id": "1398407155169656845",
-    "draft_id": "1397593466170523648",
     "last_read_id": null,
     "previous_league_id": null,
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -263,11 +268,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -11902,7 +11902,7 @@
         "ownerId": "1397299609897836544",
         "ownerName": "milijon",
         "teamName": "Zamek Pancerne Dziki",
-        "points": 0.0,
+        "points": 9.8,
         "customPoints": null,
         "starters": [
           {
@@ -11927,7 +11927,7 @@
           },
           {
             "playerId": "4217",
-            "points": 0.0
+            "points": 9.8
           },
           {
             "playerId": "8151",
@@ -11969,7 +11969,7 @@
           },
           {
             "playerId": "SF",
-            "points": 0.0
+            "points": 10.0
           },
           {
             "playerId": "TB",
@@ -11985,14 +11985,14 @@
           "12526": 0.0,
           "12527": 0.0,
           "13337": 0.0,
-          "4217": 0.0,
+          "4217": 9.8,
           "4881": 0.0,
           "7569": 0.0,
           "8151": 0.0,
           "8167": 0.0,
           "9221": 0.0,
           "SEA": 0.0,
-          "SF": 0.0,
+          "SF": 10.0,
           "TB": 0.0
         }
       },
@@ -12160,7 +12160,7 @@
           },
           {
             "playerId": "5872",
-            "points": 0.0
+            "points": 5.5
           },
           {
             "playerId": "7588",
@@ -12179,7 +12179,7 @@
           "12534": 0.0,
           "5844": 0.0,
           "5850": 0.0,
-          "5872": 0.0,
+          "5872": 5.5,
           "5947": 0.0,
           "6801": 0.0,
           "6804": 0.0,
@@ -12198,16 +12198,16 @@
         "ownerId": "1398407279245524992",
         "ownerName": "kiler7775",
         "teamName": "Gdynia Moustache Admirers",
-        "points": 0.0,
+        "points": 41.78,
         "customPoints": null,
         "starters": [
           {
             "playerId": "8183",
-            "points": 0.0
+            "points": 20.58
           },
           {
             "playerId": "4034",
-            "points": 0.0
+            "points": 21.2
           },
           {
             "playerId": "8150",
@@ -12283,11 +12283,11 @@
           "12519": 0.0,
           "2133": 0.0,
           "2449": 0.0,
-          "4034": 0.0,
+          "4034": 21.2,
           "8132": 0.0,
           "8148": 0.0,
           "8150": 0.0,
-          "8183": 0.0,
+          "8183": 20.58,
           "8210": 0.0,
           "8408": 0.0,
           "9488": 0.0,
@@ -12304,7 +12304,7 @@
         "ownerId": "1399810563806142464",
         "ownerName": "DonTeamKielce",
         "teamName": "DonTeam Kielce",
-        "points": 0.0,
+        "points": 3.9,
         "customPoints": null,
         "starters": [
           {
@@ -12317,11 +12317,11 @@
           },
           {
             "playerId": "12507",
-            "points": 0.0
+            "points": 3.6
           },
           {
             "playerId": "11635",
-            "points": 0.0
+            "points": 0.3
           },
           {
             "playerId": "5846",
@@ -12377,10 +12377,10 @@
         "playersPoints": {
           "11533": 0.0,
           "11576": 0.0,
-          "11635": 0.0,
+          "11635": 0.3,
           "12481": 0.0,
           "12506": 0.0,
-          "12507": 0.0,
+          "12507": 3.6,
           "13276": 0.0,
           "13346": 0.0,
           "4984": 0.0,
@@ -12460,7 +12460,7 @@
           },
           {
             "playerId": "2216",
-            "points": 0.0
+            "points": 10.6
           },
           {
             "playerId": "4866",
@@ -12482,7 +12482,7 @@
           "11792": 0.0,
           "12517": 0.0,
           "12522": 0.0,
-          "2216": 0.0,
+          "2216": 10.6,
           "4866": 0.0,
           "5119": 0.0,
           "5967": 0.0,

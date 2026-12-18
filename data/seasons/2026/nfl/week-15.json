@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:25:02.486310+00:00",
+  "generatedAt": "2026-12-18T04:30:04.239849+00:00",
   "season": 2026,
   "week": 15,
   "complete": false,
@@ -10,9 +10,9 @@
       "kickoff": "2026-12-18T01:15Z",
       "home": "LAC",
       "away": "SF",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
+      "homeScore": 21,
+      "awayScore": 31,
+      "final": true
     },
     {
       "espnId": "401873125",
@@ -165,5 +165,46 @@
       "final": false
     }
   ],
-  "players": {}
+  "players": {
+    "11635": {
+      "team": "LAC",
+      "opponent": "SF",
+      "date": "2026-12-17"
+    },
+    "4034": {
+      "team": "SF",
+      "opponent": "LAC",
+      "date": "2026-12-17"
+    },
+    "4217": {
+      "team": "SF",
+      "opponent": "LAC",
+      "date": "2026-12-17"
+    },
+    "5872": {
+      "team": "SF",
+      "opponent": "LAC",
+      "date": "2026-12-17"
+    },
+    "8183": {
+      "team": "SF",
+      "opponent": "LAC",
+      "date": "2026-12-17"
+    },
+    "12507": {
+      "team": "LAC",
+      "opponent": "SF",
+      "date": "2026-12-17"
+    },
+    "2216": {
+      "team": "SF",
+      "opponent": "LAC",
+      "date": "2026-12-17"
+    },
+    "SF": {
+      "team": "SF",
+      "opponent": "LAC",
+      "date": "2026-12-17"
+    }
+  }
 }
