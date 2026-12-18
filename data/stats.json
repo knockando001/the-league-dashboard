@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:46:24.712129+00:00",
+ "generatedAt": "2026-12-18T12:12:10.538936+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 15,
@@ -6322,7 +6322,7 @@
      "position": "WR",
      "rosterId": 8,
      "startedPoints": 16.9,
-     "starts": 2,
+     "starts": 3,
      "weekPoints": 13.0,
      "type": "free_agent",
      "team": "Kiki Owls"
@@ -12009,6 +12009,37 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1439584511179374592",
+    "week": 15,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1797586202953,
+    "rosterIds": [
+     4
+    ],
+    "adds": [
+     {
+      "playerId": "13287",
+      "name": "Jeremiyah Love",
+      "position": "RB",
+      "rosterId": 4,
+      "startedPoints": 0.0,
+      "starts": 0,
+      "weekPoints": null
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "11729",
+      "name": "Sione Vaki",
+      "position": "RB",
+      "rosterId": 4
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1439415540044038144",
     "week": 15,
     "type": "free_agent",
@@ -12503,7 +12534,7 @@
       "position": "TE",
       "rosterId": 8,
       "startedPoints": 5.1,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": 1.2
      }
     ],
@@ -12958,7 +12989,7 @@
       "position": "WR",
       "rosterId": 8,
       "startedPoints": 0.0,
-      "starts": 0,
+      "starts": 1,
       "weekPoints": null
      }
     ],
@@ -12989,7 +13020,7 @@
       "position": "WR",
       "rosterId": 8,
       "startedPoints": 48.1,
-      "starts": 5,
+      "starts": 4,
       "weekPoints": 4.1
      }
     ],
@@ -13189,7 +13220,7 @@
       "position": "WR",
       "rosterId": 8,
       "startedPoints": 46.4,
-      "starts": 6,
+      "starts": 5,
       "weekPoints": 5.5
      }
     ],
@@ -14191,7 +14222,7 @@
       "position": "TE",
       "rosterId": 8,
       "startedPoints": 9.6,
-      "starts": 1,
+      "starts": 2,
       "weekPoints": 9.6
      }
     ],
@@ -15449,7 +15480,7 @@
       "position": "WR",
       "rosterId": 8,
       "startedPoints": 16.9,
-      "starts": 2,
+      "starts": 3,
       "weekPoints": 13.0
      }
     ],
@@ -15542,7 +15573,7 @@
       "position": "DEF",
       "rosterId": 4,
       "startedPoints": 55.72,
-      "starts": 4,
+      "starts": 5,
       "weekPoints": null
      }
     ],
@@ -15604,7 +15635,7 @@
       "position": "WR",
       "rosterId": 4,
       "startedPoints": 49.8,
-      "starts": 5,
+      "starts": 4,
       "weekPoints": null
      }
     ],
@@ -18625,7 +18656,7 @@
    "4": {
     "waiverClaims": 19,
     "waiverWins": 12,
-    "freeAgents": 7,
+    "freeAgents": 8,
     "trades": 0,
     "pickupPoints": 536.24
    },

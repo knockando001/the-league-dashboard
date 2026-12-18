@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:46:24.183887+00:00",
+  "generatedAt": "2026-12-18T12:12:10.208521+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,9 +79,6 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -232,24 +229,26 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "last_message_id": "1439415540182454272",
+    "season": "2026",
+    "season_type": "regular",
     "shard": 125,
+    "sport": "nfl",
+    "last_message_id": "1439584511280050176",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797545917128,
+    "last_message_time": 1797586202977,
     "last_pinned_message_id": "1398407155169656845",
-    "last_read_id": null,
     "draft_id": "1397593466170523648",
+    "last_read_id": null,
     "previous_league_id": null,
+    "group_id": null,
     "bracket_id": 1436273869735366656,
     "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -268,6 +267,7 @@
       "BN",
       "BN"
     ],
+    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -457,10 +457,10 @@
       "pointsFor": 1417.6,
       "waiverPosition": 8,
       "players": [
-        "11729",
         "12185",
         "12518",
         "12519",
+        "13287",
         "2133",
         "2449",
         "4034",
@@ -480,11 +480,11 @@
         "4034",
         "8150",
         "9488",
-        "8148",
+        "12519",
         "12518",
         "9997",
-        "0",
-        "DEN"
+        "12185",
+        "KC"
       ]
     },
     {
@@ -722,9 +722,9 @@
         "9509",
         "4199",
         "7547",
-        "8134",
-        "4993",
-        "7525",
+        "11620",
+        "7600",
+        "13279",
         "13968",
         "DET"
       ]
@@ -12218,7 +12218,7 @@
             "points": 0.0
           },
           {
-            "playerId": "8148",
+            "playerId": "12519",
             "points": 0.0
           },
           {
@@ -12230,25 +12230,17 @@
             "points": 0.0
           },
           {
-            "playerId": "0",
+            "playerId": "12185",
             "points": 0.0
           },
           {
-            "playerId": "DEN",
+            "playerId": "KC",
             "points": 0.0
           }
         ],
         "bench": [
           {
-            "playerId": "11729",
-            "points": 0.0
-          },
-          {
-            "playerId": "12185",
-            "points": 0.0
-          },
-          {
-            "playerId": "12519",
+            "playerId": "13287",
             "points": 0.0
           },
           {
@@ -12264,6 +12256,10 @@
             "points": 0.0
           },
           {
+            "playerId": "8148",
+            "points": 0.0
+          },
+          {
             "playerId": "8210",
             "points": 0.0
           },
@@ -12272,15 +12268,15 @@
             "points": 0.0
           },
           {
-            "playerId": "KC",
+            "playerId": "DEN",
             "points": 0.0
           }
         ],
         "playersPoints": {
-          "11729": 0.0,
           "12185": 0.0,
           "12518": 0.0,
           "12519": 0.0,
+          "13287": 0.0,
           "2133": 0.0,
           "2449": 0.0,
           "4034": 21.2,
@@ -12625,15 +12621,15 @@
             "points": 0.0
           },
           {
-            "playerId": "8134",
+            "playerId": "11620",
             "points": 0.0
           },
           {
-            "playerId": "4993",
+            "playerId": "7600",
             "points": 0.0
           },
           {
-            "playerId": "7525",
+            "playerId": "13279",
             "points": 0.0
           },
           {
@@ -12651,15 +12647,7 @@
             "points": 0.0
           },
           {
-            "playerId": "11620",
-            "points": 0.0
-          },
-          {
             "playerId": "12474",
-            "points": 0.0
-          },
-          {
-            "playerId": "13279",
             "points": 0.0
           },
           {
@@ -12667,7 +12655,15 @@
             "points": 0.0
           },
           {
-            "playerId": "7600",
+            "playerId": "4993",
+            "points": 0.0
+          },
+          {
+            "playerId": "7525",
+            "points": 0.0
+          },
+          {
+            "playerId": "8134",
             "points": 0.0
           },
           {
@@ -18786,6 +18782,32 @@
       }
     ],
     "15": [
+      {
+        "week": 15,
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797586202953,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "1398407279245524992",
+        "transaction_id": "1439584511179374592",
+        "adds": {
+          "13287": 4
+        },
+        "drops": {
+          "11729": 4
+        },
+        "consenter_ids": [
+          4
+        ],
+        "roster_ids": [
+          4
+        ],
+        "status_updated": 1797586202953,
+        "waiver_budget": []
+      },
       {
         "week": 15,
         "status": "complete",
