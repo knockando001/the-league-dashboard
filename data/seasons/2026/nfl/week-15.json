@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:58:36.254169+00:00",
+  "generatedAt": "2026-12-20T00:33:55.528629+00:00",
   "season": 2026,
   "week": 15,
   "complete": false,
@@ -10,8 +10,8 @@
       "kickoff": "2026-12-19T22:00Z",
       "home": "PHI",
       "away": "SEA",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 17,
+      "awayScore": 22,
       "final": false
     },
     {
@@ -205,6 +205,36 @@
       "team": "SF",
       "opponent": "LAC",
       "date": "2026-12-17"
+    },
+    "4866": {
+      "team": "PHI",
+      "opponent": "SEA",
+      "date": "2026-12-19"
+    },
+    "7525": {
+      "team": "PHI",
+      "opponent": "SEA",
+      "date": "2026-12-19"
+    },
+    "9488": {
+      "team": "SEA",
+      "opponent": "PHI",
+      "date": "2026-12-19"
+    },
+    "11603": {
+      "team": "SEA",
+      "opponent": "PHI",
+      "date": "2026-12-19"
+    },
+    "9753": {
+      "team": "SEA",
+      "opponent": "PHI",
+      "date": "2026-12-19"
+    },
+    "SEA": {
+      "team": "SEA",
+      "opponent": "PHI",
+      "date": "2026-12-19"
     }
   }
 }
