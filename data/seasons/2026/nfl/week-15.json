@@ -1,39 +1,9 @@
 {
-  "generatedAt": "2026-12-20T00:33:55.528629+00:00",
+  "generatedAt": "2026-12-20T07:43:46.073937+00:00",
   "season": 2026,
   "week": 15,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873125",
-      "name": "SEA @ PHI",
-      "kickoff": "2026-12-19T22:00Z",
-      "home": "PHI",
-      "away": "SEA",
-      "homeScore": 17,
-      "awayScore": 22,
-      "final": false
-    },
-    {
-      "espnId": "401873126",
-      "name": "CHI @ BUF",
-      "kickoff": "2026-12-20T01:20Z",
-      "home": "BUF",
-      "away": "CHI",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
-    },
-    {
-      "espnId": "401873124",
-      "name": "SF @ LAC",
-      "kickoff": "2026-12-18T01:15Z",
-      "home": "LAC",
-      "away": "SF",
-      "homeScore": 21,
-      "awayScore": 31,
-      "final": true
-    },
     {
       "espnId": "401873133",
       "name": "MIA @ GB",
@@ -155,6 +125,36 @@
       "final": false
     },
     {
+      "espnId": "401873124",
+      "name": "SF @ LAC",
+      "kickoff": "2026-12-18T01:15Z",
+      "home": "LAC",
+      "away": "SF",
+      "homeScore": 21,
+      "awayScore": 31,
+      "final": true
+    },
+    {
+      "espnId": "401873125",
+      "name": "SEA @ PHI",
+      "kickoff": "2026-12-19T22:00Z",
+      "home": "PHI",
+      "away": "SEA",
+      "homeScore": 17,
+      "awayScore": 25,
+      "final": true
+    },
+    {
+      "espnId": "401873126",
+      "name": "CHI @ BUF",
+      "kickoff": "2026-12-20T01:20Z",
+      "home": "BUF",
+      "away": "CHI",
+      "homeScore": 34,
+      "awayScore": 28,
+      "final": true
+    },
+    {
       "espnId": "401873139",
       "name": "NE @ KC",
       "kickoff": "2026-12-22T01:15Z",
@@ -206,9 +206,34 @@
       "opponent": "LAC",
       "date": "2026-12-17"
     },
+    "11620": {
+      "team": "CHI",
+      "opponent": "BUF",
+      "date": "2026-12-19"
+    },
+    "11560": {
+      "team": "CHI",
+      "opponent": "BUF",
+      "date": "2026-12-19"
+    },
+    "12519": {
+      "team": "CHI",
+      "opponent": "BUF",
+      "date": "2026-12-19"
+    },
     "4866": {
       "team": "PHI",
       "opponent": "SEA",
+      "date": "2026-12-19"
+    },
+    "4983": {
+      "team": "BUF",
+      "opponent": "CHI",
+      "date": "2026-12-19"
+    },
+    "4984": {
+      "team": "BUF",
+      "opponent": "CHI",
       "date": "2026-12-19"
     },
     "7525": {
@@ -229,6 +254,36 @@
     "9753": {
       "team": "SEA",
       "opponent": "PHI",
+      "date": "2026-12-19"
+    },
+    "10236": {
+      "team": "BUF",
+      "opponent": "CHI",
+      "date": "2026-12-19"
+    },
+    "12534": {
+      "team": "CHI",
+      "opponent": "BUF",
+      "date": "2026-12-19"
+    },
+    "8134": {
+      "team": "BUF",
+      "opponent": "CHI",
+      "date": "2026-12-19"
+    },
+    "8138": {
+      "team": "BUF",
+      "opponent": "CHI",
+      "date": "2026-12-19"
+    },
+    "7042": {
+      "team": "BUF",
+      "opponent": "CHI",
+      "date": "2026-12-19"
+    },
+    "6790": {
+      "team": "CHI",
+      "opponent": "BUF",
       "date": "2026-12-19"
     },
     "SEA": {
