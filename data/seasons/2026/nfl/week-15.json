@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:50:43.603700+00:00",
+  "generatedAt": "2026-12-20T20:37:21.984971+00:00",
   "season": 2026,
   "week": 15,
   "complete": false,
@@ -10,7 +10,7 @@
       "kickoff": "2026-12-20T18:00Z",
       "home": "GB",
       "away": "MIA",
-      "homeScore": 14,
+      "homeScore": 28,
       "awayScore": 7,
       "final": false
     },
@@ -21,7 +21,7 @@
       "home": "TEN",
       "away": "IND",
       "homeScore": 20,
-      "awayScore": 7,
+      "awayScore": 14,
       "final": false
     },
     {
@@ -30,7 +30,7 @@
       "kickoff": "2026-12-20T18:00Z",
       "home": "NYG",
       "away": "CLE",
-      "homeScore": 0,
+      "homeScore": 14,
       "awayScore": 10,
       "final": false
     },
@@ -41,7 +41,7 @@
       "home": "PIT",
       "away": "BAL",
       "homeScore": 10,
-      "awayScore": 7,
+      "awayScore": 10,
       "final": false
     },
     {
@@ -50,8 +50,8 @@
       "kickoff": "2026-12-20T18:00Z",
       "home": "TB",
       "away": "NO",
-      "homeScore": 10,
-      "awayScore": 6,
+      "homeScore": 17,
+      "awayScore": 25,
       "final": false
     },
     {
@@ -60,8 +60,8 @@
       "kickoff": "2026-12-20T18:00Z",
       "home": "WAS",
       "away": "ATL",
-      "homeScore": 7,
-      "awayScore": 7,
+      "homeScore": 21,
+      "awayScore": 14,
       "final": false
     },
     {
@@ -70,7 +70,7 @@
       "kickoff": "2026-12-20T18:00Z",
       "home": "CAR",
       "away": "CIN",
-      "homeScore": 31,
+      "homeScore": 45,
       "awayScore": 13,
       "final": false
     },
@@ -80,8 +80,8 @@
       "kickoff": "2026-12-20T18:00Z",
       "home": "HOU",
       "away": "JAX",
-      "homeScore": 3,
-      "awayScore": 13,
+      "homeScore": 10,
+      "awayScore": 16,
       "final": false
     },
     {
