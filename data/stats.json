@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:33:22.537663+00:00",
+ "generatedAt": "2026-12-21T04:38:38.921786+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 15,
@@ -11431,17 +11431,17 @@
      "teams": [
       {
        "rosterId": 1,
-       "points": 123.54,
-       "optimal": 146.74,
-       "coach": 0.8419,
-       "benchPoints": 37.88,
+       "points": 150.64,
+       "optimal": 170.14,
+       "coach": 0.8854,
+       "benchPoints": 39.18,
        "timeline": [
         9.8,
         49.34,
         102.04,
-        123.54,
-        123.54,
-        123.54
+        123.44,
+        150.64,
+        150.64
        ],
        "topStarters": [
         {
@@ -11457,10 +11457,10 @@
          "points": 29.1
         },
         {
-         "playerId": "11586",
-         "name": "Blake Corum",
+         "playerId": "9221",
+         "name": "Jahmyr Gibbs",
          "position": "RB",
-         "points": 21.5
+         "points": 27.2
         }
        ],
        "topBench": [
@@ -11483,7 +11483,7 @@
        "points": 58.6,
        "optimal": 89.3,
        "coach": 0.6562,
-       "benchPoints": 50.1,
+       "benchPoints": 56.68,
        "timeline": [
         0.0,
         0.0,
@@ -11530,8 +11530,8 @@
      ],
      "winner": null,
      "leader": 1,
-     "margin": 64.94,
-     "total": 182.14
+     "margin": 92.04,
+     "total": 209.24
     },
     {
      "matchupId": 2,
@@ -11539,9 +11539,9 @@
       {
        "rosterId": 4,
        "points": 90.28,
-       "optimal": 100.56,
-       "coach": 0.8978,
-       "benchPoints": 20.98,
+       "optimal": 100.96,
+       "coach": 0.8942,
+       "benchPoints": 31.58,
        "timeline": [
         41.78,
         69.48,
@@ -11572,32 +11572,32 @@
        ],
        "topBench": [
         {
+         "playerId": "8148",
+         "name": "Jameson Williams",
+         "position": "WR",
+         "points": 7.8
+        },
+        {
          "playerId": "2449",
          "name": "Stefon Diggs",
          "position": "WR",
          "points": 7.4
-        },
-        {
-         "playerId": "DEN",
-         "name": "Denver Broncos",
-         "position": "DEF",
-         "points": 7.28
         }
        ]
       },
       {
        "rosterId": 6,
-       "points": 69.6,
-       "optimal": 101.4,
-       "coach": 0.6864,
-       "benchPoints": 44.1,
+       "points": 81.0,
+       "optimal": 106.1,
+       "coach": 0.7634,
+       "benchPoints": 67.88,
        "timeline": [
         0.0,
         7.3,
         45.46,
         69.6,
-        69.6,
-        69.6
+        81.0,
+        81.0
        ],
        "topStarters": [
         {
@@ -11621,24 +11621,24 @@
        ],
        "topBench": [
         {
+         "playerId": "1166",
+         "name": "Kirk Cousins",
+         "position": "QB",
+         "points": 16.78
+        },
+        {
          "playerId": "11632",
          "name": "Malik Nabers",
          "position": "WR",
          "points": 15.4
-        },
-        {
-         "playerId": "6790",
-         "name": "D'Andre Swift",
-         "position": "RB",
-         "points": 12.5
         }
        ]
       }
      ],
      "winner": null,
      "leader": 4,
-     "margin": 20.68,
-     "total": 159.88
+     "margin": 9.28,
+     "total": 171.28
     },
     {
      "matchupId": 3,
@@ -11648,7 +11648,7 @@
        "points": 114.8,
        "optimal": 124.9,
        "coach": 0.9191,
-       "benchPoints": 56.7,
+       "benchPoints": 65.9,
        "timeline": [
         0.0,
         31.4,
@@ -11694,19 +11694,25 @@
       },
       {
        "rosterId": 8,
-       "points": 33.1,
-       "optimal": 70.8,
-       "coach": 0.4675,
+       "points": 63.56,
+       "optimal": 93.96,
+       "coach": 0.6765,
        "benchPoints": 41.4,
        "timeline": [
         0.0,
         10.2,
         33.1,
         33.1,
-        33.1,
-        33.1
+        63.56,
+        63.56
        ],
        "topStarters": [
+        {
+         "playerId": "DET",
+         "name": "Detroit Lions",
+         "position": "DEF",
+         "points": 21.76
+        },
         {
          "playerId": "11620",
          "name": "Rome Odunze",
@@ -11718,12 +11724,6 @@
          "name": "Bijan Robinson",
          "position": "RB",
          "points": 7.5
-        },
-        {
-         "playerId": "9758",
-         "name": "C.J. Stroud",
-         "position": "QB",
-         "points": 5.9
         }
        ],
        "topBench": [
@@ -11744,8 +11744,8 @@
      ],
      "winner": null,
      "leader": 3,
-     "margin": 81.7,
-     "total": 147.9
+     "margin": 51.24,
+     "total": 178.36
     },
     {
      "matchupId": 4,
@@ -11801,17 +11801,17 @@
       },
       {
        "rosterId": 5,
-       "points": 102.14,
-       "optimal": 119.74,
-       "coach": 0.853,
+       "points": 104.14,
+       "optimal": 121.74,
+       "coach": 0.8554,
        "benchPoints": 39.6,
        "timeline": [
         3.9,
         35.44,
         88.14,
         102.14,
-        102.14,
-        102.14
+        104.14,
+        104.14
        ],
        "topStarters": [
         {
@@ -11851,20 +11851,20 @@
      ],
      "winner": null,
      "leader": 7,
-     "margin": 24.36,
-     "total": 228.64
+     "margin": 22.36,
+     "total": 230.64
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 7,
-     "team": "Potega Wesiory",
-     "points": 126.5
+     "rosterId": 1,
+     "team": "Zamek Pancerne Dziki",
+     "points": 150.64
     },
     "lowScore": {
-     "rosterId": 8,
-     "team": "Kiki Owls",
-     "points": 33.1
+     "rosterId": 2,
+     "team": "Vegablanca Boars",
+     "points": 58.6
     },
     "bestCoach": {
      "rosterId": 3,
@@ -11872,10 +11872,10 @@
      "coach": 0.9191
     },
     "mostLeftOnBench": {
-     "rosterId": 8,
-     "team": "Kiki Owls",
-     "left": 37.7,
-     "coach": 0.4675
+     "rosterId": 2,
+     "team": "Vegablanca Boars",
+     "left": 30.7,
+     "coach": 0.6562
     },
     "playerOfWeek": {
      "playerId": "11560",
@@ -11947,13 +11947,13 @@
    },
    "allPlay": {
     "1": [
-     6,
-     1,
+     7,
+     0,
      0
     ],
     "2": [
-     1,
-     6,
+     0,
+     7,
      0
     ],
     "3": [
@@ -11977,13 +11977,13 @@
      0
     ],
     "7": [
-     7,
-     0,
+     6,
+     1,
      0
     ],
     "8": [
-     0,
-     7,
+     1,
+     6,
      0
     ]
    }
@@ -12635,7 +12635,7 @@
       "name": "Detroit Lions",
       "position": "DEF",
       "rosterId": 8,
-      "startedPoints": 17.68,
+      "startedPoints": 39.44,
       "starts": 3,
       "weekPoints": 13.68
      }
@@ -13121,7 +13121,7 @@
       "name": "Aaron Jones Sr.",
       "position": "RB",
       "rosterId": 8,
-      "startedPoints": 42.8,
+      "startedPoints": 48.1,
       "starts": 5,
       "weekPoints": 10.3
      }
@@ -15850,7 +15850,7 @@
       "name": "Blake Corum",
       "position": "RB",
       "rosterId": 1,
-      "startedPoints": 88.0,
+      "startedPoints": 87.9,
       "starts": 5,
       "weekPoints": null
      }
@@ -18563,7 +18563,7 @@
     "name": "Blake Corum",
     "position": "RB",
     "rosterId": 1,
-    "startedPoints": 88.0,
+    "startedPoints": 87.9,
     "starts": 5,
     "weekPoints": null,
     "week": 5,
@@ -18815,7 +18815,7 @@
     "waiverWins": 12,
     "freeAgents": 8,
     "trades": 0,
-    "pickupPoints": 321.66
+    "pickupPoints": 321.56
    },
    "4": {
     "waiverClaims": 19,
@@ -18864,7 +18864,7 @@
     "waiverWins": 1,
     "freeAgents": 23,
     "trades": 0,
-    "pickupPoints": 662.78
+    "pickupPoints": 689.84
    }
   }
  },

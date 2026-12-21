@@ -1,29 +1,9 @@
 {
-  "generatedAt": "2026-12-21T00:33:22.388309+00:00",
+  "generatedAt": "2026-12-21T04:38:38.830166+00:00",
   "season": 2026,
   "week": 15,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873137",
-      "name": "DEN @ LV",
-      "kickoff": "2026-12-20T21:25Z",
-      "home": "LV",
-      "away": "DEN",
-      "homeScore": 30,
-      "awayScore": 31,
-      "final": true
-    },
-    {
-      "espnId": "401873136",
-      "name": "DAL @ LAR",
-      "kickoff": "2026-12-20T21:25Z",
-      "home": "LAR",
-      "away": "DAL",
-      "homeScore": 30,
-      "awayScore": 23,
-      "final": true
-    },
     {
       "espnId": "401873133",
       "name": "MIA @ GB",
@@ -115,14 +95,34 @@
       "final": true
     },
     {
+      "espnId": "401873137",
+      "name": "DEN @ LV",
+      "kickoff": "2026-12-20T21:25Z",
+      "home": "LV",
+      "away": "DEN",
+      "homeScore": 30,
+      "awayScore": 31,
+      "final": true
+    },
+    {
+      "espnId": "401873136",
+      "name": "DAL @ LAR",
+      "kickoff": "2026-12-20T21:25Z",
+      "home": "LAR",
+      "away": "DAL",
+      "homeScore": 30,
+      "awayScore": 23,
+      "final": true
+    },
+    {
       "espnId": "401873138",
       "name": "DET @ MIN",
       "kickoff": "2026-12-21T01:20Z",
       "home": "MIN",
       "away": "DET",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
+      "homeScore": 24,
+      "awayScore": 27,
+      "final": true
     },
     {
       "espnId": "401873124",
@@ -311,6 +311,11 @@
       "opponent": "NYJ",
       "date": "2026-12-20"
     },
+    "4199": {
+      "team": "MIN",
+      "opponent": "DET",
+      "date": "2026-12-20"
+    },
     "5119": {
       "team": "NYJ",
       "opponent": "ARI",
@@ -324,6 +329,16 @@
     "6786": {
       "team": "DAL",
       "opponent": "LAR",
+      "date": "2026-12-20"
+    },
+    "6794": {
+      "team": "MIN",
+      "opponent": "DET",
+      "date": "2026-12-20"
+    },
+    "7547": {
+      "team": "DET",
+      "opponent": "MIN",
       "date": "2026-12-20"
     },
     "7588": {
@@ -381,6 +396,11 @@
       "opponent": "IND",
       "date": "2026-12-20"
     },
+    "3163": {
+      "team": "DET",
+      "opponent": "MIN",
+      "date": "2026-12-20"
+    },
     "4881": {
       "team": "BAL",
       "opponent": "PIT",
@@ -411,6 +431,11 @@
       "opponent": "WAS",
       "date": "2026-12-20"
     },
+    "8148": {
+      "team": "DET",
+      "opponent": "MIN",
+      "date": "2026-12-20"
+    },
     "8228": {
       "team": "PIT",
       "opponent": "BAL",
@@ -431,9 +456,19 @@
       "opponent": "JAX",
       "date": "2026-12-20"
     },
+    "10859": {
+      "team": "DET",
+      "opponent": "MIN",
+      "date": "2026-12-20"
+    },
     "11576": {
       "team": "NYJ",
       "opponent": "ARI",
+      "date": "2026-12-20"
+    },
+    "11792": {
+      "team": "MIN",
+      "opponent": "DET",
       "date": "2026-12-20"
     },
     "12527": {
@@ -571,6 +606,11 @@
       "opponent": "ARI",
       "date": "2026-12-20"
     },
+    "8408": {
+      "team": "MIN",
+      "opponent": "DET",
+      "date": "2026-12-20"
+    },
     "9487": {
       "team": "JAX",
       "opponent": "HOU",
@@ -581,9 +621,19 @@
       "opponent": "LV",
       "date": "2026-12-20"
     },
+    "MIN": {
+      "team": "MIN",
+      "opponent": "DET",
+      "date": "2026-12-20"
+    },
     "11566": {
       "team": "WAS",
       "opponent": "ATL",
+      "date": "2026-12-20"
+    },
+    "1166": {
+      "team": "MIN",
+      "opponent": "DET",
       "date": "2026-12-20"
     },
     "12501": {
@@ -651,9 +701,19 @@
       "opponent": "MIA",
       "date": "2026-12-20"
     },
+    "9221": {
+      "team": "DET",
+      "opponent": "MIN",
+      "date": "2026-12-20"
+    },
     "9758": {
       "team": "HOU",
       "opponent": "JAX",
+      "date": "2026-12-20"
+    },
+    "DET": {
+      "team": "DET",
+      "opponent": "MIN",
       "date": "2026-12-20"
     },
     "WAS": {
@@ -664,6 +724,11 @@
     "11786": {
       "team": "JAX",
       "opponent": "HOU",
+      "date": "2026-12-20"
+    },
+    "5844": {
+      "team": "MIN",
+      "opponent": "DET",
       "date": "2026-12-20"
     },
     "6813": {
