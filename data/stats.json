@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:10:18.677682+00:00",
+ "generatedAt": "2026-12-21T00:33:22.537663+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 15,
@@ -11431,17 +11431,17 @@
      "teams": [
       {
        "rosterId": 1,
-       "points": 117.14,
-       "optimal": 139.04,
-       "coach": 0.8425,
-       "benchPoints": 36.58,
+       "points": 123.54,
+       "optimal": 146.74,
+       "coach": 0.8419,
+       "benchPoints": 37.88,
        "timeline": [
         9.8,
         49.34,
         102.04,
-        117.14,
-        117.14,
-        117.14
+        123.54,
+        123.54,
+        123.54
        ],
        "topStarters": [
         {
@@ -11460,7 +11460,7 @@
          "playerId": "11586",
          "name": "Blake Corum",
          "position": "RB",
-         "points": 15.1
+         "points": 21.5
         }
        ],
        "topBench": [
@@ -11468,7 +11468,7 @@
          "playerId": "12527",
          "name": "Ashton Jeanty",
          "position": "RB",
-         "points": 16.2
+         "points": 17.5
         },
         {
          "playerId": "SF",
@@ -11480,17 +11480,17 @@
       },
       {
        "rosterId": 2,
-       "points": 53.5,
-       "optimal": 77.0,
-       "coach": 0.6948,
-       "benchPoints": 42.9,
+       "points": 58.6,
+       "optimal": 89.3,
+       "coach": 0.6562,
+       "benchPoints": 50.1,
        "timeline": [
         0.0,
         0.0,
         37.3,
-        53.5,
-        53.5,
-        53.5
+        58.6,
+        58.6,
+        58.6
        ],
        "topStarters": [
         {
@@ -11500,55 +11500,55 @@
          "points": 15.18
         },
         {
+         "playerId": "13345",
+         "name": "Jonah Coleman",
+         "position": "RB",
+         "points": 14.2
+        },
+        {
          "playerId": "PIT",
          "name": "Pittsburgh Steelers",
          "position": "DEF",
          "points": 11.32
-        },
-        {
-         "playerId": "13345",
-         "name": "Jonah Coleman",
-         "position": "RB",
-         "points": 11.0
         }
        ],
        "topBench": [
+        {
+         "playerId": "8146",
+         "name": "Garrett Wilson",
+         "position": "WR",
+         "points": 13.7
+        },
         {
          "playerId": "3198",
          "name": "Derrick Henry",
          "position": "RB",
          "points": 10.4
-        },
-        {
-         "playerId": "GB",
-         "name": "Green Bay Packers",
-         "position": "DEF",
-         "points": 10.0
         }
        ]
       }
      ],
      "winner": null,
      "leader": 1,
-     "margin": 63.64,
-     "total": 170.64
+     "margin": 64.94,
+     "total": 182.14
     },
     {
      "matchupId": 2,
      "teams": [
       {
        "rosterId": 4,
-       "points": 81.98,
-       "optimal": 91.08,
-       "coach": 0.9001,
-       "benchPoints": 17.0,
+       "points": 90.28,
+       "optimal": 100.56,
+       "coach": 0.8978,
+       "benchPoints": 20.98,
        "timeline": [
         41.78,
         69.48,
         79.38,
-        81.98,
-        81.98,
-        81.98
+        90.28,
+        90.28,
+        90.28
        ],
        "topStarters": [
         {
@@ -11578,34 +11578,28 @@
          "points": 7.4
         },
         {
-         "playerId": "8132",
-         "name": "Tyler Allgeier",
-         "position": "RB",
-         "points": 4.7
+         "playerId": "DEN",
+         "name": "Denver Broncos",
+         "position": "DEF",
+         "points": 7.28
         }
        ]
       },
       {
        "rosterId": 6,
-       "points": 75.66,
-       "optimal": 108.36,
-       "coach": 0.6982,
+       "points": 69.6,
+       "optimal": 101.4,
+       "coach": 0.6864,
        "benchPoints": 44.1,
        "timeline": [
         0.0,
         7.3,
         45.46,
-        75.66,
-        75.66,
-        75.66
+        69.6,
+        69.6,
+        69.6
        ],
        "topStarters": [
-        {
-         "playerId": "NYJ",
-         "name": "New York Jets",
-         "position": "DEF",
-         "points": 21.0
-        },
         {
          "playerId": "12522",
          "name": "Cam Ward",
@@ -11617,6 +11611,12 @@
          "name": "Tony Pollard",
          "position": "RB",
          "points": 15.8
+        },
+        {
+         "playerId": "NYJ",
+         "name": "New York Jets",
+         "position": "DEF",
+         "points": 13.04
         }
        ],
        "topBench": [
@@ -11637,25 +11637,25 @@
      ],
      "winner": null,
      "leader": 4,
-     "margin": 6.32,
-     "total": 157.64
+     "margin": 20.68,
+     "total": 159.88
     },
     {
      "matchupId": 3,
      "teams": [
       {
        "rosterId": 3,
-       "points": 111.8,
-       "optimal": 121.9,
-       "coach": 0.9171,
-       "benchPoints": 53.9,
+       "points": 114.8,
+       "optimal": 124.9,
+       "coach": 0.9191,
+       "benchPoints": 56.7,
        "timeline": [
         0.0,
         31.4,
         103.8,
-        111.8,
-        111.8,
-        111.8
+        114.8,
+        114.8,
+        114.8
        ],
        "topStarters": [
         {
@@ -11695,9 +11695,9 @@
       {
        "rosterId": 8,
        "points": 33.1,
-       "optimal": 70.7,
-       "coach": 0.4682,
-       "benchPoints": 41.3,
+       "optimal": 70.8,
+       "coach": 0.4675,
+       "benchPoints": 41.4,
        "timeline": [
         0.0,
         10.2,
@@ -11744,27 +11744,33 @@
      ],
      "winner": null,
      "leader": 3,
-     "margin": 78.7,
-     "total": 144.9
+     "margin": 81.7,
+     "total": 147.9
     },
     {
      "matchupId": 4,
      "teams": [
       {
        "rosterId": 7,
-       "points": 112.4,
-       "optimal": 135.6,
-       "coach": 0.8289,
-       "benchPoints": 64.58,
+       "points": 126.5,
+       "optimal": 146.1,
+       "coach": 0.8658,
+       "benchPoints": 67.08,
        "timeline": [
         0.0,
         0.0,
         91.46,
-        112.4,
-        112.4,
-        112.4
+        126.5,
+        126.5,
+        126.5
        ],
        "topStarters": [
+        {
+         "playerId": "3294",
+         "name": "Dak Prescott",
+         "position": "QB",
+         "points": 26.04
+        },
         {
          "playerId": "7594",
          "name": "Chuba Hubbard",
@@ -11776,12 +11782,6 @@
          "name": "Sean Tucker",
          "position": "RB",
          "points": 21.3
-        },
-        {
-         "playerId": "7564",
-         "name": "Ja'Marr Chase",
-         "position": "WR",
-         "points": 18.1
         }
        ],
        "topBench": [
@@ -11795,23 +11795,23 @@
          "playerId": "12492",
          "name": "Pat Bryant",
          "position": "WR",
-         "points": 11.9
+         "points": 14.4
         }
        ]
       },
       {
        "rosterId": 5,
-       "points": 96.14,
-       "optimal": 98.94,
-       "coach": 0.9717,
-       "benchPoints": 19.8,
+       "points": 102.14,
+       "optimal": 119.74,
+       "coach": 0.853,
+       "benchPoints": 39.6,
        "timeline": [
         3.9,
         35.44,
         88.14,
-        96.14,
-        96.14,
-        96.14
+        102.14,
+        102.14,
+        102.14
        ],
        "topStarters": [
         {
@@ -11835,31 +11835,31 @@
        ],
        "topBench": [
         {
+         "playerId": "11576",
+         "name": "Braelon Allen",
+         "position": "RB",
+         "points": 17.6
+        },
+        {
          "playerId": "7553",
          "name": "Kyle Pitts Sr.",
          "position": "TE",
          "points": 11.7
-        },
-        {
-         "playerId": "11576",
-         "name": "Braelon Allen",
-         "position": "RB",
-         "points": 2.8
         }
        ]
       }
      ],
      "winner": null,
      "leader": 7,
-     "margin": 16.26,
-     "total": 208.54
+     "margin": 24.36,
+     "total": 228.64
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 1,
-     "team": "Zamek Pancerne Dziki",
-     "points": 117.14
+     "rosterId": 7,
+     "team": "Potega Wesiory",
+     "points": 126.5
     },
     "lowScore": {
      "rosterId": 8,
@@ -11867,15 +11867,15 @@
      "points": 33.1
     },
     "bestCoach": {
-     "rosterId": 5,
-     "team": "DonTeam Kielce",
-     "coach": 0.9717
+     "rosterId": 3,
+     "team": "Flota Oksywie",
+     "coach": 0.9191
     },
     "mostLeftOnBench": {
      "rosterId": 8,
      "team": "Kiki Owls",
-     "left": 37.6,
-     "coach": 0.4682
+     "left": 37.7,
+     "coach": 0.4675
     },
     "playerOfWeek": {
      "playerId": "11560",
@@ -11947,8 +11947,8 @@
    },
    "allPlay": {
     "1": [
-     7,
-     0,
+     6,
+     1,
      0
     ],
     "2": [
@@ -11977,8 +11977,8 @@
      0
     ],
     "7": [
-     6,
-     1,
+     7,
+     0,
      0
     ],
     "8": [
@@ -12218,9 +12218,9 @@
       "name": "Jason Sanders",
       "position": "K",
       "rosterId": 6,
-      "startedPoints": 8.0,
+      "startedPoints": 9.0,
       "starts": 1,
-      "weekPoints": 8.0
+      "weekPoints": 9.0
      }
     ],
     "drops": [
@@ -12249,9 +12249,9 @@
       "name": "New York Jets",
       "position": "DEF",
       "rosterId": 6,
-      "startedPoints": 21.0,
+      "startedPoints": 13.04,
       "starts": 1,
-      "weekPoints": 21.0
+      "weekPoints": 13.04
      }
     ],
     "drops": [
@@ -12373,7 +12373,7 @@
       "name": "Matt Gay",
       "position": "K",
       "rosterId": 5,
-      "startedPoints": 22.0,
+      "startedPoints": 28.0,
       "starts": 2,
       "weekPoints": 14.0
      }
@@ -14613,7 +14613,7 @@
       "name": "Jonah Coleman",
       "position": "RB",
       "rosterId": 2,
-      "startedPoints": 89.1,
+      "startedPoints": 92.3,
       "starts": 6,
       "weekPoints": null
      }
@@ -15850,7 +15850,7 @@
       "name": "Blake Corum",
       "position": "RB",
       "rosterId": 1,
-      "startedPoints": 81.6,
+      "startedPoints": 88.0,
       "starts": 5,
       "weekPoints": null
      }
@@ -17677,7 +17677,7 @@
       "name": "Dak Prescott",
       "position": "QB",
       "rosterId": 7,
-      "startedPoints": 142.76,
+      "startedPoints": 150.76,
       "starts": 8,
       "weekPoints": null
      }
@@ -18503,7 +18503,7 @@
     "name": "Dak Prescott",
     "position": "QB",
     "rosterId": 7,
-    "startedPoints": 142.76,
+    "startedPoints": 150.76,
     "starts": 8,
     "weekPoints": null,
     "week": 2,
@@ -18551,12 +18551,24 @@
     "name": "Jonah Coleman",
     "position": "RB",
     "rosterId": 2,
-    "startedPoints": 89.1,
+    "startedPoints": 92.3,
     "starts": 6,
     "weekPoints": null,
     "week": 7,
     "type": "waiver",
     "team": "Vegablanca Boars"
+   },
+   {
+    "playerId": "11586",
+    "name": "Blake Corum",
+    "position": "RB",
+    "rosterId": 1,
+    "startedPoints": 88.0,
+    "starts": 5,
+    "weekPoints": null,
+    "week": 5,
+    "type": "waiver",
+    "team": "Zamek Pancerne Dziki"
    },
    {
     "playerId": "6804",
@@ -18581,18 +18593,6 @@
     "week": 2,
     "type": "free_agent",
     "team": "Flota Oksywie"
-   },
-   {
-    "playerId": "11586",
-    "name": "Blake Corum",
-    "position": "RB",
-    "rosterId": 1,
-    "startedPoints": 81.6,
-    "starts": 5,
-    "weekPoints": null,
-    "week": 5,
-    "type": "waiver",
-    "team": "Zamek Pancerne Dziki"
    },
    {
     "playerId": "8131",
@@ -18815,7 +18815,7 @@
     "waiverWins": 12,
     "freeAgents": 8,
     "trades": 0,
-    "pickupPoints": 315.26
+    "pickupPoints": 321.66
    },
    "4": {
     "waiverClaims": 19,
@@ -18829,14 +18829,14 @@
     "waiverWins": 7,
     "freeAgents": 17,
     "trades": 0,
-    "pickupPoints": 312.04
+    "pickupPoints": 305.08
    },
    "2": {
     "waiverClaims": 34,
     "waiverWins": 21,
     "freeAgents": 3,
     "trades": 0,
-    "pickupPoints": 445.88
+    "pickupPoints": 449.08
    },
    "3": {
     "waiverClaims": 14,
@@ -18850,14 +18850,14 @@
     "waiverWins": 15,
     "freeAgents": 12,
     "trades": 0,
-    "pickupPoints": 533.74
+    "pickupPoints": 541.74
    },
    "5": {
     "waiverClaims": 0,
     "waiverWins": 0,
     "freeAgents": 13,
     "trades": 0,
-    "pickupPoints": 169.18
+    "pickupPoints": 175.18
    },
    "8": {
     "waiverClaims": 1,

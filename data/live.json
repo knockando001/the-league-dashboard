@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:10:18.137659+00:00",
+  "generatedAt": "2026-12-21T00:33:22.074847+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,6 +79,10 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
+    "shard": 125,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -229,11 +233,8 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 125,
-    "sport": "nfl",
     "last_message_id": "1440145234410344448",
+    "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -242,7 +243,6 @@
     "last_message_text_map": null,
     "last_message_time": 1797719889790,
     "last_pinned_message_id": "1398407155169656845",
-    "draft_id": "1397593466170523648",
     "last_read_id": null,
     "previous_league_id": null,
     "bracket_id": 1436273869735366656,
@@ -272,9 +272,9 @@
   },
   "nflState": {
     "week": 15,
-    "leg": 15,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 15,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -11902,7 +11902,7 @@
         "ownerId": "1397299609897836544",
         "ownerName": "milijon",
         "teamName": "Zamek Pancerne Dziki",
-        "points": 117.14,
+        "points": 123.54,
         "customPoints": null,
         "starters": [
           {
@@ -11911,7 +11911,7 @@
           },
           {
             "playerId": "11586",
-            "points": 15.1
+            "points": 21.5
           },
           {
             "playerId": "9221",
@@ -11953,7 +11953,7 @@
           },
           {
             "playerId": "12527",
-            "points": 16.2
+            "points": 17.5
           },
           {
             "playerId": "13337",
@@ -11979,11 +11979,11 @@
         "playersPoints": {
           "10859": 0.0,
           "11560": 31.54,
-          "11586": 15.1,
+          "11586": 21.5,
           "11786": 12.0,
           "12512": 0.0,
           "12526": 29.1,
-          "12527": 16.2,
+          "12527": 17.5,
           "13337": 0.0,
           "4217": 9.8,
           "4881": 0.0,
@@ -12004,7 +12004,7 @@
         "ownerId": "1397712793855139840",
         "ownerName": "Saszewski",
         "teamName": "Vegablanca Boars",
-        "points": 53.5,
+        "points": 58.6,
         "customPoints": null,
         "starters": [
           {
@@ -12017,7 +12017,7 @@
           },
           {
             "playerId": "13345",
-            "points": 11.0
+            "points": 14.2
           },
           {
             "playerId": "12501",
@@ -12029,7 +12029,7 @@
           },
           {
             "playerId": "8130",
-            "points": 5.2
+            "points": 7.1
           },
           {
             "playerId": "7611",
@@ -12063,7 +12063,7 @@
           },
           {
             "playerId": "8146",
-            "points": 6.5
+            "points": 13.7
           },
           {
             "playerId": "CLE",
@@ -12078,7 +12078,7 @@
           "11603": 5.0,
           "12501": 4.4,
           "12533": 0.4,
-          "13345": 11.0,
+          "13345": 14.2,
           "3163": 0.0,
           "3198": 10.4,
           "3451": 6.0,
@@ -12086,8 +12086,8 @@
           "6770": 15.18,
           "7611": 0.0,
           "8112": 0.0,
-          "8130": 5.2,
-          "8146": 6.5,
+          "8130": 7.1,
+          "8146": 13.7,
           "CLE": 4.0,
           "GB": 10.0,
           "PIT": 11.32
@@ -12101,7 +12101,7 @@
         "ownerId": "1395937838859579392",
         "ownerName": "knockando",
         "teamName": "Flota Oksywie",
-        "points": 111.8,
+        "points": 114.8,
         "customPoints": null,
         "starters": [
           {
@@ -12126,7 +12126,7 @@
           },
           {
             "playerId": "11604",
-            "points": 8.0
+            "points": 11.0
           },
           {
             "playerId": "12534",
@@ -12164,7 +12164,7 @@
           },
           {
             "playerId": "7588",
-            "points": 5.0
+            "points": 7.8
           },
           {
             "playerId": "9228",
@@ -12174,7 +12174,7 @@
         "playersPoints": {
           "10229": 0.0,
           "11584": 0.0,
-          "11604": 8.0,
+          "11604": 11.0,
           "12490": 12.9,
           "12534": 11.9,
           "5844": 0.0,
@@ -12184,7 +12184,7 @@
           "6801": 15.6,
           "6804": 27.3,
           "7042": 8.0,
-          "7588": 5.0,
+          "7588": 7.8,
           "8138": 11.5,
           "9228": 30.5,
           "WAS": 13.0
@@ -12198,7 +12198,7 @@
         "ownerId": "1398407279245524992",
         "ownerName": "kiler7775",
         "teamName": "Gdynia Moustache Admirers",
-        "points": 81.98,
+        "points": 90.28,
         "customPoints": null,
         "starters": [
           {
@@ -12211,7 +12211,7 @@
           },
           {
             "playerId": "8150",
-            "points": 2.6
+            "points": 10.9
           },
           {
             "playerId": "9488",
@@ -12253,7 +12253,7 @@
           },
           {
             "playerId": "8132",
-            "points": 4.7
+            "points": 5.4
           },
           {
             "playerId": "8148",
@@ -12269,7 +12269,7 @@
           },
           {
             "playerId": "DEN",
-            "points": 4.0
+            "points": 7.28
           }
         ],
         "playersPoints": {
@@ -12280,15 +12280,15 @@
           "2133": 0.0,
           "2449": 7.4,
           "4034": 21.2,
-          "8132": 4.7,
+          "8132": 5.4,
           "8148": 0.0,
-          "8150": 2.6,
+          "8150": 10.9,
           "8183": 20.58,
           "8210": 0.9,
           "8408": 0.0,
           "9488": 12.5,
           "9997": 4.4,
-          "DEN": 4.0,
+          "DEN": 7.28,
           "KC": 0.0
         }
       },
@@ -12300,7 +12300,7 @@
         "ownerId": "1399810563806142464",
         "ownerName": "DonTeamKielce",
         "teamName": "DonTeam Kielce",
-        "points": 96.14,
+        "points": 102.14,
         "customPoints": null,
         "starters": [
           {
@@ -12333,7 +12333,7 @@
           },
           {
             "playerId": "6083",
-            "points": 8.0
+            "points": 14.0
           },
           {
             "playerId": "MIN",
@@ -12343,11 +12343,11 @@
         "bench": [
           {
             "playerId": "11533",
-            "points": 0.0
+            "points": 5.0
           },
           {
             "playerId": "11576",
-            "points": 2.8
+            "points": 17.6
           },
           {
             "playerId": "13276",
@@ -12371,8 +12371,8 @@
           }
         ],
         "playersPoints": {
-          "11533": 0.0,
-          "11576": 2.8,
+          "11533": 5.0,
+          "11576": 17.6,
           "11635": 0.3,
           "12481": 18.2,
           "12506": 11.4,
@@ -12382,7 +12382,7 @@
           "4984": 31.54,
           "5012": 2.3,
           "5846": 6.7,
-          "6083": 8.0,
+          "6083": 14.0,
           "6130": 0.0,
           "7553": 11.7,
           "8144": 16.4,
@@ -12397,7 +12397,7 @@
         "ownerId": "1399409218053783552",
         "ownerName": "AgroplonGluszyna",
         "teamName": "Agroplon Gluszyna",
-        "points": 75.66,
+        "points": 69.6,
         "customPoints": null,
         "starters": [
           {
@@ -12418,7 +12418,7 @@
           },
           {
             "playerId": "6786",
-            "points": 1.2
+            "points": 2.1
           },
           {
             "playerId": "10236",
@@ -12430,11 +12430,11 @@
           },
           {
             "playerId": "5119",
-            "points": 8.0
+            "points": 9.0
           },
           {
             "playerId": "NYJ",
-            "points": 21.0
+            "points": 13.04
           }
         ],
         "bench": [
@@ -12480,15 +12480,15 @@
           "12522": 17.76,
           "2216": 10.6,
           "4866": 5.6,
-          "5119": 8.0,
+          "5119": 9.0,
           "5967": 15.8,
-          "6786": 1.2,
+          "6786": 2.1,
           "6790": 12.5,
           "6794": 0.0,
           "6813": 4.6,
           "7523": 0.0,
           "9753": 6.7,
-          "NYJ": 21.0
+          "NYJ": 13.04
         }
       },
       {
@@ -12499,12 +12499,12 @@
         "ownerId": "1398370307936354304",
         "ownerName": "PotegaWesiory",
         "teamName": "Potega Wesiory",
-        "points": 112.4,
+        "points": 126.5,
         "customPoints": null,
         "starters": [
           {
             "playerId": "3294",
-            "points": 18.04
+            "points": 26.04
           },
           {
             "playerId": "7594",
@@ -12520,7 +12520,7 @@
           },
           {
             "playerId": "8137",
-            "points": 2.9
+            "points": 9.0
           },
           {
             "playerId": "8131",
@@ -12546,7 +12546,7 @@
           },
           {
             "playerId": "12492",
-            "points": 11.9
+            "points": 14.4
           },
           {
             "playerId": "1466",
@@ -12575,9 +12575,9 @@
         ],
         "playersPoints": {
           "11566": 11.78,
-          "12492": 11.9,
+          "12492": 14.4,
           "1466": 0.0,
-          "3294": 18.04,
+          "3294": 26.04,
           "4983": 23.3,
           "5859": 0.0,
           "7543": 11.4,
@@ -12585,7 +12585,7 @@
           "7594": 23.0,
           "7839": 10.0,
           "8131": 2.0,
-          "8137": 2.9,
+          "8137": 9.0,
           "8228": 2.9,
           "9224": 9.1,
           "9487": 3.3,
@@ -12668,7 +12668,7 @@
           },
           {
             "playerId": "8155",
-            "points": 3.8
+            "points": 3.9
           }
         ],
         "playersPoints": {
@@ -12684,7 +12684,7 @@
           "7547": 0.0,
           "7600": 4.4,
           "8134": 20.0,
-          "8155": 3.8,
+          "8155": 3.9,
           "9509": 7.5,
           "9758": 5.9,
           "DET": 0.0
@@ -18796,12 +18796,12 @@
         "adds": {
           "HOU": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "NYG": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -18822,12 +18822,12 @@
         "adds": {
           "9506": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "12495": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -18848,12 +18848,12 @@
         "adds": {
           "13287": 4
         },
-        "consenter_ids": [
-          4
-        ],
         "drops": {
           "11729": 4
         },
+        "consenter_ids": [
+          4
+        ],
         "roster_ids": [
           4
         ],
@@ -18874,12 +18874,12 @@
         "adds": {
           "5119": 6
         },
-        "consenter_ids": [
-          6
-        ],
         "drops": {
           "BUF": 6
         },
+        "consenter_ids": [
+          6
+        ],
         "roster_ids": [
           6
         ],
@@ -18900,12 +18900,12 @@
         "adds": {
           "NYJ": 6
         },
-        "consenter_ids": [
-          6
-        ],
         "drops": {
           "9484": 6
         },
+        "consenter_ids": [
+          6
+        ],
         "roster_ids": [
           6
         ],
@@ -18926,12 +18926,12 @@
         "adds": {
           "NYG": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "CHI": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -18952,12 +18952,12 @@
         "adds": {
           "7839": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "11539": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
