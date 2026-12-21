@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:38:38.401347+00:00",
+  "generatedAt": "2026-12-21T06:04:59.111897+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,6 +79,10 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
+    "shard": 125,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -229,10 +233,6 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "shard": 125,
     "last_message_id": "1440145234410344448",
     "draft_id": "1397593466170523648",
     "last_author_avatar": null,
@@ -248,8 +248,6 @@
     "bracket_id": 1436273869735366656,
     "bracket_overrides_id": null,
     "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -268,6 +266,8 @@
       "BN",
       "BN"
     ],
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -18796,12 +18796,12 @@
         "adds": {
           "HOU": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "NYG": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -18822,12 +18822,12 @@
         "adds": {
           "9506": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "12495": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -18848,12 +18848,12 @@
         "adds": {
           "13287": 4
         },
-        "consenter_ids": [
-          4
-        ],
         "drops": {
           "11729": 4
         },
+        "consenter_ids": [
+          4
+        ],
         "roster_ids": [
           4
         ],
@@ -18874,12 +18874,12 @@
         "adds": {
           "5119": 6
         },
-        "consenter_ids": [
-          6
-        ],
         "drops": {
           "BUF": 6
         },
+        "consenter_ids": [
+          6
+        ],
         "roster_ids": [
           6
         ],
@@ -18900,12 +18900,12 @@
         "adds": {
           "NYJ": 6
         },
-        "consenter_ids": [
-          6
-        ],
         "drops": {
           "9484": 6
         },
+        "consenter_ids": [
+          6
+        ],
         "roster_ids": [
           6
         ],
@@ -18926,12 +18926,12 @@
         "adds": {
           "NYG": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "CHI": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -18952,12 +18952,12 @@
         "adds": {
           "7839": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "11539": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
