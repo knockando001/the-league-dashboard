@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-12-21T22:52:07.171578+00:00",
+  "generatedAt": "2026-12-22T05:55:55.621514+00:00",
   "season": 2026,
   "week": 15,
-  "complete": false,
+  "complete": true,
   "games": [
-    {
-      "espnId": "401873139",
-      "name": "NE @ KC",
-      "kickoff": "2026-12-22T01:15Z",
-      "home": "KC",
-      "away": "NE",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
-    },
     {
       "espnId": "401873124",
       "name": "SF @ LAC",
@@ -162,6 +152,16 @@
       "away": "DET",
       "homeScore": 24,
       "awayScore": 27,
+      "final": true
+    },
+    {
+      "espnId": "401873139",
+      "name": "NE @ KC",
+      "kickoff": "2026-12-22T01:15Z",
+      "home": "KC",
+      "away": "NE",
+      "homeScore": 20,
+      "awayScore": 23,
       "final": true
     }
   ],
@@ -760,6 +760,46 @@
       "team": "PIT",
       "opponent": "BAL",
       "date": "2026-12-20"
+    },
+    "10229": {
+      "team": "KC",
+      "opponent": "NE",
+      "date": "2026-12-21"
+    },
+    "KC": {
+      "team": "KC",
+      "opponent": "NE",
+      "date": "2026-12-21"
+    },
+    "5859": {
+      "team": "NE",
+      "opponent": "KC",
+      "date": "2026-12-21"
+    },
+    "7611": {
+      "team": "NE",
+      "opponent": "KC",
+      "date": "2026-12-21"
+    },
+    "8151": {
+      "team": "KC",
+      "opponent": "NE",
+      "date": "2026-12-21"
+    },
+    "4046": {
+      "team": "KC",
+      "opponent": "NE",
+      "date": "2026-12-21"
+    },
+    "13337": {
+      "team": "KC",
+      "opponent": "NE",
+      "date": "2026-12-21"
+    },
+    "1466": {
+      "team": "KC",
+      "opponent": "NE",
+      "date": "2026-12-21"
     }
   }
 }

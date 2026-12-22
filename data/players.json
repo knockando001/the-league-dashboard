@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:33:21.189195+00:00",
+  "generatedAt": "2026-12-22T05:55:53.243411+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -1443,7 +1443,7 @@
       "active": true
     },
     "8116": {
-      "name": "Pierre Strong Jr.",
+      "name": "Pierre Strong",
       "position": "RB",
       "fantasyPositions": [
         "RB"
@@ -23458,7 +23458,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "TEN",
       "active": true
     },
     "5032": {
@@ -39166,7 +39166,7 @@
       "fantasyPositions": [
         "K"
       ],
-      "team": null,
+      "team": "WAS",
       "active": true
     },
     "12859": {
