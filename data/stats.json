@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T06:56:58.720492+00:00",
+ "generatedAt": "2026-12-22T13:43:31.663538+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -13033,7 +13033,7 @@
       "position": "DEF",
       "rosterId": 1,
       "startedPoints": 12.2,
-      "starts": 2,
+      "starts": 3,
       "weekPoints": -1.0
      }
     ],
@@ -16000,7 +16000,7 @@
       "position": "RB",
       "rosterId": 1,
       "startedPoints": 87.9,
-      "starts": 6,
+      "starts": 5,
       "weekPoints": null
      }
     ],
@@ -18713,7 +18713,7 @@
     "position": "RB",
     "rosterId": 1,
     "startedPoints": 87.9,
-    "starts": 6,
+    "starts": 5,
     "weekPoints": null,
     "week": 5,
     "type": "waiver",
