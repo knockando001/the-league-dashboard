@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:59:10.284662+00:00",
+  "generatedAt": "2026-12-23T08:39:54.691733+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,10 +79,9 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
-    "shard": 125,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -234,7 +233,7 @@
       "idp_tkl_ast": 0.0
     },
     "last_message_id": "1440145234410344448",
-    "draft_id": "1397593466170523648",
+    "shard": 125,
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -243,13 +242,9 @@
     "last_message_text_map": null,
     "last_message_time": 1797719889790,
     "last_pinned_message_id": "1398407155169656845",
+    "draft_id": "1397593466170523648",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -268,6 +263,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -278,7 +278,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 15,
+    "display_week": 16,
     "league_create_season": "2027",
     "season_has_scores": true
   },
@@ -12695,7 +12695,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 1,
         "rosterId": 1,
         "ownerId": "1397299609897836544",
         "ownerName": "milijon",
@@ -12797,7 +12797,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 2,
         "rosterId": 2,
         "ownerId": "1397712793855139840",
         "ownerName": "Saszewski",
@@ -12894,7 +12894,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 4,
         "rosterId": 3,
         "ownerId": "1395937838859579392",
         "ownerName": "knockando",
@@ -12991,7 +12991,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 1,
         "rosterId": 4,
         "ownerId": "1398407279245524992",
         "ownerName": "kiler7775",
@@ -13093,7 +13093,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 3,
         "rosterId": 5,
         "ownerId": "1399810563806142464",
         "ownerName": "DonTeamKielce",
@@ -13190,7 +13190,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 2,
         "rosterId": 6,
         "ownerId": "1399409218053783552",
         "ownerName": "AgroplonGluszyna",
@@ -13292,7 +13292,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 4,
         "rosterId": 7,
         "ownerId": "1398370307936354304",
         "ownerName": "PotegaWesiory",
@@ -13394,7 +13394,7 @@
       {
         "season": 2026,
         "week": 16,
-        "matchupId": null,
+        "matchupId": 3,
         "rosterId": 8,
         "ownerId": "1398643051898880000",
         "ownerName": "Janaka7",

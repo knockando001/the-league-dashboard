@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:59:10.588737+00:00",
+ "generatedAt": "2026-12-23T08:39:55.270710+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -12066,7 +12066,340 @@
      "start": "2026-12-29T01:15:00+00:00"
     }
    ],
-   "matchups": [],
+   "matchups": [
+    {
+     "matchupId": 1,
+     "teams": [
+      {
+       "rosterId": 1,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "11560",
+         "name": "Caleb Williams",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "8151",
+         "name": "Kenneth Walker III",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "12527",
+         "name": "Ashton Jeanty",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
+       "rosterId": 4,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "8183",
+         "name": "Brock Purdy",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "4034",
+         "name": "Christian McCaffrey",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "8150",
+         "name": "Kyren Williams",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      }
+     ],
+     "winner": null,
+     "leader": null,
+     "margin": 0.0,
+     "total": 0.0
+    },
+    {
+     "matchupId": 2,
+     "teams": [
+      {
+       "rosterId": 2,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "6770",
+         "name": "Joe Burrow",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "12533",
+         "name": "Jacory Croskey-Merritt",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "13345",
+         "name": "Jonah Coleman",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
+       "rosterId": 6,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "12522",
+         "name": "Cam Ward",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "9753",
+         "name": "Zach Charbonnet",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "6813",
+         "name": "Jonathan Taylor",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      }
+     ],
+     "winner": null,
+     "leader": null,
+     "margin": 0.0,
+     "total": 0.0
+    },
+    {
+     "matchupId": 3,
+     "teams": [
+      {
+       "rosterId": 5,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "4984",
+         "name": "Josh Allen",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "12481",
+         "name": "Cam Skattebo",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "12507",
+         "name": "Omarion Hampton",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
+       "rosterId": 8,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "9758",
+         "name": "C.J. Stroud",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "9509",
+         "name": "Bijan Robinson",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "4199",
+         "name": "Aaron Jones Sr.",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      }
+     ],
+     "winner": null,
+     "leader": null,
+     "margin": 0.0,
+     "total": 0.0
+    },
+    {
+     "matchupId": 4,
+     "teams": [
+      {
+       "rosterId": 3,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "6804",
+         "name": "Jordan Love",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "8138",
+         "name": "James Cook III",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "5850",
+         "name": "Josh Jacobs",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      },
+      {
+       "rosterId": 7,
+       "points": 0.0,
+       "optimal": 0.0,
+       "coach": null,
+       "benchPoints": 0.0,
+       "timeline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "topStarters": [
+        {
+         "playerId": "3294",
+         "name": "Dak Prescott",
+         "position": "QB",
+         "points": 0.0
+        },
+        {
+         "playerId": "7594",
+         "name": "Chuba Hubbard",
+         "position": "RB",
+         "points": 0.0
+        },
+        {
+         "playerId": "9224",
+         "name": "Chase Brown",
+         "position": "RB",
+         "points": 0.0
+        }
+       ],
+       "topBench": []
+      }
+     ],
+     "winner": null,
+     "leader": null,
+     "margin": 0.0,
+     "total": 0.0
+    }
+   ],
    "awards": {
     "topScore": {
      "rosterId": 1,
