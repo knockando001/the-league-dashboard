@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:47:57.666385+00:00",
+ "generatedAt": "2026-12-25T13:17:04.972149+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -12220,8 +12220,8 @@
          "points": 0.0
         },
         {
-         "playerId": "9753",
-         "name": "Zach Charbonnet",
+         "playerId": "6790",
+         "name": "D'Andre Swift",
          "position": "RB",
          "points": 0.0
         },
@@ -12266,8 +12266,8 @@
          "points": 14.06
         },
         {
-         "playerId": "9509",
-         "name": "Bijan Robinson",
+         "playerId": "8155",
+         "name": "Breece Hall",
          "position": "RB",
          "points": 0.0
         },
@@ -12657,6 +12657,141 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1442174223199014912",
+    "week": 16,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798203638414,
+    "rosterIds": [
+     6
+    ],
+    "adds": [
+     {
+      "playerId": "7694",
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "rosterId": 6,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "12517",
+      "name": "Colston Loveland",
+      "position": "TE",
+      "rosterId": 6
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1442173088669134848",
+    "week": 16,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798203367920,
+    "rosterIds": [
+     6
+    ],
+    "adds": [],
+    "drops": [
+     {
+      "playerId": "1166",
+      "name": "Kirk Cousins",
+      "position": "QB",
+      "rosterId": 6
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1441781496376471552",
+    "week": 16,
+    "type": "waiver",
+    "status": "failed",
+    "time": 1798192850271,
+    "rosterIds": [
+     4
+    ],
+    "adds": [
+     {
+      "playerId": "NO",
+      "name": "New Orleans Saints",
+      "position": "DEF",
+      "rosterId": 4
+     }
+    ],
+    "drops": [],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1441901390275305472",
+    "week": 16,
+    "type": "waiver",
+    "status": "complete",
+    "time": 1798192850271,
+    "rosterIds": [
+     1
+    ],
+    "adds": [
+     {
+      "playerId": "NO",
+      "name": "New Orleans Saints",
+      "position": "DEF",
+      "rosterId": 1,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "SEA",
+      "name": "Seattle Seahawks",
+      "position": "DEF",
+      "rosterId": 1
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1442114722332684288",
+    "week": 16,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798189452301,
+    "rosterIds": [
+     3
+    ],
+    "adds": [
+     {
+      "playerId": "11539",
+      "name": "Jake Bates",
+      "position": "K",
+      "rosterId": 3,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "7042",
+      "name": "Tyler Bass",
+      "position": "K",
+      "rosterId": 3
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1441779932903518208",
     "week": 16,
     "type": "free_agent",
@@ -12672,8 +12807,8 @@
       "position": "DEF",
       "rosterId": 3,
       "startedPoints": 0.0,
-      "starts": 0,
-      "weekPoints": null
+      "starts": 1,
+      "weekPoints": 0.0
      }
     ],
     "drops": [
@@ -13306,7 +13441,7 @@
       "position": "TE",
       "rosterId": 8,
       "startedPoints": 5.1,
-      "starts": 2,
+      "starts": 3,
       "weekPoints": 1.2
      }
     ],
@@ -13492,7 +13627,7 @@
       "position": "DEF",
       "rosterId": 1,
       "startedPoints": 12.2,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": -1.0
      }
     ],
@@ -13585,7 +13720,7 @@
       "position": "RB",
       "rosterId": 6,
       "startedPoints": 45.1,
-      "starts": 4,
+      "starts": 3,
       "weekPoints": null
      }
     ],
@@ -13992,7 +14127,7 @@
       "position": "WR",
       "rosterId": 8,
       "startedPoints": 46.4,
-      "starts": 5,
+      "starts": 6,
       "weekPoints": 5.5
      }
     ],
@@ -14493,7 +14628,7 @@
       "position": "K",
       "rosterId": 3,
       "startedPoints": 66.0,
-      "starts": 8,
+      "starts": 7,
       "weekPoints": 13.0
      }
     ],
@@ -14524,7 +14659,7 @@
       "position": "TE",
       "rosterId": 6,
       "startedPoints": 10.2,
-      "starts": 4,
+      "starts": 3,
       "weekPoints": null
      }
     ],
@@ -14994,7 +15129,7 @@
       "position": "TE",
       "rosterId": 8,
       "startedPoints": 14.0,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": 9.6
      }
     ],
@@ -19372,6 +19507,21 @@
     "claims": 3
    },
    {
+    "week": 16,
+    "playerId": "NO",
+    "name": "New Orleans Saints",
+    "position": "DEF",
+    "winner": 1,
+    "winnerTeam": "Zamek Pancerne Dziki",
+    "losers": [
+     "Gdynia Moustache Admirers"
+    ],
+    "loserIds": [
+     4
+    ],
+    "claims": 2
+   },
+   {
     "week": 9,
     "playerId": "12491",
     "name": "Corey Kiner",
@@ -19400,33 +19550,18 @@
      3
     ],
     "claims": 2
-   },
-   {
-    "week": 8,
-    "playerId": "10859",
-    "name": "Sam LaPorta",
-    "position": "TE",
-    "winner": 1,
-    "winnerTeam": "Zamek Pancerne Dziki",
-    "losers": [
-     "Gdynia Moustache Admirers"
-    ],
-    "loserIds": [
-     4
-    ],
-    "claims": 2
    }
   ],
   "perTeam": {
    "1": {
-    "waiverClaims": 18,
-    "waiverWins": 12,
+    "waiverClaims": 19,
+    "waiverWins": 13,
     "freeAgents": 8,
     "trades": 0,
     "pickupPoints": 321.56
    },
    "4": {
-    "waiverClaims": 19,
+    "waiverClaims": 20,
     "waiverWins": 12,
     "freeAgents": 9,
     "trades": 0,
@@ -19435,7 +19570,7 @@
    "6": {
     "waiverClaims": 15,
     "waiverWins": 7,
-    "freeAgents": 17,
+    "freeAgents": 19,
     "trades": 0,
     "pickupPoints": 305.08
    },
@@ -19449,7 +19584,7 @@
    "3": {
     "waiverClaims": 14,
     "waiverWins": 9,
-    "freeAgents": 23,
+    "freeAgents": 24,
     "trades": 0,
     "pickupPoints": 526.88
    },
