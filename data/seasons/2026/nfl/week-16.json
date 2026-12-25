@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-12-24T23:57:58.426553+00:00",
+  "generatedAt": "2026-12-25T05:42:08.762279+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873140",
-      "name": "HOU @ PHI",
-      "kickoff": "2026-12-25T01:15Z",
-      "home": "PHI",
-      "away": "HOU",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
-    },
     {
       "espnId": "401873141",
       "name": "GB @ CHI",
@@ -43,6 +33,16 @@
       "homeScore": 0,
       "awayScore": 0,
       "final": false
+    },
+    {
+      "espnId": "401873140",
+      "name": "HOU @ PHI",
+      "kickoff": "2026-12-25T01:15Z",
+      "home": "PHI",
+      "away": "HOU",
+      "homeScore": 13,
+      "awayScore": 17,
+      "final": true
     },
     {
       "espnId": "401873145",
@@ -165,5 +165,41 @@
       "final": false
     }
   ],
-  "players": {}
+  "players": {
+    "7525": {
+      "team": "PHI",
+      "opponent": "HOU",
+      "date": "2026-12-24"
+    },
+    "9758": {
+      "team": "HOU",
+      "opponent": "PHI",
+      "date": "2026-12-24"
+    },
+    "HOU": {
+      "team": "HOU",
+      "opponent": "PHI",
+      "date": "2026-12-24"
+    },
+    "3451": {
+      "team": "HOU",
+      "opponent": "PHI",
+      "date": "2026-12-24"
+    },
+    "4866": {
+      "team": "PHI",
+      "opponent": "HOU",
+      "date": "2026-12-24"
+    },
+    "12474": {
+      "team": "HOU",
+      "opponent": "PHI",
+      "date": "2026-12-24"
+    },
+    "7569": {
+      "team": "HOU",
+      "opponent": "PHI",
+      "date": "2026-12-24"
+    }
+  }
 }
