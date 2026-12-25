@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:17:04.864481+00:00",
+  "generatedAt": "2026-12-25T19:37:46.471200+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
@@ -10,8 +10,8 @@
       "kickoff": "2026-12-25T18:00Z",
       "home": "CHI",
       "away": "GB",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 7,
+      "awayScore": 10,
       "final": false
     },
     {
@@ -200,6 +200,61 @@
       "team": "HOU",
       "opponent": "PHI",
       "date": "2026-12-24"
+    },
+    "11581": {
+      "team": "GB",
+      "opponent": "CHI",
+      "date": "2026-12-25"
+    },
+    "6790": {
+      "team": "CHI",
+      "opponent": "GB",
+      "date": "2026-12-25"
+    },
+    "GB": {
+      "team": "GB",
+      "opponent": "CHI",
+      "date": "2026-12-25"
+    },
+    "12534": {
+      "team": "CHI",
+      "opponent": "GB",
+      "date": "2026-12-25"
+    },
+    "6804": {
+      "team": "GB",
+      "opponent": "CHI",
+      "date": "2026-12-25"
+    },
+    "5850": {
+      "team": "GB",
+      "opponent": "CHI",
+      "date": "2026-12-25"
+    },
+    "11560": {
+      "team": "CHI",
+      "opponent": "GB",
+      "date": "2026-12-25"
+    },
+    "11620": {
+      "team": "CHI",
+      "opponent": "GB",
+      "date": "2026-12-25"
+    },
+    "12501": {
+      "team": "GB",
+      "opponent": "CHI",
+      "date": "2026-12-25"
+    },
+    "12519": {
+      "team": "CHI",
+      "opponent": "GB",
+      "date": "2026-12-25"
+    },
+    "8167": {
+      "team": "GB",
+      "opponent": "CHI",
+      "date": "2026-12-25"
     }
   }
 }

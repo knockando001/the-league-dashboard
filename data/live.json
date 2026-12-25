@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:17:04.643669+00:00",
+  "generatedAt": "2026-12-25T19:37:46.107019+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -557,14 +557,14 @@
       ],
       "starters": [
         "6770",
-        "12533",
+        "7611",
         "13345",
         "12501",
         "8112",
         "8130",
-        "7611",
+        "8146",
         "3451",
-        "PIT"
+        "CLE"
       ]
     },
     {
@@ -12699,12 +12699,12 @@
         "ownerId": "1397299609897836544",
         "ownerName": "milijon",
         "teamName": "Zamek Pancerne Dziki",
-        "points": 0.0,
+        "points": 7.86,
         "customPoints": null,
         "starters": [
           {
             "playerId": "11560",
-            "points": 0.0
+            "points": 4.06
           },
           {
             "playerId": "8151",
@@ -12716,7 +12716,7 @@
           },
           {
             "playerId": "8167",
-            "points": 0.0
+            "points": 3.8
           },
           {
             "playerId": "12526",
@@ -12775,7 +12775,7 @@
         ],
         "playersPoints": {
           "10859": 0.0,
-          "11560": 0.0,
+          "11560": 4.06,
           "11586": 0.0,
           "11786": 0.0,
           "12512": 0.0,
@@ -12786,7 +12786,7 @@
           "4881": 0.0,
           "7569": 1.3,
           "8151": 0.0,
-          "8167": 0.0,
+          "8167": 3.8,
           "9221": 0.0,
           "NO": 0.0,
           "SF": 0.0,
@@ -12801,7 +12801,7 @@
         "ownerId": "1397712793855139840",
         "ownerName": "Saszewski",
         "teamName": "Vegablanca Boars",
-        "points": 6.0,
+        "points": 16.8,
         "customPoints": null,
         "starters": [
           {
@@ -12809,7 +12809,7 @@
             "points": 0.0
           },
           {
-            "playerId": "12533",
+            "playerId": "7611",
             "points": 0.0
           },
           {
@@ -12818,7 +12818,7 @@
           },
           {
             "playerId": "12501",
-            "points": 0.0
+            "points": 10.8
           },
           {
             "playerId": "8112",
@@ -12829,7 +12829,7 @@
             "points": 0.0
           },
           {
-            "playerId": "7611",
+            "playerId": "8146",
             "points": 0.0
           },
           {
@@ -12837,13 +12837,17 @@
             "points": 6.0
           },
           {
-            "playerId": "PIT",
+            "playerId": "CLE",
             "points": 0.0
           }
         ],
         "bench": [
           {
             "playerId": "11603",
+            "points": 0.0
+          },
+          {
+            "playerId": "12533",
             "points": 0.0
           },
           {
@@ -12859,21 +12863,17 @@
             "points": 0.0
           },
           {
-            "playerId": "8146",
-            "points": 0.0
-          },
-          {
-            "playerId": "CLE",
-            "points": 0.0
-          },
-          {
             "playerId": "GB",
+            "points": 14.0
+          },
+          {
+            "playerId": "PIT",
             "points": 0.0
           }
         ],
         "playersPoints": {
           "11603": 0.0,
-          "12501": 0.0,
+          "12501": 10.8,
           "12533": 0.0,
           "13345": 0.0,
           "3163": 0.0,
@@ -12886,7 +12886,7 @@
           "8130": 0.0,
           "8146": 0.0,
           "CLE": 0.0,
-          "GB": 0.0,
+          "GB": 14.0,
           "PIT": 0.0
         }
       },
@@ -12898,12 +12898,12 @@
         "ownerId": "1395937838859579392",
         "ownerName": "knockando",
         "teamName": "Flota Oksywie",
-        "points": 0.0,
+        "points": 12.3,
         "customPoints": null,
         "starters": [
           {
             "playerId": "6804",
-            "points": 0.0
+            "points": 6.6
           },
           {
             "playerId": "8138",
@@ -12911,7 +12911,7 @@
           },
           {
             "playerId": "5850",
-            "points": 0.0
+            "points": 2.1
           },
           {
             "playerId": "5947",
@@ -12927,7 +12927,7 @@
           },
           {
             "playerId": "12534",
-            "points": 0.0
+            "points": 3.6
           },
           {
             "playerId": "11539",
@@ -12974,13 +12974,13 @@
           "11584": 0.0,
           "11604": 0.0,
           "12490": 0.0,
-          "12534": 0.0,
+          "12534": 3.6,
           "5844": 0.0,
-          "5850": 0.0,
+          "5850": 2.1,
           "5872": 0.0,
           "5947": 0.0,
           "6801": 0.0,
-          "6804": 0.0,
+          "6804": 6.6,
           "7588": 0.0,
           "8138": 0.0,
           "9228": 0.0,
@@ -13194,7 +13194,7 @@
         "ownerId": "1399409218053783552",
         "ownerName": "AgroplonGluszyna",
         "teamName": "Agroplon Gluszyna",
-        "points": 0.0,
+        "points": 3.3,
         "customPoints": null,
         "starters": [
           {
@@ -13203,7 +13203,7 @@
           },
           {
             "playerId": "6790",
-            "points": 0.0
+            "points": 3.3
           },
           {
             "playerId": "6813",
@@ -13274,7 +13274,7 @@
           "5119": 0.0,
           "5967": 0.0,
           "6786": 0.0,
-          "6790": 0.0,
+          "6790": 3.3,
           "6794": 0.0,
           "6813": 0.0,
           "7523": 0.0,
@@ -13393,7 +13393,7 @@
         "ownerId": "1398643051898880000",
         "ownerName": "Janaka7",
         "teamName": "Kiki Owls",
-        "points": 14.06,
+        "points": 20.16,
         "customPoints": null,
         "starters": [
           {
@@ -13414,7 +13414,7 @@
           },
           {
             "playerId": "11620",
-            "points": 0.0
+            "points": 6.1
           },
           {
             "playerId": "4993",
@@ -13465,7 +13465,7 @@
         ],
         "playersPoints": {
           "11581": 0.0,
-          "11620": 0.0,
+          "11620": 6.1,
           "12474": 7.9,
           "13279": 0.0,
           "13968": 0.0,
