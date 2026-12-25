@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T19:37:46.604330+00:00",
+ "generatedAt": "2026-12-25T23:45:34.034213+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -12072,31 +12072,31 @@
      "teams": [
       {
        "rosterId": 1,
-       "points": 7.86,
-       "optimal": 9.16,
-       "coach": 0.8581,
+       "points": 12.46,
+       "optimal": 13.76,
+       "coach": 0.9055,
        "benchPoints": 1.3,
        "timeline": [
         0.0,
-        7.86,
-        7.86,
-        7.86,
-        7.86,
-        7.86,
-        7.86
+        12.46,
+        12.46,
+        12.46,
+        12.46,
+        12.46,
+        12.46
        ],
        "topStarters": [
         {
          "playerId": "11560",
          "name": "Caleb Williams",
          "position": "QB",
-         "points": 4.06
+         "points": 6.4
         },
         {
          "playerId": "8167",
          "name": "Christian Watson",
          "position": "WR",
-         "points": 3.8
+         "points": 6.06
         },
         {
          "playerId": "8151",
@@ -12117,9 +12117,9 @@
       {
        "rosterId": 4,
        "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
-       "benchPoints": 0.0,
+       "optimal": 12.2,
+       "coach": 0.0,
+       "benchPoints": 12.2,
        "timeline": [
         0.0,
         0.0,
@@ -12149,38 +12149,51 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "DEN",
+         "name": "Denver Broncos",
+         "position": "DEF",
+         "points": 10.0
+        },
+        {
+         "playerId": "12519",
+         "name": "Luther Burden III",
+         "position": "WR",
+         "points": 2.2
+        }
+       ]
       }
      ],
      "winner": null,
      "leader": 1,
-     "margin": 7.86,
-     "total": 7.86
+     "margin": 12.46,
+     "total": 12.46
     },
     {
      "matchupId": 2,
      "teams": [
       {
        "rosterId": 2,
-       "points": 16.8,
-       "optimal": 30.8,
-       "coach": 0.5455,
-       "benchPoints": 14.0,
+       "points": 23.1,
+       "optimal": 30.1,
+       "coach": 0.7674,
+       "benchPoints": 7.0,
        "timeline": [
         6.0,
-        16.8,
-        16.8,
-        16.8,
-        16.8,
-        16.8,
-        16.8
+        23.1,
+        23.1,
+        23.1,
+        23.1,
+        23.1,
+        23.1
        ],
        "topStarters": [
         {
          "playerId": "12501",
          "name": "Matthew Golden",
          "position": "WR",
-         "points": 10.8
+         "points": 12.5
         },
         {
          "playerId": "3451",
@@ -12189,10 +12202,10 @@
          "points": 6.0
         },
         {
-         "playerId": "6770",
-         "name": "Joe Burrow",
-         "position": "QB",
-         "points": 0.0
+         "playerId": "13345",
+         "name": "Jonah Coleman",
+         "position": "RB",
+         "points": 4.6
         }
        ],
        "topBench": [
@@ -12200,31 +12213,31 @@
          "playerId": "GB",
          "name": "Green Bay Packers",
          "position": "DEF",
-         "points": 14.0
+         "points": 7.0
         }
        ]
       },
       {
        "rosterId": 6,
-       "points": 3.3,
-       "optimal": 3.3,
-       "coach": 1.0,
-       "benchPoints": 0.0,
+       "points": 20.0,
+       "optimal": 30.3,
+       "coach": 0.6601,
+       "benchPoints": 10.3,
        "timeline": [
         0.0,
-        3.3,
-        3.3,
-        3.3,
-        3.3,
-        3.3,
-        3.3
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
        ],
        "topStarters": [
         {
          "playerId": "6790",
          "name": "D'Andre Swift",
          "position": "RB",
-         "points": 3.3
+         "points": 20.0
         },
         {
          "playerId": "12522",
@@ -12239,31 +12252,38 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "10236",
+         "name": "Dalton Kincaid",
+         "position": "TE",
+         "points": 10.3
+        }
+       ]
       }
      ],
      "winner": null,
      "leader": 2,
-     "margin": 13.5,
-     "total": 20.1
+     "margin": 3.1,
+     "total": 43.1
     },
     {
      "matchupId": 3,
      "teams": [
       {
        "rosterId": 8,
-       "points": 20.16,
-       "optimal": 32.46,
-       "coach": 0.6211,
+       "points": 27.26,
+       "optimal": 39.56,
+       "coach": 0.6891,
        "benchPoints": 12.3,
        "timeline": [
         14.06,
-        20.16,
-        20.16,
-        20.16,
-        20.16,
-        20.16,
-        20.16
+        27.26,
+        27.26,
+        27.26,
+        27.26,
+        27.26,
+        27.26
        ],
        "topStarters": [
         {
@@ -12276,13 +12296,13 @@
          "playerId": "11620",
          "name": "Rome Odunze",
          "position": "WR",
-         "points": 6.1
+         "points": 7.6
         },
         {
-         "playerId": "8155",
-         "name": "Breece Hall",
-         "position": "RB",
-         "points": 0.0
+         "playerId": "8134",
+         "name": "Khalil Shakir",
+         "position": "WR",
+         "points": 5.6
         }
        ],
        "topBench": [
@@ -12302,25 +12322,25 @@
       },
       {
        "rosterId": 5,
-       "points": 0.0,
-       "optimal": 0.0,
-       "coach": null,
+       "points": 12.16,
+       "optimal": 12.16,
+       "coach": 1.0,
        "benchPoints": 0.0,
        "timeline": [
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        12.16,
+        12.16,
+        12.16,
+        12.16,
+        12.16,
+        12.16
        ],
        "topStarters": [
         {
          "playerId": "4984",
          "name": "Josh Allen",
          "position": "QB",
-         "points": 0.0
+         "points": 12.16
         },
         {
          "playerId": "12481",
@@ -12340,45 +12360,45 @@
      ],
      "winner": null,
      "leader": 8,
-     "margin": 20.16,
-     "total": 20.16
+     "margin": 15.1,
+     "total": 39.42
     },
     {
      "matchupId": 4,
      "teams": [
       {
        "rosterId": 3,
-       "points": 12.3,
-       "optimal": 12.3,
+       "points": 28.5,
+       "optimal": 28.5,
        "coach": 1.0,
        "benchPoints": 0.0,
        "timeline": [
         0.0,
-        12.3,
-        12.3,
-        12.3,
-        12.3,
-        12.3,
-        12.3
+        28.5,
+        28.5,
+        28.5,
+        28.5,
+        28.5,
+        28.5
        ],
        "topStarters": [
         {
          "playerId": "6804",
          "name": "Jordan Love",
          "position": "QB",
-         "points": 6.6
+         "points": 13.2
         },
         {
          "playerId": "12534",
          "name": "Kyle Monangai",
          "position": "RB",
-         "points": 3.6
+         "points": 6.3
         },
         {
-         "playerId": "5850",
-         "name": "Josh Jacobs",
+         "playerId": "8138",
+         "name": "James Cook III",
          "position": "RB",
-         "points": 2.1
+         "points": 5.4
         }
        ],
        "topBench": []
@@ -12386,9 +12406,9 @@
       {
        "rosterId": 7,
        "points": 11.0,
-       "optimal": 11.0,
-       "coach": 1.0,
-       "benchPoints": 0.0,
+       "optimal": 16.3,
+       "coach": 0.6748,
+       "benchPoints": 3.5,
        "timeline": [
         11.0,
         11.0,
@@ -12418,24 +12438,31 @@
          "points": 0.0
         }
        ],
-       "topBench": []
+       "topBench": [
+        {
+         "playerId": "12492",
+         "name": "Pat Bryant",
+         "position": "WR",
+         "points": 5.3
+        }
+       ]
       }
      ],
      "winner": null,
      "leader": 3,
-     "margin": 1.3,
-     "total": 23.3
+     "margin": 17.5,
+     "total": 39.5
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 8,
-     "team": "Kiki Owls",
-     "points": 20.16
+     "rosterId": 3,
+     "team": "Flota Oksywie",
+     "points": 28.5
     },
     "lowScore": {
-     "rosterId": 5,
-     "team": "DonTeam Kielce",
+     "rosterId": 4,
+     "team": "Gdynia Moustache Admirers",
      "points": 0.0
     },
     "bestCoach": {
@@ -12444,45 +12471,45 @@
      "coach": 1.0
     },
     "mostLeftOnBench": {
-     "rosterId": 2,
-     "team": "Vegablanca Boars",
-     "left": 14.0,
-     "coach": 0.5455
+     "rosterId": 8,
+     "team": "Kiki Owls",
+     "left": 12.3,
+     "coach": 0.6891
     },
     "playerOfWeek": {
-     "playerId": "9758",
-     "name": "C.J. Stroud",
-     "position": "QB",
-     "points": 14.06,
-     "rosterId": 8,
-     "team": "Kiki Owls"
+     "playerId": "6790",
+     "name": "D'Andre Swift",
+     "position": "RB",
+     "points": 20.0,
+     "rosterId": 6,
+     "team": "Agroplon Gluszyna"
     },
     "benchOfWeek": {
-     "playerId": "GB",
-     "name": "Green Bay Packers",
-     "position": "DEF",
-     "points": 14.0,
-     "rosterId": 2,
-     "team": "Vegablanca Boars"
+     "playerId": "10236",
+     "name": "Dalton Kincaid",
+     "position": "TE",
+     "points": 10.3,
+     "rosterId": 6,
+     "team": "Agroplon Gluszyna"
     }
    },
    "curse": {
     "window": "Thursday + Friday + Saturday",
     "leaders": [
      {
+      "rosterId": 3,
+      "team": "Flota Oksywie",
+      "opponent": 7,
+      "opponentTeam": "Potega Wesiory",
+      "lead": 17.5,
+      "held": null
+     },
+     {
       "rosterId": 8,
       "team": "Kiki Owls",
       "opponent": 5,
       "opponentTeam": "DonTeam Kielce",
-      "lead": 20.16,
-      "held": null
-     },
-     {
-      "rosterId": 2,
-      "team": "Vegablanca Boars",
-      "opponent": 6,
-      "opponentTeam": "Agroplon Gluszyna",
-      "lead": 13.5,
+      "lead": 15.1,
       "held": null
      },
      {
@@ -12490,15 +12517,15 @@
       "team": "Zamek Pancerne Dziki",
       "opponent": 4,
       "opponentTeam": "Gdynia Moustache Admirers",
-      "lead": 7.86,
+      "lead": 12.46,
       "held": null
      },
      {
-      "rosterId": 3,
-      "team": "Flota Oksywie",
-      "opponent": 7,
-      "opponentTeam": "Potega Wesiory",
-      "lead": 1.3,
+      "rosterId": 2,
+      "team": "Vegablanca Boars",
+      "opponent": 6,
+      "opponentTeam": "Agroplon Gluszyna",
+      "lead": 3.1,
       "held": null
      }
     ],
@@ -12513,38 +12540,38 @@
      0
     ],
     "2": [
-     6,
-     1,
+     5,
+     2,
      0
     ],
     "3": [
-     5,
-     2,
+     7,
+     0,
      0
     ],
     "4": [
      0,
-     6,
-     1
+     7,
+     0
     ],
     "5": [
-     0,
-     6,
-     1
-    ],
-    "6": [
      2,
      5,
      0
     ],
-    "7": [
+    "6": [
      4,
      3,
      0
     ],
+    "7": [
+     1,
+     6,
+     0
+    ],
     "8": [
-     7,
-     0,
+     6,
+     1,
      0
     ]
    }
@@ -13910,7 +13937,7 @@
       "name": "Rome Odunze",
       "position": "WR",
       "rosterId": 8,
-      "startedPoints": 16.3,
+      "startedPoints": 17.8,
       "starts": 2,
       "weekPoints": null
      }
@@ -14141,7 +14168,7 @@
       "name": "Khalil Shakir",
       "position": "WR",
       "rosterId": 8,
-      "startedPoints": 46.4,
+      "startedPoints": 52.0,
       "starts": 6,
       "weekPoints": 5.5
      }
@@ -14203,7 +14230,7 @@
       "name": "Jordan Love",
       "position": "QB",
       "rosterId": 3,
-      "startedPoints": 92.56,
+      "startedPoints": 99.16,
       "starts": 5,
       "weekPoints": null
      }
@@ -15371,7 +15398,7 @@
       "name": "Jonah Coleman",
       "position": "RB",
       "rosterId": 2,
-      "startedPoints": 92.3,
+      "startedPoints": 96.9,
       "starts": 7,
       "weekPoints": null
      }
@@ -16370,7 +16397,7 @@
       "name": "Josh Jacobs",
       "position": "RB",
       "rosterId": 3,
-      "startedPoints": 50.9,
+      "startedPoints": 52.4,
       "starts": 4,
       "weekPoints": null
      }
@@ -18885,7 +18912,7 @@
       "name": "Matthew Golden",
       "position": "WR",
       "rosterId": 2,
-      "startedPoints": 138.0,
+      "startedPoints": 139.7,
       "starts": 11,
       "weekPoints": null
      }
@@ -19285,7 +19312,7 @@
     "name": "Matthew Golden",
     "position": "WR",
     "rosterId": 2,
-    "startedPoints": 138.0,
+    "startedPoints": 139.7,
     "starts": 11,
     "weekPoints": null,
     "week": 1,
@@ -19309,7 +19336,7 @@
     "name": "Jordan Love",
     "position": "QB",
     "rosterId": 3,
-    "startedPoints": 92.56,
+    "startedPoints": 99.16,
     "starts": 5,
     "weekPoints": null,
     "week": 10,
@@ -19321,7 +19348,7 @@
     "name": "Jonah Coleman",
     "position": "RB",
     "rosterId": 2,
-    "startedPoints": 92.3,
+    "startedPoints": 96.9,
     "starts": 7,
     "weekPoints": null,
     "week": 7,
@@ -19594,14 +19621,14 @@
     "waiverWins": 21,
     "freeAgents": 3,
     "trades": 0,
-    "pickupPoints": 472.28
+    "pickupPoints": 478.58
    },
    "3": {
     "waiverClaims": 14,
     "waiverWins": 9,
     "freeAgents": 24,
     "trades": 0,
-    "pickupPoints": 535.58
+    "pickupPoints": 543.68
    },
    "7": {
     "waiverClaims": 19,
@@ -19622,7 +19649,7 @@
     "waiverWins": 1,
     "freeAgents": 23,
     "trades": 0,
-    "pickupPoints": 710.0
+    "pickupPoints": 717.1
    }
   }
  },

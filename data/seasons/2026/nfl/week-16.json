@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-25T19:37:46.471200+00:00",
+  "generatedAt": "2026-12-25T23:45:33.881830+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873141",
-      "name": "GB @ CHI",
-      "kickoff": "2026-12-25T18:00Z",
-      "home": "CHI",
-      "away": "GB",
-      "homeScore": 7,
-      "awayScore": 10,
-      "final": false
-    },
     {
       "espnId": "401873142",
       "name": "BUF @ DEN",
       "kickoff": "2026-12-25T21:30Z",
       "home": "DEN",
       "away": "BUF",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 9,
+      "awayScore": 10,
       "final": false
+    },
+    {
+      "espnId": "401873141",
+      "name": "GB @ CHI",
+      "kickoff": "2026-12-25T18:00Z",
+      "home": "CHI",
+      "away": "GB",
+      "homeScore": 21,
+      "awayScore": 19,
+      "final": true
     },
     {
       "espnId": "401873143",
@@ -206,14 +206,44 @@
       "opponent": "CHI",
       "date": "2026-12-25"
     },
+    "13345": {
+      "team": "DEN",
+      "opponent": "BUF",
+      "date": "2026-12-25"
+    },
+    "4983": {
+      "team": "BUF",
+      "opponent": "DEN",
+      "date": "2026-12-25"
+    },
+    "4984": {
+      "team": "BUF",
+      "opponent": "DEN",
+      "date": "2026-12-25"
+    },
+    "DEN": {
+      "team": "DEN",
+      "opponent": "BUF",
+      "date": "2026-12-25"
+    },
     "6790": {
       "team": "CHI",
       "opponent": "GB",
       "date": "2026-12-25"
     },
+    "8138": {
+      "team": "BUF",
+      "opponent": "DEN",
+      "date": "2026-12-25"
+    },
     "GB": {
       "team": "GB",
       "opponent": "CHI",
+      "date": "2026-12-25"
+    },
+    "10236": {
+      "team": "BUF",
+      "opponent": "DEN",
       "date": "2026-12-25"
     },
     "12534": {
@@ -241,6 +271,11 @@
       "opponent": "GB",
       "date": "2026-12-25"
     },
+    "12492": {
+      "team": "DEN",
+      "opponent": "BUF",
+      "date": "2026-12-25"
+    },
     "12501": {
       "team": "GB",
       "opponent": "CHI",
@@ -249,6 +284,11 @@
     "12519": {
       "team": "CHI",
       "opponent": "GB",
+      "date": "2026-12-25"
+    },
+    "8134": {
+      "team": "BUF",
+      "opponent": "DEN",
       "date": "2026-12-25"
     },
     "8167": {
