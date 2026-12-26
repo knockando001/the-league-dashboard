@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:37:45.336874+00:00",
+ "generatedAt": "2026-12-26T18:40:27.679273+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -6327,7 +6327,7 @@
      "position": "WR",
      "rosterId": 8,
      "startedPoints": 19.0,
-     "starts": 4,
+     "starts": 3,
      "weekPoints": 13.0,
      "type": "free_agent",
      "team": "Kiki Owls"
@@ -12717,6 +12717,68 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1442606078842916864",
+    "week": 16,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798306600823,
+    "rosterIds": [
+     8
+    ],
+    "adds": [
+     {
+      "playerId": "12499",
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "rosterId": 8,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "13279",
+      "name": "Carnell Tate",
+      "position": "WR",
+      "rosterId": 8
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1442605906452832256",
+    "week": 16,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798306559721,
+    "rosterIds": [
+     8
+    ],
+    "adds": [
+     {
+      "playerId": "11653",
+      "name": "Charlie Smyth",
+      "position": "K",
+      "rosterId": 8,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "13968",
+      "name": "Drew Stevens",
+      "position": "K",
+      "rosterId": 8
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1442174223199014912",
     "week": 16,
     "type": "free_agent",
@@ -13470,7 +13532,7 @@
       "position": "K",
       "rosterId": 8,
       "startedPoints": 22.0,
-      "starts": 4,
+      "starts": 3,
       "weekPoints": 10.0
      }
     ],
@@ -16447,7 +16509,7 @@
       "position": "WR",
       "rosterId": 8,
       "startedPoints": 19.0,
-      "starts": 4,
+      "starts": 3,
       "weekPoints": 13.0
      }
     ],
@@ -19665,7 +19727,7 @@
    "8": {
     "waiverClaims": 1,
     "waiverWins": 1,
-    "freeAgents": 23,
+    "freeAgents": 25,
     "trades": 0,
     "pickupPoints": 726.8
    }
