@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:01:35.577175+00:00",
+  "generatedAt": "2026-12-26T12:37:45.059934+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -234,7 +234,6 @@
       "idp_tkl_ast": 0.0
     },
     "last_message_id": "1442174223308034048",
-    "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -243,8 +242,12 @@
     "last_message_text_map": null,
     "last_message_time": 1798203638439,
     "last_pinned_message_id": "1398407155169656845",
+    "draft_id": "1397593466170523648",
     "last_read_id": null,
     "previous_league_id": null,
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -263,9 +266,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": 1436273869739560960,
     "loser_bracket_overrides_id": null,
     "total_rosters": 8

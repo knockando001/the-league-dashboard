@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-12-26T05:01:36.067638+00:00",
+  "generatedAt": "2026-12-26T12:37:45.224540+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
   "games": [
+    {
+      "espnId": "401873145",
+      "name": "CIN @ IND",
+      "kickoff": "2026-12-26T21:30Z",
+      "home": "IND",
+      "away": "CIN",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873147",
+      "name": "WSH @ MIN",
+      "kickoff": "2026-12-27T01:00Z",
+      "home": "MIN",
+      "away": "WAS",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873140",
+      "name": "HOU @ PHI",
+      "kickoff": "2026-12-25T01:15Z",
+      "home": "PHI",
+      "away": "HOU",
+      "homeScore": 13,
+      "awayScore": 17,
+      "final": true
+    },
     {
       "espnId": "401873141",
       "name": "GB @ CHI",
@@ -33,36 +63,6 @@
       "homeScore": 20,
       "awayScore": 13,
       "final": true
-    },
-    {
-      "espnId": "401873140",
-      "name": "HOU @ PHI",
-      "kickoff": "2026-12-25T01:15Z",
-      "home": "PHI",
-      "away": "HOU",
-      "homeScore": 13,
-      "awayScore": 17,
-      "final": true
-    },
-    {
-      "espnId": "401873145",
-      "name": "CIN @ IND",
-      "kickoff": "2026-12-26T21:30Z",
-      "home": "IND",
-      "away": "CIN",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
-    },
-    {
-      "espnId": "401873147",
-      "name": "WSH @ MIN",
-      "kickoff": "2026-12-27T01:00Z",
-      "home": "MIN",
-      "away": "WAS",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
     },
     {
       "espnId": "401873146",
