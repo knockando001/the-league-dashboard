@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:40:27.679273+00:00",
+ "generatedAt": "2026-12-26T23:26:40.425523+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -8198,7 +8198,7 @@
      "name": "Evan McPherson",
      "position": "K",
      "rosterId": 7,
-     "startedPoints": 53.0,
+     "startedPoints": 64.0,
      "starts": 7,
      "weekPoints": 13.0,
      "type": "waiver",
@@ -12072,18 +12072,18 @@
      "teams": [
       {
        "rosterId": 4,
-       "points": 30.1,
-       "optimal": 47.9,
-       "coach": 0.6284,
+       "points": 36.6,
+       "optimal": 54.4,
+       "coach": 0.6728,
        "benchPoints": 17.8,
        "timeline": [
         0.0,
         30.1,
-        30.1,
-        30.1,
-        30.1,
-        30.1,
-        30.1
+        36.6,
+        36.6,
+        36.6,
+        36.6,
+        36.6
        ],
        "topStarters": [
         {
@@ -12099,10 +12099,10 @@
          "points": 11.9
         },
         {
-         "playerId": "8183",
-         "name": "Brock Purdy",
-         "position": "QB",
-         "points": 0.0
+         "playerId": "12518",
+         "name": "Tyler Warren",
+         "position": "TE",
+         "points": 3.5
         }
        ],
        "topBench": [
@@ -12173,26 +12173,26 @@
      ],
      "winner": null,
      "leader": 4,
-     "margin": 17.64,
-     "total": 42.56
+     "margin": 24.14,
+     "total": 49.06
     },
     {
      "matchupId": 2,
      "teams": [
       {
        "rosterId": 2,
-       "points": 23.7,
-       "optimal": 38.0,
-       "coach": 0.6237,
+       "points": 35.3,
+       "optimal": 49.6,
+       "coach": 0.7117,
        "benchPoints": 14.3,
        "timeline": [
         6.0,
         23.7,
-        23.7,
-        23.7,
-        23.7,
-        23.7,
-        23.7
+        35.3,
+        35.3,
+        35.3,
+        35.3,
+        35.3
        ],
        "topStarters": [
         {
@@ -12202,16 +12202,16 @@
          "points": 12.5
         },
         {
+         "playerId": "6770",
+         "name": "Joe Burrow",
+         "position": "QB",
+         "points": 11.6
+        },
+        {
          "playerId": "3451",
          "name": "Ka'imi Fairbairn",
          "position": "K",
          "points": 6.0
-        },
-        {
-         "playerId": "13345",
-         "name": "Jonah Coleman",
-         "position": "RB",
-         "points": 5.2
         }
        ],
        "topBench": [
@@ -12231,18 +12231,18 @@
       },
       {
        "rosterId": 6,
-       "points": 20.0,
-       "optimal": 31.1,
-       "coach": 0.6431,
+       "points": 29.0,
+       "optimal": 40.1,
+       "coach": 0.7232,
        "benchPoints": 11.1,
        "timeline": [
         0.0,
         20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0
+        29.0,
+        29.0,
+        29.0,
+        29.0,
+        29.0
        ],
        "topStarters": [
         {
@@ -12252,15 +12252,15 @@
          "points": 20.0
         },
         {
-         "playerId": "12522",
-         "name": "Cam Ward",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
          "playerId": "6813",
          "name": "Jonathan Taylor",
          "position": "RB",
+         "points": 9.0
+        },
+        {
+         "playerId": "12522",
+         "name": "Cam Ward",
+         "position": "QB",
          "points": 0.0
         }
        ],
@@ -12276,26 +12276,26 @@
      ],
      "winner": null,
      "leader": 2,
-     "margin": 3.7,
-     "total": 43.7
+     "margin": 6.3,
+     "total": 64.3
     },
     {
      "matchupId": 3,
      "teams": [
       {
        "rosterId": 8,
-       "points": 36.96,
-       "optimal": 49.26,
-       "coach": 0.7503,
+       "points": 44.06,
+       "optimal": 56.36,
+       "coach": 0.7818,
        "benchPoints": 12.3,
        "timeline": [
         14.06,
         36.96,
-        36.96,
-        36.96,
-        36.96,
-        36.96,
-        36.96
+        44.06,
+        44.06,
+        44.06,
+        44.06,
+        44.06
        ],
        "topStarters": [
         {
@@ -12372,8 +12372,8 @@
      ],
      "winner": null,
      "leader": 8,
-     "margin": 10.82,
-     "total": 63.1
+     "margin": 17.92,
+     "total": 70.2
     },
     {
      "matchupId": 4,
@@ -12417,20 +12417,26 @@
       },
       {
        "rosterId": 7,
-       "points": 11.0,
-       "optimal": 37.1,
-       "coach": 0.2965,
+       "points": 30.5,
+       "optimal": 56.6,
+       "coach": 0.5389,
        "benchPoints": 26.1,
        "timeline": [
         11.0,
         11.0,
-        11.0,
-        11.0,
-        11.0,
-        11.0,
-        11.0
+        30.5,
+        30.5,
+        30.5,
+        30.5,
+        30.5
        ],
        "topStarters": [
+        {
+         "playerId": "7839",
+         "name": "Evan McPherson",
+         "position": "K",
+         "points": 11.0
+        },
         {
          "playerId": "HOU",
          "name": "Houston Texans",
@@ -12438,16 +12444,10 @@
          "points": 11.0
         },
         {
-         "playerId": "3294",
-         "name": "Dak Prescott",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "7594",
-         "name": "Chuba Hubbard",
-         "position": "RB",
-         "points": 0.0
+         "playerId": "7564",
+         "name": "Ja'Marr Chase",
+         "position": "WR",
+         "points": 8.5
         }
        ],
        "topBench": [
@@ -12468,20 +12468,20 @@
      ],
      "winner": null,
      "leader": 3,
-     "margin": 21.7,
-     "total": 43.7
+     "margin": 2.2,
+     "total": 63.2
     }
    ],
    "awards": {
     "topScore": {
      "rosterId": 8,
      "team": "Kiki Owls",
-     "points": 36.96
+     "points": 44.06
     },
     "lowScore": {
-     "rosterId": 7,
-     "team": "Potega Wesiory",
-     "points": 11.0
+     "rosterId": 1,
+     "team": "Zamek Pancerne Dziki",
+     "points": 12.46
     },
     "bestCoach": {
      "rosterId": 3,
@@ -12492,7 +12492,7 @@
      "rosterId": 7,
      "team": "Potega Wesiory",
      "left": 26.1,
-     "coach": 0.2965
+     "coach": 0.5389
     },
     "playerOfWeek": {
      "playerId": "4984",
@@ -12515,19 +12515,11 @@
     "window": "Thursday + Friday + Saturday",
     "leaders": [
      {
-      "rosterId": 3,
-      "team": "Flota Oksywie",
-      "opponent": 7,
-      "opponentTeam": "Potega Wesiory",
-      "lead": 21.7,
-      "held": null
-     },
-     {
       "rosterId": 4,
       "team": "Gdynia Moustache Admirers",
       "opponent": 1,
       "opponentTeam": "Zamek Pancerne Dziki",
-      "lead": 17.64,
+      "lead": 24.14,
       "held": null
      },
      {
@@ -12535,7 +12527,7 @@
       "team": "Kiki Owls",
       "opponent": 5,
       "opponentTeam": "DonTeam Kielce",
-      "lead": 10.82,
+      "lead": 17.92,
       "held": null
      },
      {
@@ -12543,7 +12535,15 @@
       "team": "Vegablanca Boars",
       "opponent": 6,
       "opponentTeam": "Agroplon Gluszyna",
-      "lead": 3.7,
+      "lead": 6.3,
+      "held": null
+     },
+     {
+      "rosterId": 3,
+      "team": "Flota Oksywie",
+      "opponent": 7,
+      "opponentTeam": "Potega Wesiory",
+      "lead": 2.2,
       "held": null
      }
     ],
@@ -12553,28 +12553,28 @@
    },
    "allPlay": {
     "1": [
-     1,
-     6,
+     0,
+     7,
      0
     ],
     "2": [
-     3,
-     4,
-     0
-    ],
-    "3": [
-     6,
-     1,
-     0
-    ],
-    "4": [
      5,
      2,
      0
     ],
-    "5": [
+    "3": [
      4,
      3,
+     0
+    ],
+    "4": [
+     6,
+     1,
+     0
+    ],
+    "5": [
+     1,
+     6,
      0
     ],
     "6": [
@@ -12583,8 +12583,8 @@
      0
     ],
     "7": [
-     0,
-     7,
+     3,
+     4,
      0
     ],
     "8": [
@@ -13176,7 +13176,7 @@
       "name": "Evan McPherson",
       "position": "K",
       "rosterId": 7,
-      "startedPoints": 10.0,
+      "startedPoints": 21.0,
       "starts": 2,
       "weekPoints": 10.0
      }
@@ -13562,7 +13562,7 @@
       "name": "Mike Gesicki",
       "position": "TE",
       "rosterId": 8,
-      "startedPoints": 5.1,
+      "startedPoints": 12.2,
       "starts": 3,
       "weekPoints": 1.2
      }
@@ -14718,7 +14718,7 @@
       "name": "Evan McPherson",
       "position": "K",
       "rosterId": 7,
-      "startedPoints": 53.0,
+      "startedPoints": 64.0,
       "starts": 7,
       "weekPoints": 13.0
      }
@@ -19715,7 +19715,7 @@
     "waiverWins": 15,
     "freeAgents": 12,
     "trades": 0,
-    "pickupPoints": 552.74
+    "pickupPoints": 574.74
    },
    "5": {
     "waiverClaims": 0,
@@ -19729,7 +19729,7 @@
     "waiverWins": 1,
     "freeAgents": 25,
     "trades": 0,
-    "pickupPoints": 726.8
+    "pickupPoints": 733.9
    }
   }
  },

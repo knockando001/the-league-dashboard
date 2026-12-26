@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:40:27.075186+00:00",
+  "generatedAt": "2026-12-26T23:26:40.047617+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,10 +79,11 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
-    "shard": 125,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "last_message_id": "1442606078943567872",
+    "shard": 125,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -233,7 +234,7 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "last_message_id": "1442606078943567872",
+    "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -242,9 +243,13 @@
     "last_message_text_map": null,
     "last_message_time": 1798306600846,
     "last_pinned_message_id": "1398407155169656845",
-    "draft_id": "1397593466170523648",
     "last_read_id": null,
     "previous_league_id": null,
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -263,11 +268,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -12801,12 +12801,12 @@
         "ownerId": "1397712793855139840",
         "ownerName": "Saszewski",
         "teamName": "Vegablanca Boars",
-        "points": 23.7,
+        "points": 35.3,
         "customPoints": null,
         "starters": [
           {
             "playerId": "6770",
-            "points": 0.0
+            "points": 11.6
           },
           {
             "playerId": "7611",
@@ -12880,7 +12880,7 @@
           "3198": 0.0,
           "3451": 6.0,
           "5995": 0.0,
-          "6770": 0.0,
+          "6770": 11.6,
           "7611": 0.0,
           "8112": 0.0,
           "8130": 0.0,
@@ -12995,7 +12995,7 @@
         "ownerId": "1398407279245524992",
         "ownerName": "kiler7775",
         "teamName": "Gdynia Moustache Admirers",
-        "points": 30.1,
+        "points": 36.6,
         "customPoints": null,
         "starters": [
           {
@@ -13020,7 +13020,7 @@
           },
           {
             "playerId": "12518",
-            "points": 0.0
+            "points": 3.5
           },
           {
             "playerId": "8148",
@@ -13028,7 +13028,7 @@
           },
           {
             "playerId": "12185",
-            "points": 0.0
+            "points": 3.0
           },
           {
             "playerId": "LAC",
@@ -13071,8 +13071,8 @@
         ],
         "playersPoints": {
           "11435": 11.9,
-          "12185": 0.0,
-          "12518": 0.0,
+          "12185": 3.0,
+          "12518": 3.5,
           "12519": 2.2,
           "13287": 0.0,
           "2133": 0.0,
@@ -13194,7 +13194,7 @@
         "ownerId": "1399409218053783552",
         "ownerName": "AgroplonGluszyna",
         "teamName": "Agroplon Gluszyna",
-        "points": 20.0,
+        "points": 29.0,
         "customPoints": null,
         "starters": [
           {
@@ -13207,7 +13207,7 @@
           },
           {
             "playerId": "6813",
-            "points": 0.0
+            "points": 9.0
           },
           {
             "playerId": "6794",
@@ -13276,7 +13276,7 @@
           "6786": 0.0,
           "6790": 20.0,
           "6794": 0.0,
-          "6813": 0.0,
+          "6813": 9.0,
           "7523": 0.0,
           "7694": 0.0,
           "9753": 0.0,
@@ -13291,7 +13291,7 @@
         "ownerId": "1398370307936354304",
         "ownerName": "PotegaWesiory",
         "teamName": "Potega Wesiory",
-        "points": 11.0,
+        "points": 30.5,
         "customPoints": null,
         "starters": [
           {
@@ -13308,7 +13308,7 @@
           },
           {
             "playerId": "7564",
-            "points": 0.0
+            "points": 8.5
           },
           {
             "playerId": "9487",
@@ -13324,7 +13324,7 @@
           },
           {
             "playerId": "7839",
-            "points": 0.0
+            "points": 11.0
           },
           {
             "playerId": "HOU",
@@ -13373,9 +13373,9 @@
           "4983": 10.0,
           "5859": 0.0,
           "7543": 0.0,
-          "7564": 0.0,
+          "7564": 8.5,
           "7594": 0.0,
-          "7839": 0.0,
+          "7839": 11.0,
           "8131": 0.0,
           "8137": 0.0,
           "8228": 0.0,
@@ -13393,7 +13393,7 @@
         "ownerId": "1398643051898880000",
         "ownerName": "Janaka7",
         "teamName": "Kiki Owls",
-        "points": 36.96,
+        "points": 44.06,
         "customPoints": null,
         "starters": [
           {
@@ -13418,7 +13418,7 @@
           },
           {
             "playerId": "4993",
-            "points": 0.0
+            "points": 7.1
           },
           {
             "playerId": "12499",
@@ -13471,7 +13471,7 @@
           "12499": 0.0,
           "4046": 0.0,
           "4199": 0.0,
-          "4993": 0.0,
+          "4993": 7.1,
           "7525": 4.4,
           "7547": 0.0,
           "7600": 0.0,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:40:27.582210+00:00",
+  "generatedAt": "2026-12-26T23:26:40.326327+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
@@ -10,8 +10,8 @@
       "kickoff": "2026-12-26T21:30Z",
       "home": "IND",
       "away": "CIN",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 16,
+      "awayScore": 27,
       "final": false
     },
     {
@@ -325,6 +325,46 @@
       "team": "GB",
       "opponent": "CHI",
       "date": "2026-12-25"
+    },
+    "6801": {
+      "team": "CIN",
+      "opponent": "IND",
+      "date": "2026-12-26"
+    },
+    "12518": {
+      "team": "IND",
+      "opponent": "CIN",
+      "date": "2026-12-26"
+    },
+    "4993": {
+      "team": "CIN",
+      "opponent": "IND",
+      "date": "2026-12-26"
+    },
+    "6813": {
+      "team": "IND",
+      "opponent": "CIN",
+      "date": "2026-12-26"
+    },
+    "7839": {
+      "team": "CIN",
+      "opponent": "IND",
+      "date": "2026-12-26"
+    },
+    "12185": {
+      "team": "IND",
+      "opponent": "CIN",
+      "date": "2026-12-26"
+    },
+    "6770": {
+      "team": "CIN",
+      "opponent": "IND",
+      "date": "2026-12-26"
+    },
+    "7564": {
+      "team": "CIN",
+      "opponent": "IND",
+      "date": "2026-12-26"
     }
   }
 }
