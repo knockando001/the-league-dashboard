@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-12-25T23:45:33.881830+00:00",
+  "generatedAt": "2026-12-26T05:01:36.067638+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873142",
-      "name": "BUF @ DEN",
-      "kickoff": "2026-12-25T21:30Z",
-      "home": "DEN",
-      "away": "BUF",
-      "homeScore": 9,
-      "awayScore": 10,
-      "final": false
-    },
     {
       "espnId": "401873141",
       "name": "GB @ CHI",
@@ -25,14 +15,24 @@
       "final": true
     },
     {
+      "espnId": "401873142",
+      "name": "BUF @ DEN",
+      "kickoff": "2026-12-25T21:30Z",
+      "home": "DEN",
+      "away": "BUF",
+      "homeScore": 20,
+      "awayScore": 24,
+      "final": true
+    },
+    {
       "espnId": "401873143",
       "name": "LAR @ SEA",
       "kickoff": "2026-12-26T01:15Z",
       "home": "SEA",
       "away": "LAR",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
+      "homeScore": 20,
+      "awayScore": 13,
+      "final": true
     },
     {
       "espnId": "401873140",
@@ -226,14 +226,39 @@
       "opponent": "BUF",
       "date": "2026-12-25"
     },
+    "11435": {
+      "team": "SEA",
+      "opponent": "LAR",
+      "date": "2026-12-25"
+    },
+    "11603": {
+      "team": "SEA",
+      "opponent": "LAR",
+      "date": "2026-12-25"
+    },
     "6790": {
       "team": "CHI",
       "opponent": "GB",
       "date": "2026-12-25"
     },
+    "11586": {
+      "team": "LAR",
+      "opponent": "SEA",
+      "date": "2026-12-25"
+    },
+    "2133": {
+      "team": "LAR",
+      "opponent": "SEA",
+      "date": "2026-12-25"
+    },
     "8138": {
       "team": "BUF",
       "opponent": "DEN",
+      "date": "2026-12-25"
+    },
+    "9488": {
+      "team": "SEA",
+      "opponent": "LAR",
       "date": "2026-12-25"
     },
     "GB": {
@@ -254,6 +279,11 @@
     "6804": {
       "team": "GB",
       "opponent": "CHI",
+      "date": "2026-12-25"
+    },
+    "8150": {
+      "team": "LAR",
+      "opponent": "SEA",
       "date": "2026-12-25"
     },
     "5850": {

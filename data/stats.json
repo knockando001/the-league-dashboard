@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:45:34.034213+00:00",
+ "generatedAt": "2026-12-26T05:01:36.227273+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -12071,11 +12071,61 @@
      "matchupId": 1,
      "teams": [
       {
+       "rosterId": 4,
+       "points": 30.1,
+       "optimal": 47.9,
+       "coach": 0.6284,
+       "benchPoints": 17.8,
+       "timeline": [
+        0.0,
+        30.1,
+        30.1,
+        30.1,
+        30.1,
+        30.1,
+        30.1
+       ],
+       "topStarters": [
+        {
+         "playerId": "9488",
+         "name": "Jaxon Smith-Njigba",
+         "position": "WR",
+         "points": 18.2
+        },
+        {
+         "playerId": "11435",
+         "name": "Emanuel Wilson",
+         "position": "RB",
+         "points": 11.9
+        },
+        {
+         "playerId": "8183",
+         "name": "Brock Purdy",
+         "position": "QB",
+         "points": 0.0
+        }
+       ],
+       "topBench": [
+        {
+         "playerId": "DEN",
+         "name": "Denver Broncos",
+         "position": "DEF",
+         "points": 11.0
+        },
+        {
+         "playerId": "8150",
+         "name": "Kyren Williams",
+         "position": "RB",
+         "points": 4.6
+        }
+       ]
+      },
+      {
        "rosterId": 1,
        "points": 12.46,
-       "optimal": 13.76,
-       "coach": 0.9055,
-       "benchPoints": 1.3,
+       "optimal": 26.26,
+       "coach": 0.4745,
+       "benchPoints": 13.8,
        "timeline": [
         0.0,
         12.46,
@@ -12107,86 +12157,42 @@
        ],
        "topBench": [
         {
+         "playerId": "11586",
+         "name": "Blake Corum",
+         "position": "RB",
+         "points": 12.5
+        },
+        {
          "playerId": "7569",
          "name": "Nico Collins",
          "position": "WR",
          "points": 1.3
         }
        ]
-      },
-      {
-       "rosterId": 4,
-       "points": 0.0,
-       "optimal": 12.2,
-       "coach": 0.0,
-       "benchPoints": 12.2,
-       "timeline": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-       ],
-       "topStarters": [
-        {
-         "playerId": "8183",
-         "name": "Brock Purdy",
-         "position": "QB",
-         "points": 0.0
-        },
-        {
-         "playerId": "4034",
-         "name": "Christian McCaffrey",
-         "position": "RB",
-         "points": 0.0
-        },
-        {
-         "playerId": "11435",
-         "name": "Emanuel Wilson",
-         "position": "RB",
-         "points": 0.0
-        }
-       ],
-       "topBench": [
-        {
-         "playerId": "DEN",
-         "name": "Denver Broncos",
-         "position": "DEF",
-         "points": 10.0
-        },
-        {
-         "playerId": "12519",
-         "name": "Luther Burden III",
-         "position": "WR",
-         "points": 2.2
-        }
-       ]
       }
      ],
      "winner": null,
-     "leader": 1,
-     "margin": 12.46,
-     "total": 12.46
+     "leader": 4,
+     "margin": 17.64,
+     "total": 42.56
     },
     {
      "matchupId": 2,
      "teams": [
       {
        "rosterId": 2,
-       "points": 23.1,
-       "optimal": 30.1,
-       "coach": 0.7674,
-       "benchPoints": 7.0,
+       "points": 23.7,
+       "optimal": 38.0,
+       "coach": 0.6237,
+       "benchPoints": 14.3,
        "timeline": [
         6.0,
-        23.1,
-        23.1,
-        23.1,
-        23.1,
-        23.1,
-        23.1
+        23.7,
+        23.7,
+        23.7,
+        23.7,
+        23.7,
+        23.7
        ],
        "topStarters": [
         {
@@ -12205,10 +12211,16 @@
          "playerId": "13345",
          "name": "Jonah Coleman",
          "position": "RB",
-         "points": 4.6
+         "points": 5.2
         }
        ],
        "topBench": [
+        {
+         "playerId": "11603",
+         "name": "AJ Barner",
+         "position": "TE",
+         "points": 7.3
+        },
         {
          "playerId": "GB",
          "name": "Green Bay Packers",
@@ -12220,9 +12232,9 @@
       {
        "rosterId": 6,
        "points": 20.0,
-       "optimal": 30.3,
-       "coach": 0.6601,
-       "benchPoints": 10.3,
+       "optimal": 31.1,
+       "coach": 0.6431,
+       "benchPoints": 11.1,
        "timeline": [
         0.0,
         20.0,
@@ -12257,35 +12269,41 @@
          "playerId": "10236",
          "name": "Dalton Kincaid",
          "position": "TE",
-         "points": 10.3
+         "points": 11.1
         }
        ]
       }
      ],
      "winner": null,
      "leader": 2,
-     "margin": 3.1,
-     "total": 43.1
+     "margin": 3.7,
+     "total": 43.7
     },
     {
      "matchupId": 3,
      "teams": [
       {
        "rosterId": 8,
-       "points": 27.26,
-       "optimal": 39.56,
-       "coach": 0.6891,
+       "points": 36.96,
+       "optimal": 49.26,
+       "coach": 0.7503,
        "benchPoints": 12.3,
        "timeline": [
         14.06,
-        27.26,
-        27.26,
-        27.26,
-        27.26,
-        27.26,
-        27.26
+        36.96,
+        36.96,
+        36.96,
+        36.96,
+        36.96,
+        36.96
        ],
        "topStarters": [
+        {
+         "playerId": "8134",
+         "name": "Khalil Shakir",
+         "position": "WR",
+         "points": 15.3
+        },
         {
          "playerId": "9758",
          "name": "C.J. Stroud",
@@ -12297,12 +12315,6 @@
          "name": "Rome Odunze",
          "position": "WR",
          "points": 7.6
-        },
-        {
-         "playerId": "8134",
-         "name": "Khalil Shakir",
-         "position": "WR",
-         "points": 5.6
         }
        ],
        "topBench": [
@@ -12322,25 +12334,25 @@
       },
       {
        "rosterId": 5,
-       "points": 12.16,
-       "optimal": 12.16,
+       "points": 26.14,
+       "optimal": 26.14,
        "coach": 1.0,
        "benchPoints": 0.0,
        "timeline": [
         0.0,
-        12.16,
-        12.16,
-        12.16,
-        12.16,
-        12.16,
-        12.16
+        26.14,
+        26.14,
+        26.14,
+        26.14,
+        26.14,
+        26.14
        ],
        "topStarters": [
         {
          "playerId": "4984",
          "name": "Josh Allen",
          "position": "QB",
-         "points": 12.16
+         "points": 26.14
         },
         {
          "playerId": "12481",
@@ -12360,26 +12372,26 @@
      ],
      "winner": null,
      "leader": 8,
-     "margin": 15.1,
-     "total": 39.42
+     "margin": 10.82,
+     "total": 63.1
     },
     {
      "matchupId": 4,
      "teams": [
       {
        "rosterId": 3,
-       "points": 28.5,
-       "optimal": 28.5,
+       "points": 32.7,
+       "optimal": 32.7,
        "coach": 1.0,
        "benchPoints": 0.0,
        "timeline": [
         0.0,
-        28.5,
-        28.5,
-        28.5,
-        28.5,
-        28.5,
-        28.5
+        32.7,
+        32.7,
+        32.7,
+        32.7,
+        32.7,
+        32.7
        ],
        "topStarters": [
         {
@@ -12389,16 +12401,16 @@
          "points": 13.2
         },
         {
+         "playerId": "8138",
+         "name": "James Cook III",
+         "position": "RB",
+         "points": 9.6
+        },
+        {
          "playerId": "12534",
          "name": "Kyle Monangai",
          "position": "RB",
          "points": 6.3
-        },
-        {
-         "playerId": "8138",
-         "name": "James Cook III",
-         "position": "RB",
-         "points": 5.4
         }
        ],
        "topBench": []
@@ -12406,9 +12418,9 @@
       {
        "rosterId": 7,
        "points": 11.0,
-       "optimal": 16.3,
-       "coach": 0.6748,
-       "benchPoints": 3.5,
+       "optimal": 37.1,
+       "coach": 0.2965,
+       "benchPoints": 26.1,
        "timeline": [
         11.0,
         11.0,
@@ -12443,27 +12455,33 @@
          "playerId": "12492",
          "name": "Pat Bryant",
          "position": "WR",
-         "points": 5.3
+         "points": 16.1
+        },
+        {
+         "playerId": "4983",
+         "name": "DJ Moore",
+         "position": "WR",
+         "points": 10.0
         }
        ]
       }
      ],
      "winner": null,
      "leader": 3,
-     "margin": 17.5,
-     "total": 39.5
+     "margin": 21.7,
+     "total": 43.7
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 3,
-     "team": "Flota Oksywie",
-     "points": 28.5
+     "rosterId": 8,
+     "team": "Kiki Owls",
+     "points": 36.96
     },
     "lowScore": {
-     "rosterId": 4,
-     "team": "Gdynia Moustache Admirers",
-     "points": 0.0
+     "rosterId": 7,
+     "team": "Potega Wesiory",
+     "points": 11.0
     },
     "bestCoach": {
      "rosterId": 3,
@@ -12471,26 +12489,26 @@
      "coach": 1.0
     },
     "mostLeftOnBench": {
-     "rosterId": 8,
-     "team": "Kiki Owls",
-     "left": 12.3,
-     "coach": 0.6891
+     "rosterId": 7,
+     "team": "Potega Wesiory",
+     "left": 26.1,
+     "coach": 0.2965
     },
     "playerOfWeek": {
-     "playerId": "6790",
-     "name": "D'Andre Swift",
-     "position": "RB",
-     "points": 20.0,
-     "rosterId": 6,
-     "team": "Agroplon Gluszyna"
+     "playerId": "4984",
+     "name": "Josh Allen",
+     "position": "QB",
+     "points": 26.14,
+     "rosterId": 5,
+     "team": "DonTeam Kielce"
     },
     "benchOfWeek": {
-     "playerId": "10236",
-     "name": "Dalton Kincaid",
-     "position": "TE",
-     "points": 10.3,
-     "rosterId": 6,
-     "team": "Agroplon Gluszyna"
+     "playerId": "12492",
+     "name": "Pat Bryant",
+     "position": "WR",
+     "points": 16.1,
+     "rosterId": 7,
+     "team": "Potega Wesiory"
     }
    },
    "curse": {
@@ -12501,7 +12519,15 @@
       "team": "Flota Oksywie",
       "opponent": 7,
       "opponentTeam": "Potega Wesiory",
-      "lead": 17.5,
+      "lead": 21.7,
+      "held": null
+     },
+     {
+      "rosterId": 4,
+      "team": "Gdynia Moustache Admirers",
+      "opponent": 1,
+      "opponentTeam": "Zamek Pancerne Dziki",
+      "lead": 17.64,
       "held": null
      },
      {
@@ -12509,15 +12535,7 @@
       "team": "Kiki Owls",
       "opponent": 5,
       "opponentTeam": "DonTeam Kielce",
-      "lead": 15.1,
-      "held": null
-     },
-     {
-      "rosterId": 1,
-      "team": "Zamek Pancerne Dziki",
-      "opponent": 4,
-      "opponentTeam": "Gdynia Moustache Admirers",
-      "lead": 12.46,
+      "lead": 10.82,
       "held": null
      },
      {
@@ -12525,7 +12543,7 @@
       "team": "Vegablanca Boars",
       "opponent": 6,
       "opponentTeam": "Agroplon Gluszyna",
-      "lead": 3.1,
+      "lead": 3.7,
       "held": null
      }
     ],
@@ -12535,43 +12553,43 @@
    },
    "allPlay": {
     "1": [
-     3,
-     4,
+     1,
+     6,
      0
     ],
     "2": [
-     5,
-     2,
+     3,
+     4,
      0
     ],
     "3": [
-     7,
-     0,
+     6,
+     1,
      0
     ],
     "4": [
-     0,
-     7,
+     5,
+     2,
      0
     ],
     "5": [
-     2,
-     5,
-     0
-    ],
-    "6": [
      4,
      3,
      0
     ],
+    "6": [
+     2,
+     5,
+     0
+    ],
     "7": [
-     1,
-     6,
+     0,
+     7,
      0
     ],
     "8": [
-     6,
-     1,
+     7,
+     0,
      0
     ]
    }
@@ -14168,7 +14186,7 @@
       "name": "Khalil Shakir",
       "position": "WR",
       "rosterId": 8,
-      "startedPoints": 52.0,
+      "startedPoints": 61.7,
       "starts": 6,
       "weekPoints": 5.5
      }
@@ -15398,7 +15416,7 @@
       "name": "Jonah Coleman",
       "position": "RB",
       "rosterId": 2,
-      "startedPoints": 96.9,
+      "startedPoints": 97.5,
       "starts": 7,
       "weekPoints": null
      }
@@ -19348,7 +19366,7 @@
     "name": "Jonah Coleman",
     "position": "RB",
     "rosterId": 2,
-    "startedPoints": 96.9,
+    "startedPoints": 97.5,
     "starts": 7,
     "weekPoints": null,
     "week": 7,
@@ -19621,7 +19639,7 @@
     "waiverWins": 21,
     "freeAgents": 3,
     "trades": 0,
-    "pickupPoints": 478.58
+    "pickupPoints": 479.18
    },
    "3": {
     "waiverClaims": 14,
@@ -19649,7 +19667,7 @@
     "waiverWins": 1,
     "freeAgents": 23,
     "trades": 0,
-    "pickupPoints": 717.1
+    "pickupPoints": 726.8
    }
   }
  },
