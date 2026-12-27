@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:50:08.656348+00:00",
+  "generatedAt": "2026-12-27T18:44:12.500306+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
@@ -10,8 +10,8 @@
       "kickoff": "2026-12-27T18:00Z",
       "home": "ATL",
       "away": "TB",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 3,
+      "awayScore": 10,
       "final": false
     },
     {
@@ -21,7 +21,7 @@
       "home": "MIA",
       "away": "LAC",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 6,
       "final": false
     },
     {
@@ -30,8 +30,8 @@
       "kickoff": "2026-12-27T18:00Z",
       "home": "NO",
       "away": "ARI",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 7,
+      "awayScore": 3,
       "final": false
     },
     {
@@ -40,7 +40,7 @@
       "kickoff": "2026-12-27T18:00Z",
       "home": "NYJ",
       "away": "NE",
-      "homeScore": 0,
+      "homeScore": 7,
       "awayScore": 0,
       "final": false
     },
@@ -60,8 +60,8 @@
       "kickoff": "2026-12-27T18:00Z",
       "home": "BAL",
       "away": "CLE",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 7,
+      "awayScore": 6,
       "final": false
     },
     {
@@ -410,6 +410,196 @@
       "team": "MIN",
       "opponent": "WAS",
       "date": "2026-12-26"
+    },
+    "11635": {
+      "team": "LAC",
+      "opponent": "MIA",
+      "date": "2026-12-27"
+    },
+    "11653": {
+      "team": "NO",
+      "opponent": "ARI",
+      "date": "2026-12-27"
+    },
+    "12512": {
+      "team": "CLE",
+      "opponent": "BAL",
+      "date": "2026-12-27"
+    },
+    "3198": {
+      "team": "BAL",
+      "opponent": "CLE",
+      "date": "2026-12-27"
+    },
+    "11576": {
+      "team": "NYJ",
+      "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "12506": {
+      "team": "CLE",
+      "opponent": "BAL",
+      "date": "2026-12-27"
+    },
+    "12507": {
+      "team": "LAC",
+      "opponent": "MIA",
+      "date": "2026-12-27"
+    },
+    "5859": {
+      "team": "NE",
+      "opponent": "NYJ",
+      "date": "2026-12-27"
+    },
+    "LAC": {
+      "team": "LAC",
+      "opponent": "MIA",
+      "date": "2026-12-27"
+    },
+    "PIT": {
+      "team": "PIT",
+      "opponent": "CAR",
+      "date": "2026-12-27"
+    },
+    "13276": {
+      "team": "NYJ",
+      "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "13346": {
+      "team": "CLE",
+      "opponent": "BAL",
+      "date": "2026-12-27"
+    },
+    "4881": {
+      "team": "BAL",
+      "opponent": "CLE",
+      "date": "2026-12-27"
+    },
+    "5119": {
+      "team": "NYJ",
+      "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "5846": {
+      "team": "PIT",
+      "opponent": "CAR",
+      "date": "2026-12-27"
+    },
+    "7594": {
+      "team": "CAR",
+      "opponent": "PIT",
+      "date": "2026-12-27"
+    },
+    "8146": {
+      "team": "NYJ",
+      "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "NYJ": {
+      "team": "NYJ",
+      "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "13287": {
+      "team": "ARI",
+      "opponent": "NO",
+      "date": "2026-12-27"
+    },
+    "7553": {
+      "team": "ATL",
+      "opponent": "TB",
+      "date": "2026-12-27"
+    },
+    "7611": {
+      "team": "NE",
+      "opponent": "NYJ",
+      "date": "2026-12-27"
+    },
+    "8130": {
+      "team": "ARI",
+      "opponent": "NO",
+      "date": "2026-12-27"
+    },
+    "8155": {
+      "team": "NYJ",
+      "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "BAL": {
+      "team": "BAL",
+      "opponent": "CLE",
+      "date": "2026-12-27"
+    },
+    "NO": {
+      "team": "NO",
+      "opponent": "ARI",
+      "date": "2026-12-27"
+    },
+    "TB": {
+      "team": "TB",
+      "opponent": "ATL",
+      "date": "2026-12-27"
+    },
+    "5012": {
+      "team": "BAL",
+      "opponent": "CLE",
+      "date": "2026-12-27"
+    },
+    "7694": {
+      "team": "CAR",
+      "opponent": "PIT",
+      "date": "2026-12-27"
+    },
+    "8132": {
+      "team": "ARI",
+      "opponent": "NO",
+      "date": "2026-12-27"
+    },
+    "8144": {
+      "team": "NO",
+      "opponent": "ARI",
+      "date": "2026-12-27"
+    },
+    "8228": {
+      "team": "PIT",
+      "opponent": "CAR",
+      "date": "2026-12-27"
+    },
+    "12526": {
+      "team": "CAR",
+      "opponent": "PIT",
+      "date": "2026-12-27"
+    },
+    "5995": {
+      "team": "BAL",
+      "opponent": "CLE",
+      "date": "2026-12-27"
+    },
+    "7543": {
+      "team": "NO",
+      "opponent": "ARI",
+      "date": "2026-12-27"
+    },
+    "9228": {
+      "team": "CAR",
+      "opponent": "PIT",
+      "date": "2026-12-27"
+    },
+    "9506": {
+      "team": "TB",
+      "opponent": "ATL",
+      "date": "2026-12-27"
+    },
+    "9997": {
+      "team": "BAL",
+      "opponent": "CLE",
+      "date": "2026-12-27"
+    },
+    "CLE": {
+      "team": "CLE",
+      "opponent": "BAL",
+      "date": "2026-12-27"
     }
   }
 }
