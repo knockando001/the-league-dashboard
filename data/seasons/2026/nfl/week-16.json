@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:26:40.326327+00:00",
+  "generatedAt": "2026-12-27T04:51:08.823349+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
@@ -10,9 +10,9 @@
       "kickoff": "2026-12-26T21:30Z",
       "home": "IND",
       "away": "CIN",
-      "homeScore": 16,
-      "awayScore": 27,
-      "final": false
+      "homeScore": 23,
+      "awayScore": 41,
+      "final": true
     },
     {
       "espnId": "401873147",
@@ -20,9 +20,9 @@
       "kickoff": "2026-12-27T01:00Z",
       "home": "MIN",
       "away": "WAS",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
+      "homeScore": 10,
+      "awayScore": 17,
+      "final": true
     },
     {
       "espnId": "401873140",
@@ -331,14 +331,49 @@
       "opponent": "IND",
       "date": "2026-12-26"
     },
+    "MIN": {
+      "team": "MIN",
+      "opponent": "WAS",
+      "date": "2026-12-26"
+    },
+    "11792": {
+      "team": "MIN",
+      "opponent": "WAS",
+      "date": "2026-12-26"
+    },
     "12518": {
       "team": "IND",
       "opponent": "CIN",
       "date": "2026-12-26"
     },
+    "4199": {
+      "team": "MIN",
+      "opponent": "WAS",
+      "date": "2026-12-26"
+    },
+    "12533": {
+      "team": "WAS",
+      "opponent": "MIN",
+      "date": "2026-12-26"
+    },
+    "2449": {
+      "team": "WAS",
+      "opponent": "MIN",
+      "date": "2026-12-26"
+    },
     "4993": {
       "team": "CIN",
       "opponent": "IND",
+      "date": "2026-12-26"
+    },
+    "5844": {
+      "team": "MIN",
+      "opponent": "WAS",
+      "date": "2026-12-26"
+    },
+    "6794": {
+      "team": "MIN",
+      "opponent": "WAS",
       "date": "2026-12-26"
     },
     "6813": {
@@ -349,6 +384,11 @@
     "7839": {
       "team": "CIN",
       "opponent": "IND",
+      "date": "2026-12-26"
+    },
+    "11566": {
+      "team": "WAS",
+      "opponent": "MIN",
       "date": "2026-12-26"
     },
     "12185": {
@@ -364,6 +404,11 @@
     "7564": {
       "team": "CIN",
       "opponent": "IND",
+      "date": "2026-12-26"
+    },
+    "8408": {
+      "team": "MIN",
+      "opponent": "WAS",
       "date": "2026-12-26"
     }
   }
