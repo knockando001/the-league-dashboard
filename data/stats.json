@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:44:12.608264+00:00",
+ "generatedAt": "2026-12-27T21:30:06.260911+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -11305,7 +11305,7 @@
      "name": "Cam Ward",
      "position": "QB",
      "rosterId": 6,
-     "startedPoints": 38.3,
+     "startedPoints": 38.46,
      "starts": 3,
      "weekPoints": 20.54,
      "type": "free_agent",
@@ -11937,7 +11937,7 @@
      "name": "Sean Tucker",
      "position": "RB",
      "rosterId": 7,
-     "startedPoints": 24.2,
+     "startedPoints": 40.2,
      "starts": 2,
      "weekPoints": 21.3,
      "type": "free_agent",
@@ -12072,18 +12072,18 @@
      "teams": [
       {
        "rosterId": 4,
-       "points": 66.3,
-       "optimal": 78.7,
-       "coach": 0.8424,
-       "benchPoints": 27.0,
+       "points": 68.3,
+       "optimal": 92.6,
+       "coach": 0.7376,
+       "benchPoints": 49.3,
        "timeline": [
         0.0,
         30.1,
         48.4,
-        66.3,
-        66.3,
-        66.3,
-        66.3
+        67.62,
+        68.3,
+        68.3,
+        68.3
        ],
        "topStarters": [
         {
@@ -12093,106 +12093,106 @@
          "points": 18.2
         },
         {
-         "playerId": "LAC",
-         "name": "Los Angeles Chargers",
-         "position": "DEF",
-         "points": 17.0
-        },
-        {
          "playerId": "12518",
          "name": "Tyler Warren",
          "position": "TE",
          "points": 14.3
+        },
+        {
+         "playerId": "LAC",
+         "name": "Los Angeles Chargers",
+         "position": "DEF",
+         "points": 13.32
         }
        ],
        "topBench": [
+        {
+         "playerId": "8132",
+         "name": "Tyler Allgeier",
+         "position": "RB",
+         "points": 13.5
+        },
         {
          "playerId": "DEN",
          "name": "Denver Broncos",
          "position": "DEF",
          "points": 11.0
-        },
-        {
-         "playerId": "8408",
-         "name": "Jordan Mason",
-         "position": "RB",
-         "points": 6.5
         }
        ]
       },
       {
        "rosterId": 1,
-       "points": 30.5,
-       "optimal": 46.9,
-       "coach": 0.6503,
-       "benchPoints": 27.4,
+       "points": 45.76,
+       "optimal": 62.26,
+       "coach": 0.735,
+       "benchPoints": 44.8,
        "timeline": [
         0.0,
         12.46,
         12.46,
-        30.5,
-        30.5,
-        30.5,
-        30.5
+        41.16,
+        45.76,
+        45.76,
+        45.76
        ],
        "topStarters": [
         {
          "playerId": "NO",
          "name": "New Orleans Saints",
          "position": "DEF",
-         "points": 18.04
+         "points": 17.0
+        },
+        {
+         "playerId": "12526",
+         "name": "Tetairoa McMillan",
+         "position": "WR",
+         "points": 11.7
         },
         {
          "playerId": "11560",
          "name": "Caleb Williams",
          "position": "QB",
          "points": 6.4
-        },
-        {
-         "playerId": "8167",
-         "name": "Christian Watson",
-         "position": "WR",
-         "points": 6.06
         }
        ],
        "topBench": [
         {
-         "playerId": "11586",
-         "name": "Blake Corum",
-         "position": "RB",
-         "points": 12.5
+         "playerId": "SF",
+         "name": "San Francisco 49ers",
+         "position": "DEF",
+         "points": 14.0
         },
         {
          "playerId": "TB",
          "name": "Tampa Bay Buccaneers",
          "position": "DEF",
-         "points": 11.0
+         "points": 13.0
         }
        ]
       }
      ],
      "winner": null,
      "leader": 4,
-     "margin": 35.8,
-     "total": 96.8
+     "margin": 22.54,
+     "total": 114.06
     },
     {
      "matchupId": 2,
      "teams": [
       {
        "rosterId": 2,
-       "points": 58.98,
-       "optimal": 100.88,
-       "coach": 0.5847,
-       "benchPoints": 61.0,
+       "points": 90.38,
+       "optimal": 127.58,
+       "coach": 0.7084,
+       "benchPoints": 63.7,
        "timeline": [
         6.0,
         23.7,
         45.18,
-        58.98,
-        58.98,
-        58.98,
-        58.98
+        90.38,
+        90.38,
+        90.38,
+        90.38
        ],
        "topStarters": [
         {
@@ -12202,16 +12202,16 @@
          "points": 21.48
         },
         {
-         "playerId": "12501",
-         "name": "Matthew Golden",
-         "position": "WR",
-         "points": 12.5
-        },
-        {
          "playerId": "CLE",
          "name": "Cleveland Browns",
          "position": "DEF",
-         "points": 8.0
+         "points": 20.0
+        },
+        {
+         "playerId": "8146",
+         "name": "Garrett Wilson",
+         "position": "WR",
+         "points": 18.6
         }
        ],
        "topBench": [
@@ -12222,27 +12222,27 @@
          "points": 20.2
         },
         {
-         "playerId": "PIT",
-         "name": "Pittsburgh Steelers",
-         "position": "DEF",
-         "points": 18.0
+         "playerId": "5995",
+         "name": "Justice Hill",
+         "position": "RB",
+         "points": 16.3
         }
        ]
       },
       {
        "rosterId": 6,
-       "points": 54.4,
-       "optimal": 70.5,
-       "coach": 0.7716,
+       "points": 67.46,
+       "optimal": 78.66,
+       "coach": 0.8576,
        "benchPoints": 17.1,
        "timeline": [
         0.0,
         20.0,
         37.4,
-        54.4,
-        54.4,
-        54.4,
-        54.4
+        67.3,
+        67.46,
+        67.46,
+        67.46
        ],
        "topStarters": [
         {
@@ -12255,7 +12255,7 @@
          "playerId": "NYJ",
          "name": "New York Jets",
          "position": "DEF",
-         "points": 16.0
+         "points": 20.0
         },
         {
          "playerId": "6813",
@@ -12282,26 +12282,26 @@
      ],
      "winner": null,
      "leader": 2,
-     "margin": 4.58,
-     "total": 113.38
+     "margin": 22.92,
+     "total": 157.84
     },
     {
      "matchupId": 3,
      "teams": [
       {
        "rosterId": 8,
-       "points": 58.86,
-       "optimal": 66.86,
-       "coach": 0.8803,
+       "points": 71.96,
+       "optimal": 79.46,
+       "coach": 0.9056,
        "benchPoints": 12.3,
        "timeline": [
         14.06,
         36.96,
         53.56,
-        58.86,
-        58.86,
-        58.86,
-        58.86
+        71.56,
+        71.96,
+        71.96,
+        71.96
        ],
        "topStarters": [
         {
@@ -12317,10 +12317,10 @@
          "points": 14.06
         },
         {
-         "playerId": "4199",
-         "name": "Aaron Jones Sr.",
-         "position": "RB",
-         "points": 9.5
+         "playerId": "11653",
+         "name": "Charlie Smyth",
+         "position": "K",
+         "points": 13.0
         }
        ],
        "topBench": [
@@ -12340,18 +12340,18 @@
       },
       {
        "rosterId": 5,
-       "points": 39.14,
-       "optimal": 46.54,
-       "coach": 0.841,
-       "benchPoints": 7.4,
+       "points": 71.64,
+       "optimal": 106.84,
+       "coach": 0.6705,
+       "benchPoints": 52.6,
        "timeline": [
         0.0,
         26.14,
         33.14,
-        39.14,
-        39.14,
-        39.14,
-        39.14
+        71.64,
+        71.64,
+        71.64,
+        71.64
        ],
        "topStarters": [
         {
@@ -12361,125 +12361,75 @@
          "points": 26.14
         },
         {
-         "playerId": "MIN",
-         "name": "Minnesota Vikings",
-         "position": "DEF",
-         "points": 7.0
+         "playerId": "8144",
+         "name": "Chris Olave",
+         "position": "WR",
+         "points": 13.9
         },
         {
          "playerId": "12507",
          "name": "Omarion Hampton",
          "position": "RB",
-         "points": 2.4
+         "points": 8.8
         }
        ],
        "topBench": [
         {
+         "playerId": "11576",
+         "name": "Braelon Allen",
+         "position": "RB",
+         "points": 19.0
+        },
+        {
          "playerId": "13346",
          "name": "Denzel Boston",
          "position": "WR",
-         "points": 5.0
-        },
-        {
-         "playerId": "13276",
-         "name": "Omar Cooper Jr.",
-         "position": "WR",
-         "points": 1.3
+         "points": 13.9
         }
        ]
       }
      ],
      "winner": null,
      "leader": 8,
-     "margin": 19.72,
-     "total": 98.0
+     "margin": 0.32,
+     "total": 143.6
     },
     {
      "matchupId": 4,
      "teams": [
       {
-       "rosterId": 3,
-       "points": 49.0,
-       "optimal": 51.4,
-       "coach": 0.9533,
-       "benchPoints": 3.12,
-       "timeline": [
-        0.0,
-        32.7,
-        39.0,
-        49.0,
-        49.0,
-        49.0,
-        49.0
-       ],
-       "topStarters": [
-        {
-         "playerId": "6804",
-         "name": "Jordan Love",
-         "position": "QB",
-         "points": 13.2
-        },
-        {
-         "playerId": "BAL",
-         "name": "Baltimore Ravens",
-         "position": "DEF",
-         "points": 10.0
-        },
-        {
-         "playerId": "8138",
-         "name": "James Cook III",
-         "position": "RB",
-         "points": 9.6
-        }
-       ],
-       "topBench": [
-        {
-         "playerId": "5844",
-         "name": "T.J. Hockenson",
-         "position": "TE",
-         "points": 2.4
-        },
-        {
-         "playerId": "9228",
-         "name": "Bryce Young",
-         "position": "QB",
-         "points": 0.72
-        }
-       ]
-      },
-      {
        "rosterId": 7,
-       "points": 35.3,
-       "optimal": 77.22,
-       "coach": 0.4571,
-       "benchPoints": 41.22,
+       "points": 71.3,
+       "optimal": 105.12,
+       "coach": 0.6783,
+       "benchPoints": 42.62,
        "timeline": [
         11.0,
         11.0,
         33.0,
-        35.3,
-        35.3,
-        35.3,
-        35.3
+        71.3,
+        71.3,
+        71.3,
+        71.3
        ],
        "topStarters": [
+        {
+         "playerId": "9506",
+         "name": "Sean Tucker",
+         "position": "RB",
+         "points": 18.9
+        },
+        {
+         "playerId": "7594",
+         "name": "Chuba Hubbard",
+         "position": "RB",
+         "points": 13.7
+        },
         {
          "playerId": "7839",
          "name": "Evan McPherson",
          "position": "K",
          "points": 13.0
-        },
-        {
-         "playerId": "HOU",
-         "name": "Houston Texans",
-         "position": "DEF",
-         "points": 11.0
-        },
-        {
-         "playerId": "7564",
-         "name": "Ja'Marr Chase",
-         "position": "WR",
-         "points": 9.0
         }
        ],
        "topBench": [
@@ -12496,35 +12446,85 @@
          "points": 13.42
         }
        ]
+      },
+      {
+       "rosterId": 3,
+       "points": 51.5,
+       "optimal": 52.48,
+       "coach": 0.9813,
+       "benchPoints": 15.68,
+       "timeline": [
+        0.0,
+        32.7,
+        39.0,
+        50.0,
+        51.5,
+        51.5,
+        51.5
+       ],
+       "topStarters": [
+        {
+         "playerId": "6804",
+         "name": "Jordan Love",
+         "position": "QB",
+         "points": 13.2
+        },
+        {
+         "playerId": "BAL",
+         "name": "Baltimore Ravens",
+         "position": "DEF",
+         "points": 11.0
+        },
+        {
+         "playerId": "8138",
+         "name": "James Cook III",
+         "position": "RB",
+         "points": 9.6
+        }
+       ],
+       "topBench": [
+        {
+         "playerId": "9228",
+         "name": "Bryce Young",
+         "position": "QB",
+         "points": 13.28
+        },
+        {
+         "playerId": "5844",
+         "name": "T.J. Hockenson",
+         "position": "TE",
+         "points": 2.4
+        }
+       ]
       }
      ],
      "winner": null,
-     "leader": 3,
-     "margin": 13.7,
-     "total": 84.3
+     "leader": 7,
+     "margin": 19.8,
+     "total": 122.8
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 4,
-     "team": "Gdynia Moustache Admirers",
-     "points": 66.3
+     "rosterId": 2,
+     "team": "Vegablanca Boars",
+     "points": 90.38
     },
     "lowScore": {
      "rosterId": 1,
      "team": "Zamek Pancerne Dziki",
-     "points": 30.5
+     "points": 45.76
     },
     "bestCoach": {
      "rosterId": 3,
      "team": "Flota Oksywie",
-     "coach": 0.9533
+     "coach": 0.9813
     },
     "mostLeftOnBench": {
-     "rosterId": 7,
-     "team": "Potega Wesiory",
-     "left": 41.92,
-     "coach": 0.4571
+     "rosterId": 2,
+     "team": "Vegablanca Boars",
+     "left": 37.2,
+     "coach": 0.7084
     },
     "playerOfWeek": {
      "playerId": "4984",
@@ -12547,9 +12547,9 @@
      "name": "New Orleans Saints",
      "position": "DEF",
      "rosterId": 1,
-     "startedPoints": 18.04,
+     "startedPoints": 17.0,
      "starts": 1,
-     "weekPoints": 18.04,
+     "weekPoints": 17.0,
      "type": "waiver",
      "team": "Zamek Pancerne Dziki"
     }
@@ -12601,38 +12601,38 @@
      0
     ],
     "2": [
-     6,
-     1,
-     0
-    ],
-    "3": [
-     3,
-     4,
-     0
-    ],
-    "4": [
      7,
      0,
      0
     ],
-    "5": [
-     2,
-     5,
-     0
-    ],
-    "6": [
-     4,
-     3,
-     0
-    ],
-    "7": [
+    "3": [
      1,
      6,
      0
     ],
-    "8": [
+    "4": [
+     3,
+     4,
+     0
+    ],
+    "5": [
      5,
      2,
+     0
+    ],
+    "6": [
+     2,
+     5,
+     0
+    ],
+    "7": [
+     4,
+     3,
+     0
+    ],
+    "8": [
+     6,
+     1,
      0
     ]
    }
@@ -12774,9 +12774,9 @@
       "name": "Elic Ayomanor",
       "position": "WR",
       "rosterId": 8,
-      "startedPoints": 0.0,
+      "startedPoints": 0.4,
       "starts": 1,
-      "weekPoints": 0.0
+      "weekPoints": 0.4
      }
     ],
     "drops": [
@@ -12805,9 +12805,9 @@
       "name": "Charlie Smyth",
       "position": "K",
       "rosterId": 8,
-      "startedPoints": 1.0,
+      "startedPoints": 13.0,
       "starts": 1,
-      "weekPoints": 1.0
+      "weekPoints": 13.0
      }
     ],
     "drops": [
@@ -12836,9 +12836,9 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "rosterId": 6,
-      "startedPoints": 0.0,
+      "startedPoints": -0.1,
       "starts": 1,
-      "weekPoints": 0.0
+      "weekPoints": -0.1
      }
     ],
     "drops": [
@@ -12909,9 +12909,9 @@
       "name": "New Orleans Saints",
       "position": "DEF",
       "rosterId": 1,
-      "startedPoints": 18.04,
+      "startedPoints": 17.0,
       "starts": 1,
-      "weekPoints": 18.04
+      "weekPoints": 17.0
      }
     ],
     "drops": [
@@ -12971,9 +12971,9 @@
       "name": "Baltimore Ravens",
       "position": "DEF",
       "rosterId": 3,
-      "startedPoints": 10.0,
+      "startedPoints": 11.0,
       "starts": 1,
-      "weekPoints": 10.0
+      "weekPoints": 11.0
      }
     ],
     "drops": [
@@ -13002,9 +13002,9 @@
       "name": "Los Angeles Chargers",
       "position": "DEF",
       "rosterId": 4,
-      "startedPoints": 17.0,
+      "startedPoints": 13.32,
       "starts": 1,
-      "weekPoints": 17.0
+      "weekPoints": 13.32
      }
     ],
     "drops": [
@@ -13064,7 +13064,7 @@
       "name": "Sean Tucker",
       "position": "RB",
       "rosterId": 7,
-      "startedPoints": 24.2,
+      "startedPoints": 40.2,
       "starts": 2,
       "weekPoints": 21.3
      }
@@ -13126,7 +13126,7 @@
       "name": "Jason Sanders",
       "position": "K",
       "rosterId": 6,
-      "startedPoints": 10.0,
+      "startedPoints": 19.0,
       "starts": 2,
       "weekPoints": 9.0
      }
@@ -13157,7 +13157,7 @@
       "name": "New York Jets",
       "position": "DEF",
       "rosterId": 6,
-      "startedPoints": 29.04,
+      "startedPoints": 33.04,
       "starts": 2,
       "weekPoints": 13.04
      }
@@ -13374,7 +13374,7 @@
       "name": "Cam Ward",
       "position": "QB",
       "rosterId": 6,
-      "startedPoints": 38.3,
+      "startedPoints": 38.46,
       "starts": 3,
       "weekPoints": 20.54
      }
@@ -13450,7 +13450,7 @@
       "name": "Ladd McConkey",
       "position": "WR",
       "rosterId": 5,
-      "startedPoints": 25.2,
+      "startedPoints": 28.7,
       "starts": 4,
       "weekPoints": 11.2
      }
@@ -15355,7 +15355,7 @@
       "name": "DK Metcalf",
       "position": "WR",
       "rosterId": 5,
-      "startedPoints": 45.3,
+      "startedPoints": 50.0,
       "starts": 8,
       "weekPoints": 0.4
      }
@@ -17370,7 +17370,7 @@
       "name": "Rhamondre Stevenson",
       "position": "RB",
       "rosterId": 2,
-      "startedPoints": 71.4,
+      "startedPoints": 73.3,
       "starts": 9,
       "weekPoints": null
      }
@@ -19087,7 +19087,7 @@
       "name": "Brock Purdy",
       "position": "QB",
       "rosterId": 4,
-      "startedPoints": 253.28,
+      "startedPoints": 253.96,
       "starts": 12,
       "weekPoints": null
      }
@@ -19399,7 +19399,7 @@
     "name": "Brock Purdy",
     "position": "QB",
     "rosterId": 4,
-    "startedPoints": 253.28,
+    "startedPoints": 253.96,
     "starts": 12,
     "weekPoints": null,
     "week": 1,
@@ -19723,56 +19723,56 @@
     "waiverWins": 13,
     "freeAgents": 8,
     "trades": 0,
-    "pickupPoints": 339.6
+    "pickupPoints": 338.56
    },
    "4": {
     "waiverClaims": 20,
     "waiverWins": 12,
     "freeAgents": 9,
     "trades": 0,
-    "pickupPoints": 559.24
+    "pickupPoints": 556.24
    },
    "6": {
     "waiverClaims": 15,
     "waiverWins": 7,
     "freeAgents": 19,
     "trades": 0,
-    "pickupPoints": 322.08
+    "pickupPoints": 335.14
    },
    "2": {
     "waiverClaims": 34,
     "waiverWins": 21,
     "freeAgents": 3,
     "trades": 0,
-    "pickupPoints": 481.68
+    "pickupPoints": 483.58
    },
    "3": {
     "waiverClaims": 14,
     "waiverWins": 9,
     "freeAgents": 24,
     "trades": 0,
-    "pickupPoints": 553.68
+    "pickupPoints": 554.68
    },
    "7": {
     "waiverClaims": 19,
     "waiverWins": 15,
     "freeAgents": 12,
     "trades": 0,
-    "pickupPoints": 581.64
+    "pickupPoints": 597.64
    },
    "5": {
     "waiverClaims": 0,
     "waiverWins": 0,
     "freeAgents": 13,
     "trades": 0,
-    "pickupPoints": 176.88
+    "pickupPoints": 185.08
    },
    "8": {
     "waiverClaims": 1,
     "waiverWins": 1,
     "freeAgents": 25,
     "trades": 0,
-    "pickupPoints": 744.4
+    "pickupPoints": 756.8
    }
   }
  },
