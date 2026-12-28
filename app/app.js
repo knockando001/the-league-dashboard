@@ -449,14 +449,18 @@ const onTyper = () => location.hash.split('/')[0] === '#typer';
 const isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent);
 
 async function typerCall(method, path, body) {
-  const r = await fetch(TYPER_URL + path, {
-    method, cache: 'no-store',
-    headers: { authorization: 'Bearer ' + ty.code, ...(body ? { 'content-type': 'application/json' } : {}) },
-    body: body ? JSON.stringify(body) : undefined
-  });
-  const d = await r.json().catch(() => ({}));
-  if (!r.ok) throw Object.assign(new Error(d.error || 'serwer'), { status: r.status });
-  return d;
+  // po 12 sekundach bez odpowiedzi rezygnujemy, żeby appka nie czekała bez końca
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 12000);
+  try {
+    const r = await fetch(TYPER_URL + path, {
+      method, cache: 'no-store', signal: stop.signal,
+      headers: { authorization: 'Bearer ' + ty.code, ...(body ? { 'content-type': 'application/json' } : {}) },
+      body: body ? JSON.stringify(body) : undefined
+    });
+    const d = await r.json().catch(e => { if (r.ok) throw e; return {}; });   // urwana odpowiedź liczy się jak brak połączenia
+    if (!r.ok) throw Object.assign(new Error(d.error || 'serwer'), { status: r.status });
+    return d;
+  } finally { clearTimeout(timer); }
 }
 
 function typer() {
@@ -471,33 +475,44 @@ function typer() {
 }
 
 /* wejście kodem drużyny */
+// kod ma 6 liter bez samogłosek, więc znajdziemy go też w całej wiadomości wklejonej z czatu, np. „Flota: KOD”
+const isCode = w => /^[^AEIOUY]{6}$/.test(w);
+function readCode(text) {
+  const words = text.toUpperCase().split(/[^A-Z]+/), codes = words.filter(isCode);
+  return codes.length === 1 ? codes[0] : words.join('');
+}
 function typerLogin(msg = '') {
   view.innerHTML = `<form class="box soon tlog" id="ty-log">
     <div class="big">🏈</div>
     <h2>Typuj mecze NFL</h2>
-    <p>Wskazujesz zwycięzcę każdego meczu, a ranking pokaże, kto z was zna NFL najlepiej.</p>
     <label for="ty-code">Kod drużyny</label>
-    <input id="ty-code" type="text" maxlength="12" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <input id="ty-code" type="text" maxlength="80" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <p class="tmsg ${msg ? 'bad' : ''}" id="ty-msg" role="status">${esc(msg)}</p>
     <button class="btn" type="submit">Wejdź</button>
-    <p class="tmsg" id="ty-msg" role="status">${esc(msg)}</p>
+    <p>Wskazujesz zwycięzcę każdego meczu, a ranking pokaże, kto z was zna NFL najlepiej.</p>
     <p class="hint">Kod dostaniesz od Saszy. ${isIos && !standalone() ? 'Na iPhonie najpierw dodaj appkę do ekranu początkowego i wpisz kod w appce otwartej z ikonki.' : 'Wpisujesz go tylko raz.'}</p>
   </form>`;
   const form = document.getElementById('ty-log'), input = document.getElementById('ty-code'), say = document.getElementById('ty-msg'), btn = form.querySelector('.btn');
-  form.onsubmit = async e => {
-    e.preventDefault();
-    const code = input.value.toUpperCase().replace(/[^A-Z]/g, '');
-    if (code.length !== 6) { say.textContent = 'Kod ma 6 liter.'; return; }
-    ty.code = code; btn.disabled = true; say.textContent = 'Sprawdzam…';
+  const tell = (text, bad) => { say.textContent = text; say.classList.toggle('bad', !!bad); };
+  let tried = '';
+  const enter = async () => {
+    if (btn.disabled) return;
+    const code = tried = readCode(input.value);
+    input.blur();   // chowa klawiaturę, żeby nie zasłaniała komunikatu
+    if (code.length !== 6) return tell(code ? `Kod ma 6 liter, a Ty masz w polu ${code.length}.` : 'Wpisz kod swojej drużyny.', true);
+    input.value = ty.code = code; input.readOnly = btn.disabled = true; tell('Sprawdzam…');
     try { await fetchTyper(); }
     catch (err) {
-      ty.code = ''; btn.disabled = false;
-      say.textContent = err.status === 401 ? 'Nie ma takiego kodu. Sprawdź litery.' : 'Serwer nie odpowiada. Spróbuj za chwilę.';
-      return;
+      ty.code = ''; input.readOnly = btn.disabled = false;
+      return tell(err.status === 401 ? 'Nie ma takiego kodu. Sprawdź litery.' : 'Brak połączenia z serwerem. Spróbuj za chwilę albo wyłącz VPN i blokadę reklam.', true);
     }
     store.set('tl-typer-kod', code);
     if (onTyper()) { drawTyper(); scrollTo(0, 0); }
     planTyper();
   };
+  form.onsubmit = e => { e.preventDefault(); enter(); };
+  // pełny kod sprawdza się sam, bez stukania w guzik
+  input.oninput = () => { const code = readCode(input.value); if (isCode(code) && code !== tried) enter(); };
 }
 async function typerLogout() {
   if (!confirm('Zmienić drużynę na tym telefonie? Kod trzeba będzie wpisać ponownie.')) return;
@@ -715,7 +730,9 @@ function typerSettings() {
   </div>`;
 }
 async function currentSub() {
-  try { const reg = await navigator.serviceWorker.getRegistration(); return (reg && await reg.pushManager.getSubscription()) || null; } catch { return null; }
+  const find = async () => { const reg = await navigator.serviceWorker.getRegistration(); return reg && reg.pushManager.getSubscription(); };
+  // przeglądarka czasem nie odpowiada na to pytanie, a logowanie nie może na nie czekać
+  try { return await Promise.race([find(), new Promise(ok => setTimeout(ok, 3000))]) || null; } catch { return null; }
 }
 // telefon z włączonymi powiadomieniami przypisujemy do drużyny po cichu, raz na otwarcie appki
 function linkDevice(sub) {
