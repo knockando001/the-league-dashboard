@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T01:30:10.936200+00:00",
+ "generatedAt": "2026-12-28T05:18:26.021657+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -12072,9 +12072,9 @@
      "teams": [
       {
        "rosterId": 1,
-       "points": 76.66,
-       "optimal": 89.16,
-       "coach": 0.8598,
+       "points": 94.66,
+       "optimal": 107.16,
+       "coach": 0.8834,
        "benchPoints": 40.1,
        "timeline": [
         0.0,
@@ -12082,8 +12082,8 @@
         12.46,
         41.16,
         76.66,
-        76.66,
-        76.66
+        94.66,
+        94.66
        ],
        "topStarters": [
         {
@@ -12093,16 +12093,16 @@
          "points": 18.7
         },
         {
+         "playerId": "11786",
+         "name": "Cam Little",
+         "position": "K",
+         "points": 18.0
+        },
+        {
          "playerId": "NO",
          "name": "New Orleans Saints",
          "position": "DEF",
          "points": 17.0
-        },
-        {
-         "playerId": "8151",
-         "name": "Kenneth Walker III",
-         "position": "RB",
-         "points": 14.1
         }
        ],
        "topBench": [
@@ -12173,12 +12173,62 @@
      ],
      "winner": null,
      "leader": 1,
-     "margin": 5.7,
-     "total": 147.62
+     "margin": 23.7,
+     "total": 165.62
     },
     {
      "matchupId": 2,
      "teams": [
+      {
+       "rosterId": 6,
+       "points": 95.5,
+       "optimal": 113.84,
+       "coach": 0.8389,
+       "benchPoints": 29.74,
+       "timeline": [
+        0.0,
+        20.0,
+        37.4,
+        67.3,
+        88.3,
+        95.5,
+        95.5
+       ],
+       "topStarters": [
+        {
+         "playerId": "6790",
+         "name": "D'Andre Swift",
+         "position": "RB",
+         "points": 20.0
+        },
+        {
+         "playerId": "NYJ",
+         "name": "New York Jets",
+         "position": "DEF",
+         "points": 20.0
+        },
+        {
+         "playerId": "5967",
+         "name": "Tony Pollard",
+         "position": "RB",
+         "points": 15.5
+        }
+       ],
+       "topBench": [
+        {
+         "playerId": "7523",
+         "name": "Trevor Lawrence",
+         "position": "QB",
+         "points": 12.64
+        },
+        {
+         "playerId": "10236",
+         "name": "Dalton Kincaid",
+         "position": "TE",
+         "points": 11.1
+        }
+       ]
+      },
       {
        "rosterId": 2,
        "points": 90.38,
@@ -12228,62 +12278,12 @@
          "points": 16.3
         }
        ]
-      },
-      {
-       "rosterId": 6,
-       "points": 88.3,
-       "optimal": 99.5,
-       "coach": 0.8874,
-       "benchPoints": 18.06,
-       "timeline": [
-        0.0,
-        20.0,
-        37.4,
-        67.3,
-        88.3,
-        88.3,
-        88.3
-       ],
-       "topStarters": [
-        {
-         "playerId": "6790",
-         "name": "D'Andre Swift",
-         "position": "RB",
-         "points": 20.0
-        },
-        {
-         "playerId": "NYJ",
-         "name": "New York Jets",
-         "position": "DEF",
-         "points": 20.0
-        },
-        {
-         "playerId": "5967",
-         "name": "Tony Pollard",
-         "position": "RB",
-         "points": 15.5
-        }
-       ],
-       "topBench": [
-        {
-         "playerId": "10236",
-         "name": "Dalton Kincaid",
-         "position": "TE",
-         "points": 11.1
-        },
-        {
-         "playerId": "11792",
-         "name": "Will Reichard",
-         "position": "K",
-         "points": 6.0
-        }
-       ]
       }
      ],
      "winner": null,
-     "leader": 2,
-     "margin": 2.08,
-     "total": 178.68
+     "leader": 6,
+     "margin": 5.12,
+     "total": 185.88
     },
     {
      "matchupId": 3,
@@ -12293,7 +12293,7 @@
        "points": 82.64,
        "optimal": 117.84,
        "coach": 0.7013,
-       "benchPoints": 52.6,
+       "benchPoints": 60.6,
        "timeline": [
         0.0,
         26.14,
@@ -12399,18 +12399,18 @@
      "teams": [
       {
        "rosterId": 7,
-       "points": 71.3,
-       "optimal": 111.12,
-       "coach": 0.6416,
-       "benchPoints": 48.62,
+       "points": 89.58,
+       "optimal": 127.88,
+       "coach": 0.7005,
+       "benchPoints": 69.92,
        "timeline": [
         11.0,
         11.0,
         33.0,
         71.3,
         71.3,
-        71.3,
-        71.3
+        89.58,
+        89.58
        ],
        "topStarters": [
         {
@@ -12420,47 +12420,47 @@
          "points": 18.9
         },
         {
+         "playerId": "3294",
+         "name": "Dak Prescott",
+         "position": "QB",
+         "points": 17.88
+        },
+        {
          "playerId": "7594",
          "name": "Chuba Hubbard",
          "position": "RB",
          "points": 13.7
-        },
-        {
-         "playerId": "7839",
-         "name": "Evan McPherson",
-         "position": "K",
-         "points": 13.0
         }
        ],
        "topBench": [
+        {
+         "playerId": "8137",
+         "name": "George Pickens",
+         "position": "WR",
+         "points": 21.3
+        },
         {
          "playerId": "12492",
          "name": "Pat Bryant",
          "position": "WR",
          "points": 16.1
-        },
-        {
-         "playerId": "11566",
-         "name": "Jayden Daniels",
-         "position": "QB",
-         "points": 13.42
         }
        ]
       },
       {
        "rosterId": 3,
-       "points": 60.0,
-       "optimal": 71.68,
-       "coach": 0.8371,
-       "benchPoints": 27.88,
+       "points": 71.6,
+       "optimal": 84.88,
+       "coach": 0.8435,
+       "benchPoints": 43.68,
        "timeline": [
         0.0,
         32.7,
         39.0,
         50.0,
         60.0,
-        60.0,
-        60.0
+        71.6,
+        71.6
        ],
        "topStarters": [
         {
@@ -12470,16 +12470,16 @@
          "points": 13.2
         },
         {
+         "playerId": "5947",
+         "name": "Jakobi Meyers",
+         "position": "WR",
+         "points": 11.6
+        },
+        {
          "playerId": "BAL",
          "name": "Baltimore Ravens",
          "position": "DEF",
          "points": 11.0
-        },
-        {
-         "playerId": "11604",
-         "name": "Brock Bowers",
-         "position": "TE",
-         "points": 10.0
         }
        ],
        "topBench": [
@@ -12500,20 +12500,20 @@
      ],
      "winner": null,
      "leader": 7,
-     "margin": 11.3,
-     "total": 131.3
+     "margin": 17.98,
+     "total": 161.18
     }
    ],
    "awards": {
     "topScore": {
-     "rosterId": 2,
-     "team": "Vegablanca Boars",
-     "points": 90.38
+     "rosterId": 6,
+     "team": "Agroplon Gluszyna",
+     "points": 95.5
     },
     "lowScore": {
-     "rosterId": 3,
-     "team": "Flota Oksywie",
-     "points": 60.0
+     "rosterId": 4,
+     "team": "Gdynia Moustache Admirers",
+     "points": 70.96
     },
     "bestCoach": {
      "rosterId": 8,
@@ -12523,8 +12523,8 @@
     "mostLeftOnBench": {
      "rosterId": 7,
      "team": "Potega Wesiory",
-     "left": 39.82,
-     "coach": 0.6416
+     "left": 38.3,
+     "coach": 0.7005
     },
     "playerOfWeek": {
      "playerId": "4984",
@@ -12535,12 +12535,12 @@
      "team": "DonTeam Kielce"
     },
     "benchOfWeek": {
-     "playerId": "12533",
-     "name": "Jacory Croskey-Merritt",
-     "position": "RB",
-     "points": 20.2,
-     "rosterId": 2,
-     "team": "Vegablanca Boars"
+     "playerId": "8137",
+     "name": "George Pickens",
+     "position": "WR",
+     "points": 21.3,
+     "rosterId": 7,
+     "team": "Potega Wesiory"
     },
     "moveOfWeek": {
      "playerId": "NO",
@@ -12596,43 +12596,43 @@
    },
    "allPlay": {
     "1": [
-     4,
-     3,
+     6,
+     1,
      0
     ],
     "2": [
-     7,
-     0,
+     5,
+     2,
      0
     ],
     "3": [
+     1,
+     6,
+     0
+    ],
+    "4": [
      0,
      7,
      0
     ],
-    "4": [
-     1,
-     6,
-     0
-    ],
     "5": [
-     5,
-     2,
+     3,
+     4,
      0
     ],
     "6": [
-     6,
-     1,
+     7,
+     0,
      0
     ],
     "7": [
-     2,
-     5,
+     4,
+     3,
      0
     ],
     "8": [
-     3,
-     4,
+     2,
+     5,
      0
     ]
    }
@@ -13767,7 +13767,7 @@
       "name": "Jakobi Meyers",
       "position": "WR",
       "rosterId": 3,
-      "startedPoints": 14.3,
+      "startedPoints": 25.9,
       "starts": 4,
       "weekPoints": 6.0
      }
@@ -18585,7 +18585,7 @@
       "name": "Dak Prescott",
       "position": "QB",
       "rosterId": 7,
-      "startedPoints": 150.76,
+      "startedPoints": 168.64,
       "starts": 9,
       "weekPoints": null
      }
@@ -19411,7 +19411,7 @@
     "name": "Dak Prescott",
     "position": "QB",
     "rosterId": 7,
-    "startedPoints": 150.76,
+    "startedPoints": 168.64,
     "starts": 9,
     "weekPoints": null,
     "week": 2,
@@ -19751,14 +19751,14 @@
     "waiverWins": 9,
     "freeAgents": 24,
     "trades": 0,
-    "pickupPoints": 554.68
+    "pickupPoints": 566.28
    },
    "7": {
     "waiverClaims": 19,
     "waiverWins": 15,
     "freeAgents": 12,
     "trades": 0,
-    "pickupPoints": 597.64
+    "pickupPoints": 615.52
    },
    "5": {
     "waiverClaims": 0,

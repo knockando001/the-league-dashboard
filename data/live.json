@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:30:10.361584+00:00",
+  "generatedAt": "2026-12-28T05:18:25.650504+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,11 +79,10 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
-    "last_message_id": "1442606078943567872",
     "shard": 125,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -234,7 +233,7 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "draft_id": "1397593466170523648",
+    "last_message_id": "1442606078943567872",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -243,13 +242,9 @@
     "last_message_text_map": null,
     "last_message_time": 1798306600846,
     "last_pinned_message_id": "1398407155169656845",
+    "draft_id": "1397593466170523648",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -268,6 +263,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -12699,7 +12699,7 @@
         "ownerId": "1397299609897836544",
         "ownerName": "milijon",
         "teamName": "Zamek Pancerne Dziki",
-        "points": 76.66,
+        "points": 94.66,
         "customPoints": null,
         "starters": [
           {
@@ -12732,7 +12732,7 @@
           },
           {
             "playerId": "11786",
-            "points": 0.0
+            "points": 18.0
           },
           {
             "playerId": "NO",
@@ -12777,7 +12777,7 @@
           "10859": 0.0,
           "11560": 6.4,
           "11586": 12.5,
-          "11786": 0.0,
+          "11786": 18.0,
           "12512": 4.0,
           "12526": 11.7,
           "12527": 18.7,
@@ -12898,7 +12898,7 @@
         "ownerId": "1395937838859579392",
         "ownerName": "knockando",
         "teamName": "Flota Oksywie",
-        "points": 60.0,
+        "points": 71.6,
         "customPoints": null,
         "starters": [
           {
@@ -12915,7 +12915,7 @@
           },
           {
             "playerId": "5947",
-            "points": 0.0
+            "points": 11.6
           },
           {
             "playerId": "6801",
@@ -12949,7 +12949,7 @@
           },
           {
             "playerId": "12490",
-            "points": 0.6
+            "points": 11.5
           },
           {
             "playerId": "5844",
@@ -12961,7 +12961,7 @@
           },
           {
             "playerId": "7588",
-            "points": 0.0
+            "points": 4.9
           },
           {
             "playerId": "9228",
@@ -12973,15 +12973,15 @@
           "11539": 0.0,
           "11584": 0.0,
           "11604": 10.0,
-          "12490": 0.6,
+          "12490": 11.5,
           "12534": 6.3,
           "5844": 2.4,
           "5850": 3.6,
           "5872": 0.0,
-          "5947": 0.0,
+          "5947": 11.6,
           "6801": 6.3,
           "6804": 13.2,
-          "7588": 0.0,
+          "7588": 4.9,
           "8138": 9.6,
           "9228": 13.28,
           "BAL": 11.0
@@ -13140,7 +13140,7 @@
         "bench": [
           {
             "playerId": "11533",
-            "points": 0.0
+            "points": 8.0
           },
           {
             "playerId": "11576",
@@ -13168,7 +13168,7 @@
           }
         ],
         "playersPoints": {
-          "11533": 0.0,
+          "11533": 8.0,
           "11576": 19.0,
           "11635": 5.2,
           "12481": 0.0,
@@ -13194,7 +13194,7 @@
         "ownerId": "1399409218053783552",
         "ownerName": "AgroplonGluszyna",
         "teamName": "Agroplon Gluszyna",
-        "points": 88.3,
+        "points": 95.5,
         "customPoints": null,
         "starters": [
           {
@@ -13215,7 +13215,7 @@
           },
           {
             "playerId": "6786",
-            "points": 0.0
+            "points": 7.2
           },
           {
             "playerId": "7694",
@@ -13257,7 +13257,7 @@
           },
           {
             "playerId": "7523",
-            "points": 0.96
+            "points": 12.64
           },
           {
             "playerId": "9753",
@@ -13273,11 +13273,11 @@
           "4866": 0.0,
           "5119": 10.0,
           "5967": 15.5,
-          "6786": 0.0,
+          "6786": 7.2,
           "6790": 20.0,
           "6794": 5.9,
           "6813": 11.5,
-          "7523": 0.96,
+          "7523": 12.64,
           "7694": -0.1,
           "9753": 0.0,
           "NYJ": 20.0
@@ -13291,12 +13291,12 @@
         "ownerId": "1398370307936354304",
         "ownerName": "PotegaWesiory",
         "teamName": "Potega Wesiory",
-        "points": 71.3,
+        "points": 89.58,
         "customPoints": null,
         "starters": [
           {
             "playerId": "3294",
-            "points": 0.0
+            "points": 17.88
           },
           {
             "playerId": "7594",
@@ -13312,7 +13312,7 @@
           },
           {
             "playerId": "9487",
-            "points": 0.0
+            "points": 0.4
           },
           {
             "playerId": "8131",
@@ -13354,7 +13354,7 @@
           },
           {
             "playerId": "8137",
-            "points": 0.0
+            "points": 21.3
           },
           {
             "playerId": "8228",
@@ -13369,7 +13369,7 @@
           "11566": 13.42,
           "12492": 16.1,
           "1466": 6.0,
-          "3294": 0.0,
+          "3294": 17.88,
           "4983": 10.0,
           "5859": 0.0,
           "7543": 5.7,
@@ -13377,10 +13377,10 @@
           "7594": 13.7,
           "7839": 13.0,
           "8131": 0.0,
-          "8137": 0.0,
+          "8137": 21.3,
           "8228": 3.1,
           "9224": 0.0,
-          "9487": 0.0,
+          "9487": 0.4,
           "9506": 18.9,
           "HOU": 11.0
         }
