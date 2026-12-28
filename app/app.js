@@ -592,7 +592,7 @@ function typerStatus() {
   const mine = set.filter(g => g.mine).length, hits = over.filter(g => g.winner === g.mine).length;
   const full = d.table.filter(t => t.team === d.team ? mine >= set.length : (t.rounds[r.id] || { picked: 0 }).picked >= set.length);
   return `<div class="box tst" id="ty-st">
-    <div class="tst-h"><b>${esc(r.name)}</b>${r.trial ? '<span class="pill">próba, poza rankingiem</span>' : ''}</div>
+    <div class="tst-h"><b>${esc(r.name)}</b>${r.trial ? '<span class="pill">ranking próbny</span>' : ''}</div>
     <div class="stats">
       <div class="stat"><b class="num">${mine} z ${set.length}</b><span>oddane typy</span></div>
       <div class="stat"><b class="num">${r.pts} pkt</b><span>za trafienie</span></div>
@@ -660,21 +660,33 @@ async function choose(g, abbr) {
   if (stop === 409 || stop === 401) loadTyper();
 }
 
-/* ranking i wyniki rund */
+/* ranking i wyniki rund; rundy próbne mają osobny ranking, który do pierwszego wyniku Wild Card jest na górze */
 function typerRanking() {
   const d = ty.data, counted = d.rounds.filter(r => !r.trial), trial = d.rounds.filter(r => r.trial);
   const row = (id, pos, val, unit, sub) => `<div class="rk ${id === d.team ? 'me' : ''}"><span class="pos">${pos}</span>${logo(mate(id))}<span class="nm"><b>${esc(mate(id).short)}</b>${sub ? `<span>${sub}</span>` : ''}</span><span class="rv num">${val}<small>${unit}</small></span></div>`;
-  const over = r => r.games.filter(g => g.winner).length, played = counted.reduce((s, r) => s + over(r), 0);
-  const start = counted[0].games.length ? dayFmt.format(Math.min(...counted[0].games.map(g => g.kickoff))) : '';
-  const main = played
-    ? `<div class="box">${d.table.map(t => row(t.team, t.pos, t.pts, odm(t.pts, 'punkt', 'punkty', 'punktów'), `trafione ${t.hits} z ${played}`)).join('')}</div>`
-    : `<div class="box tinfo"><b>Ranking rusza z rundą ${esc(counted[0].name)}</b><p>${start ? `Pierwszy mecz ${esc(start)}. ` : ''}${trial.length ? `${esc(trial.map(r => r.name).join(' i '))} są na próbę i nie liczą się do rankingu.` : ''}</p></div>`;
-  const done = d.rounds.filter(over).reverse().map(r => {
+  const points = n => odm(n, 'punkt', 'punkty', 'punktów');
+  const over = r => r.games.filter(g => g.winner).length, sum = list => list.reduce((s, r) => s + over(r), 0);
+  const played = sum(counted), tried = sum(trial);
+  const prices = `Punkty za trafienie: ${counted.map(r => `${esc(r.name)}&nbsp;${r.pts}`).join(', ')}`;
+  const done = list => list.filter(over).reverse().map(r => {
     const of = over(r), rows = d.table.map(t => ({ id: t.team, ...(t.rounds[r.id] || { picked: 0, hits: 0 }) })).sort((a, b) => b.hits - a.hits || b.picked - a.picked || a.id - b.id);
     return `<div class="sec"><h2>${esc(r.name)}</h2><p>${r.games.some(g => g.state !== 'post') ? `Po ${of} z ${r.games.length} meczów` : 'Wszystkie mecze zakończone'}${r.trial ? ', runda próbna' : ''}</p></div>
       <div class="box">${rows.map(x => row(x.id, 1 + rows.filter(y => y.hits > x.hits).length, x.hits, `z ${of}`, !x.picked ? 'bez typów' : r.trial ? '' : `+${x.hits * r.pts} pkt`)).join('')}</div>`;
   }).join('');
-  return `<div class="sec"><h2>Ranking</h2><p>Punkty za trafienie: ${counted.map(r => `${esc(r.name)} ${r.pts}`).join(', ')}</p></div>${main}${done}`;
+  let test = '';
+  if (trial.length) {
+    const rows = d.table.map(t => {
+      const x = { id: t.team, picked: 0, hits: 0, pts: 0 };
+      for (const r of trial) { const y = t.rounds[r.id]; if (y) { x.picked += y.picked; x.hits += y.hits; x.pts += y.hits * r.pts; } }
+      return x;
+    }).sort((a, b) => b.pts - a.pts || b.picked - a.picked || a.id - b.id);
+    test = `<div class="sec"><h2>Ranking próbny</h2><p>${esc(trial.map(r => r.name).join(' i '))}, ${trial[0].pts} ${points(trial[0].pts)} za trafienie</p></div>
+      <div class="box">${rows.map(x => row(x.id, tried ? 1 + rows.filter(y => y.pts > x.pts).length : '', x.pts, points(x.pts), tried ? `trafione ${x.hits} z ${tried}` : `oddane typy: ${x.picked}`)).join('')}</div>`;
+  }
+  if (played) return `<div class="sec"><h2>Ranking</h2><p>${prices}</p></div>
+    <div class="box">${d.table.map(t => row(t.team, t.pos, t.pts, points(t.pts), `trafione ${t.hits} z ${played}`)).join('')}</div>${done(counted)}${test}${done(trial)}`;
+  const start = counted[0].games.length ? `Pierwszy mecz ${esc(dayFmt.format(Math.min(...counted[0].games.map(g => g.kickoff))))}. ` : '';
+  return `${test}<div class="box tinfo"><b>Właściwy ranking rusza z rundą ${esc(counted[0].name)}</b><p>${start}${prices}.</p></div>${done(trial)}`;
 }
 
 /* powiadomienia na telefonie */
