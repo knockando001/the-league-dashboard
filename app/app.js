@@ -436,14 +436,301 @@ function rekordy() {
 }
 
 /* ---------- TYPER ---------- */
+/* Typowanie meczów NFL. Typy, wyniki i powiadomienia trzyma osobny serwer na Cloudflare,
+   jego adres jest w app.html, w znaczniku meta "typer". */
+const TYPER_URL = (document.querySelector('meta[name="typer"]') || {}).content || '';
+const ty = { code: store.get('tl-typer-kod') || '', data: null, sig: '', round: null, skew: 0, at: 0, timer: 0, rev: 0, saving: 0, linked: false, device: null, note: '' };
+const odm = (n, one, few, many) => n === 1 ? one : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? few : many;
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const hourFmt = new Intl.DateTimeFormat('pl-PL', { hour: 'numeric', minute: '2-digit' });
+const nflLogo = abbr => `https://a.espncdn.com/combiner/i?img=/i/teamlogos/nfl/500-dark/${encodeURIComponent(abbr.toLowerCase())}.png&w=80&h=80`;
+const mate = id => state.stats ? team(id) : { short: 'Drużyna ' + id, franchiseId: id };
+const onTyper = () => location.hash.split('/')[0] === '#typer';
+const isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+async function typerCall(method, path, body) {
+  const r = await fetch(TYPER_URL + path, {
+    method, cache: 'no-store',
+    headers: { authorization: 'Bearer ' + ty.code, ...(body ? { 'content-type': 'application/json' } : {}) },
+    body: body ? JSON.stringify(body) : undefined
+  });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(d.error || 'serwer'), { status: r.status });
+  return d;
+}
+
 function typer() {
-  setTab('typer'); setHead('Typer', 'Playoffy 2026');
-  view.innerHTML = `<div class="box soon">
-    <div class="big">🏆</div>
-    <h2>Już wkrótce</h2>
-    <p>Typowanie playoffów ruszy, gdy poznamy czwórkę. Każdy typuje mecze, a wspólny ranking pokaże, kto z was zna tę ligę najlepiej.</p>
-    <span class="tag">Start po week ${state.stats ? state.stats.regularSeasonEnd : 13}</span>
+  setTab('typer'); setHead('Typer', 'Mecze NFL');
+  if (!TYPER_URL) {
+    view.innerHTML = `<div class="box soon"><div class="big">🏈</div><h2>Już wkrótce</h2><p>Typowanie meczów NFL. Każda drużyna wskazuje zwycięzców, a ranking pokaże, kto z was zna NFL najlepiej.</p></div>`;
+    return;
+  }
+  if (!ty.code) return typerLogin();
+  if (ty.data) drawTyper(); else view.innerHTML = '<p class="empty">Wczytuję…</p>';
+  if (Date.now() - ty.at > 15000) loadTyper();
+}
+
+/* wejście kodem drużyny */
+function typerLogin(msg = '') {
+  view.innerHTML = `<form class="box soon tlog" id="ty-log">
+    <div class="big">🏈</div>
+    <h2>Typuj mecze NFL</h2>
+    <p>Wskazujesz zwycięzcę każdego meczu, a ranking pokaże, kto z was zna NFL najlepiej.</p>
+    <label for="ty-code">Kod drużyny</label>
+    <input id="ty-code" type="text" maxlength="12" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <button class="btn" type="submit">Wejdź</button>
+    <p class="tmsg" id="ty-msg" role="status">${esc(msg)}</p>
+    <p class="hint">Kod dostaniesz od Saszy. ${isIos && !standalone() ? 'Na iPhonie najpierw dodaj appkę do ekranu początkowego i wpisz kod w appce otwartej z ikonki.' : 'Wpisujesz go tylko raz.'}</p>
+  </form>`;
+  const form = document.getElementById('ty-log'), input = document.getElementById('ty-code'), say = document.getElementById('ty-msg'), btn = form.querySelector('.btn');
+  form.onsubmit = async e => {
+    e.preventDefault();
+    const code = input.value.toUpperCase().replace(/[^A-Z]/g, '');
+    if (code.length !== 6) { say.textContent = 'Kod ma 6 liter.'; return; }
+    ty.code = code; btn.disabled = true; say.textContent = 'Sprawdzam…';
+    try { await fetchTyper(); }
+    catch (err) {
+      ty.code = ''; btn.disabled = false;
+      say.textContent = err.status === 401 ? 'Nie ma takiego kodu. Sprawdź litery.' : 'Serwer nie odpowiada. Spróbuj za chwilę.';
+      return;
+    }
+    store.set('tl-typer-kod', code);
+    if (onTyper()) { drawTyper(); scrollTo(0, 0); }
+    planTyper();
+  };
+}
+async function typerLogout() {
+  if (!confirm('Zmienić drużynę na tym telefonie? Kod trzeba będzie wpisać ponownie.')) return;
+  if (ty.device) await typerCall('DELETE', '/push', { endpoint: ty.device.endpoint }).catch(() => {});
+  forgetTyper(); typerLogin(); scrollTo(0, 0);
+}
+function forgetTyper() {
+  clearTimeout(ty.timer); store.set('tl-typer-kod', '');
+  Object.assign(ty, { code: '', data: null, sig: '', at: 0, linked: false, note: '' });
+}
+
+/* pobieranie: przy wejściu, po powrocie do appki, o godzinie rozpoczęcia meczu i co minutę, gdy mecze trwają */
+async function fetchTyper() {
+  const rev = ty.rev;
+  const [d, sub] = await Promise.all([typerCall('GET', '/state'), ty.linked ? null : currentSub()]);
+  if (rev !== ty.rev || ty.saving) return null;   // w trakcie pobierania zmienił się typ, więc te dane są już nieaktualne
+  ty.data = d; ty.skew = d.now - Date.now(); ty.at = Date.now();
+  if (!ty.linked) linkDevice(sub);
+  const sig = JSON.stringify({ ...d, now: 0 }), changed = sig !== ty.sig;
+  ty.sig = sig;
+  return changed;
+}
+async function loadTyper() {
+  clearTimeout(ty.timer);
+  let changed;
+  try {
+    changed = await fetchTyper();
+    if (changed === null) { ty.timer = setTimeout(loadTyper, 1500); return; }
+  } catch (e) {
+    if (e.status === 401) { forgetTyper(); if (onTyper()) typerLogin('Ten kod już nie działa. Poproś Saszę o nowy.'); return; }
+    if (ty.data) { planTyper(); return; }
+    if (!onTyper()) return;
+    view.innerHTML = `<div class="box soon"><h2>Serwer nie odpowiada</h2><p>Zapisane typy są bezpieczne. Sprawdź internet i spróbuj jeszcze raz.</p><button class="btn" id="ty-again">Spróbuj ponownie</button></div>`;
+    document.getElementById('ty-again').onclick = () => { view.innerHTML = '<p class="empty">Wczytuję…</p>'; loadTyper(); };
+    return;
+  }
+  if (onTyper() && (changed || !document.getElementById('ty-seg'))) drawTyper();
+  planTyper();
+}
+const srvNow = () => Date.now() + ty.skew;
+function planTyper() {
+  clearTimeout(ty.timer);
+  const now = srvNow(), games = ty.data.rounds.flatMap(r => r.games);
+  const live = games.some(g => g.state === 'in' || (g.state === 'pre' && g.timeOk && g.kickoff <= now));
+  const next = Math.min(...games.filter(g => g.state === 'pre' && g.timeOk && g.kickoff > now).map(g => g.kickoff - now + 1500), 30 * 60000);
+  ty.timer = setTimeout(() => { if (onTyper() && !document.hidden) loadTyper(); }, live ? 60000 : next);
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden && onTyper() && ty.code && Date.now() - ty.at > 15000) loadTyper(); });
+
+/* rysowanie */
+const hasPair = g => g.away.abbr && g.home.abbr;
+const canPick = g => g.open && (!g.timeOk || g.kickoff > srvNow());
+
+function drawTyper() {
+  const arg = location.hash.split('/')[1], rank = arg === 'ranking';
+  view.innerHTML = `<div class="seg" id="ty-seg"><a href="#typer" class="${rank ? '' : 'on'}">Typy</a><a href="#typer/ranking" class="${rank ? 'on' : ''}">Ranking</a></div>${rank ? typerRanking() : typerPicks(arg)}`;
+  // przewijamy tylko pasek rund, żeby odświeżenie wyników nie ruszało strony
+  const on = view.querySelector('.chip.on');
+  if (on) { const bar = on.parentElement; bar.scrollLeft += on.getBoundingClientRect().left - bar.getBoundingClientRect().left - (bar.clientWidth - on.offsetWidth) / 2; }
+  view.querySelectorAll('.gm').forEach(el => {
+    const g = ty.round.games.find(x => x.id === el.dataset.g);
+    el.querySelectorAll('.gs').forEach(b => b.onclick = () => choose(g, b.dataset.p));
+  });
+  const click = (id, fn) => { const el = document.getElementById(id); if (el) el.onclick = fn; };
+  click('ty-out', typerLogout);
+  click('ty-push', pushOn); click('ty-push2', pushOn); click('ty-push-off', pushOff);
+  click('ty-push-x', () => { ty.note = ''; store.set('tl-typer-push-ukryj', '1'); document.getElementById('ty-push-bar').remove(); });
+}
+
+function typerPicks(arg) {
+  const d = ty.data, rounds = d.rounds;
+  const r = ty.round = rounds.find(x => x.id === arg) || rounds.find(x => x.games.some(g => g.state !== 'post')) || rounds[rounds.length - 1];
+  const chips = rounds.map(x => `<a class="chip ${x === r ? 'on' : ''}" href="#typer/${x.id}" style="text-decoration:none">${esc(x.name)}</a>`).join('');
+  const set = r.games.filter(hasPair), rest = r.games.length - set.length;
+  let body;
+  if (!set.length) {
+    const first = r.games.length ? `Pierwszy mecz ${dayFmt.format(Math.min(...r.games.map(g => g.kickoff)))}. ` : '';
+    body = `<div class="box tinfo"><b>Pary nie są jeszcze znane</b><p>${esc(first)}Typowanie otworzy się, gdy tylko poznamy drużyny.</p></div>`;
+  } else {
+    const days = new Map();
+    for (const g of set) {
+      const k = g.timeOk ? cap(dateLong.format(g.kickoff)) : 'Godziny jeszcze nieznane';
+      days.set(k, (days.get(k) || '') + gameCard(g));
+    }
+    body = typerStatus() + [...days].map(([k, h]) => `<h3 class="gday">${esc(k)}</h3>${h}`).join('') + (rest ? `<p class="mnote">Bez znanych par: ${rest} ${meczy(rest)}.</p>` : '');
+  }
+  return `<div class="chips">${chips}</div>${pushBar()}${body}${typerSettings()}`;
+}
+
+function typerStatus() {
+  const d = ty.data, r = ty.round, set = r.games.filter(hasPair), over = set.filter(g => g.winner);
+  const mine = set.filter(g => g.mine).length, hits = over.filter(g => g.winner === g.mine).length;
+  const full = d.table.filter(t => t.team === d.team ? mine >= set.length : (t.rounds[r.id] || { picked: 0 }).picked >= set.length);
+  return `<div class="box tst" id="ty-st">
+    <div class="tst-h"><b>${esc(r.name)}</b>${r.trial ? '<span class="pill">próba, poza rankingiem</span>' : ''}</div>
+    <div class="stats">
+      <div class="stat"><b class="num">${mine} z ${set.length}</b><span>oddane typy</span></div>
+      <div class="stat"><b class="num">${r.pts} pkt</b><span>za trafienie</span></div>
+      <div class="stat"><b class="num">${over.length ? `${hits} z ${over.length}` : 0}</b><span>trafione</span></div>
+    </div>
+    ${set.some(canPick) ? '<p>Typ zmienisz do rozpoczęcia meczu. Typy innych zobaczysz, gdy mecz się zacznie.</p>' : ''}
+    ${full.length ? `<p class="tfull">Komplet typów: ${full.map(t => fan(t.team)).join('')}</p>` : ''}
   </div>`;
+}
+
+const fan = id => `<img class="logo ${+id === ty.data.team ? 'me' : ''}" src="logos/${esc(mate(id).franchiseId)}.png" alt="${esc(mate(id).short)}" title="${esc(mate(id).short)}">`;
+function pickNote(g) {
+  if (canPick(g)) return g.note ? `<span class="bad">${esc(g.note)}</span>` : g.busy ? 'zapisuję…' : g.mine ? '<span class="good">✓ zapisane</span>' : 'wskaż zwycięzcę';
+  if (g.state !== 'post') return g.mine ? `Twój typ: ${esc((g.mine === g.away.abbr ? g.away : g.home).name)}` : 'bez Twojego typu';
+  if (!g.winner) return 'bez punktów';
+  if (g.winner === 'TIE') return 'remis, bez punktów';
+  return !g.mine ? 'bez Twojego typu' : g.winner === g.mine ? `<span class="good">✓ trafione, +${ty.round.pts} pkt</span>` : '<span class="bad">✗ pudło</span>';
+}
+function gameCard(g) {
+  const can = canPick(g), over = g.state === 'post';
+  const when = can ? (g.timeOk ? hourFmt.format(g.kickoff) : 'godzina wkrótce')
+    : over ? (g.winner ? `Koniec${g.info ? ', ' + esc(g.info) : ''}` : cap(esc(g.info || 'bez wyniku')))
+    : `<span class="live">na żywo</span>${g.info ? ' ' + esc(g.info) : ''}`;
+  const side = (s, home) => {
+    const me = g.mine === s.abbr, won = g.winner === s.abbr;
+    const cls = ['gs', me && 'me', g.winner && g.winner !== 'TIE' && !won && 'lost', me && g.winner && g.winner !== 'TIE' && (won ? 'hit' : 'miss')].filter(Boolean).join(' ');
+    return `<button type="button" class="${cls}" data-p="${esc(s.abbr)}" aria-pressed="${me}" ${can ? '' : 'disabled'}><img src="${nflLogo(s.abbr)}" alt="" loading="lazy"><span class="gn"><b>${esc(s.name)}</b>${can || s.pts == null ? `<small>${esc(s.rec)}${home && !ty.round.neutral ? ' · dom' : ''}</small>` : `<span class="gp num">${s.pts}</span>`}</span></button>`;
+  };
+  let fans = '';
+  if (g.picks) {
+    const who = s => ty.data.table.map(t => t.team).sort((a, b) => a - b).filter(id => g.picks[id] === s.abbr).map(fan).join('');
+    const none = ty.data.table.filter(t => !g.picks[t.team]).map(t => mate(t.team).short);
+    fans = `<div class="gf"><span>${who(g.away)}</span><span>${who(g.home)}</span></div>${none.length && none.length < ty.data.table.length ? `<p class="gnone">Bez typu: ${esc(none.join(', '))}</p>` : ''}`;
+  }
+  return `<div class="box gm" data-g="${esc(g.id)}"><div class="gt"><span>${when}</span><span class="gr">${pickNote(g)}</span></div><div class="gpair">${side(g.away)}${side(g.home, true)}</div>${fans}</div>`;
+}
+
+/* zapis typu od razu po stuknięciu; szybka zmiana zdania wysyła na końcu ostatni wybór */
+function paintPick(g) {
+  const el = view.querySelector(`.gm[data-g="${g.id}"]`);
+  if (!el) return;
+  el.querySelectorAll('.gs').forEach(b => { const me = b.dataset.p === g.mine; b.classList.toggle('me', me); b.setAttribute('aria-pressed', me); });
+  el.querySelector('.gr').innerHTML = pickNote(g);
+  const st = document.getElementById('ty-st'); if (st) st.outerHTML = typerStatus();
+}
+async function choose(g, abbr) {
+  if (!canPick(g)) return loadTyper();
+  if (abbr === g.mine) return;
+  if (g.saved === undefined) g.saved = g.mine;
+  g.mine = abbr; g.note = '';
+  if (g.busy) return paintPick(g);
+  g.busy = true; ty.saving++; ty.rev++;
+  paintPick(g);
+  let stop = 0;
+  while (!stop && g.mine !== g.saved) {
+    const want = g.mine;
+    try { await typerCall('POST', '/pick', { game: g.id, pick: want }); g.saved = want; }
+    catch (e) {
+      stop = e.status || 1; g.mine = g.saved;
+      g.note = stop === 409 ? 'mecz już trwa, typ bez zmian' : 'nie zapisano, spróbuj jeszcze raz';
+    }
+  }
+  g.busy = false; ty.saving--; ty.rev++;
+  paintPick(g);
+  if (stop === 409 || stop === 401) loadTyper();
+}
+
+/* ranking i wyniki rund */
+function typerRanking() {
+  const d = ty.data, counted = d.rounds.filter(r => !r.trial), trial = d.rounds.filter(r => r.trial);
+  const row = (id, pos, val, unit, sub) => `<div class="rk ${id === d.team ? 'me' : ''}"><span class="pos">${pos}</span>${logo(mate(id))}<span class="nm"><b>${esc(mate(id).short)}</b>${sub ? `<span>${sub}</span>` : ''}</span><span class="rv num">${val}<small>${unit}</small></span></div>`;
+  const over = r => r.games.filter(g => g.winner).length, played = counted.reduce((s, r) => s + over(r), 0);
+  const start = counted[0].games.length ? dayFmt.format(Math.min(...counted[0].games.map(g => g.kickoff))) : '';
+  const main = played
+    ? `<div class="box">${d.table.map(t => row(t.team, t.pos, t.pts, odm(t.pts, 'punkt', 'punkty', 'punktów'), `trafione ${t.hits} z ${played}`)).join('')}</div>`
+    : `<div class="box tinfo"><b>Ranking rusza z rundą ${esc(counted[0].name)}</b><p>${start ? `Pierwszy mecz ${esc(start)}. ` : ''}${trial.length ? `${esc(trial.map(r => r.name).join(' i '))} są na próbę i nie liczą się do rankingu.` : ''}</p></div>`;
+  const done = d.rounds.filter(over).reverse().map(r => {
+    const of = over(r), rows = d.table.map(t => ({ id: t.team, ...(t.rounds[r.id] || { picked: 0, hits: 0 }) })).sort((a, b) => b.hits - a.hits || b.picked - a.picked || a.id - b.id);
+    return `<div class="sec"><h2>${esc(r.name)}</h2><p>${r.games.some(g => g.state !== 'post') ? `Po ${of} z ${r.games.length} meczów` : 'Wszystkie mecze zakończone'}${r.trial ? ', runda próbna' : ''}</p></div>
+      <div class="box">${rows.map(x => row(x.id, 1 + rows.filter(y => y.hits > x.hits).length, x.hits, `z ${of}`, !x.picked ? 'bez typów' : r.trial ? '' : `+${x.hits * r.pts} pkt`)).join('')}</div>`;
+  }).join('');
+  return `<div class="sec"><h2>Ranking</h2><p>Punkty za trafienie: ${counted.map(r => `${esc(r.name)} ${r.pts}`).join(', ')}</p></div>${main}${done}`;
+}
+
+/* powiadomienia na telefonie */
+const keyBytes = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const sameKey = sub => { const k = sub.options && sub.options.applicationServerKey; return !k || String(new Uint8Array(k)) === String(keyBytes(ty.data.pushKey)); };
+function pushState() {
+  if (!('serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window)) return isIos && !standalone() ? 'ikona' : 'brak';
+  if (Notification.permission === 'denied') return 'blokada';
+  return ty.device ? 'on' : 'off';
+}
+const PUSH_TEXT = {
+  on: 'Włączone na tym telefonie', off: 'Przypomnienia o typach i wyniki rund',
+  blokada: 'Zablokowane w ustawieniach telefonu. Zezwól na nie dla The League i otwórz appkę ponownie.',
+  ikona: 'Na iPhonie działają w appce otwartej z ikonki. Dodaj ją do ekranu początkowego.', brak: 'Ta przeglądarka ich nie obsługuje.'
+};
+function pushBar() {
+  const s = pushState();
+  if (!ty.note && (s !== 'off' || store.get('tl-typer-push-ukryj'))) return '';
+  return `<div class="install" id="ty-push-bar"><div><b>${ty.note ? 'Powiadomienia' : 'Włącz powiadomienia'}</b><p>${esc(ty.note || 'Przypomnimy o brakujących typach i podamy wyniki rundy. Nic w nocy.')}</p>${s === 'off' ? '<button class="btn sm" id="ty-push">Włącz</button>' : ''}</div><button class="x" aria-label="Ukryj" id="ty-push-x">×</button></div>`;
+}
+function typerSettings() {
+  const s = pushState(), me = mate(ty.data.team), text = PUSH_TEXT[s];
+  return `<div class="sec"><h2>Ustawienia</h2></div><div class="box tset">
+    <div class="tr">${logo(me)}<span><b>${esc(me.short)}</b><span>Twoja drużyna w typerze</span></span><button class="lnk" id="ty-out">Zmień</button></div>
+    <div class="tr"><span class="aw">🔔</span><span><b>Powiadomienia</b><span>${esc(ty.note || text)}</span></span>${s === 'on' ? '<button class="lnk" id="ty-push-off">Wyłącz</button>' : s === 'off' ? '<button class="lnk" id="ty-push2">Włącz</button>' : ''}</div>
+  </div>`;
+}
+async function currentSub() {
+  try { const reg = await navigator.serviceWorker.getRegistration(); return (reg && await reg.pushManager.getSubscription()) || null; } catch { return null; }
+}
+// telefon z włączonymi powiadomieniami przypisujemy do drużyny po cichu, raz na otwarcie appki
+function linkDevice(sub) {
+  ty.linked = true;
+  ty.device = sub && sameKey(sub) ? sub : null;
+  if (ty.device) typerCall('POST', '/push', { sub: sub.toJSON(), quiet: true }).catch(() => {});
+}
+async function pushOn(e) {
+  e.currentTarget.disabled = true; ty.note = '';
+  try {
+    const consent = await Notification.requestPermission();
+    if (consent !== 'granted') ty.note = consent === 'denied' ? PUSH_TEXT.blokada : 'Bez Twojej zgody telefon ich nie pokaże.';
+    else {
+      const reg = await Promise.race([navigator.serviceWorker.ready, new Promise((_, no) => setTimeout(no, 8000))]);
+      let sub = await reg.pushManager.getSubscription();
+      if (sub && !sameKey(sub)) { await sub.unsubscribe(); sub = null; }
+      sub = sub || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes(ty.data.pushKey) });
+      await typerCall('POST', '/push', { sub: sub.toJSON() });
+      ty.device = sub;
+    }
+  } catch { ty.note = 'Nie udało się włączyć. Spróbuj jeszcze raz.'; }
+  if (onTyper() && ty.data) drawTyper();
+}
+async function pushOff() {
+  const sub = ty.device; ty.device = null; ty.note = '';
+  try { await typerCall('DELETE', '/push', { endpoint: sub.endpoint }); await sub.unsubscribe(); } catch {}
+  if (onTyper() && ty.data) drawTyper();
 }
 
 /* ---------- routing ---------- */
@@ -473,5 +760,14 @@ Promise.allSettled([getJSON('data/stats.json'), getJSON('posts/index.json')]).th
   render();
 });
 
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('app-sw.js', { scope: './app' }).catch(() => {});
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('app-sw.js', { scope: './app' }).catch(() => {});
+  // stuknięte powiadomienie otwiera właściwą zakładkę, także gdy appka już działa w tle
+  navigator.serviceWorker.addEventListener('message', e => {
+    const hash = e.data && e.data.hash;
+    if (!hash) return;
+    ty.at = 0;
+    if (location.hash === hash) render(); else location.hash = hash;
+  });
+}
 })();
