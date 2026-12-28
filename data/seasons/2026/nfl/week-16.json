@@ -1,29 +1,9 @@
 {
-  "generatedAt": "2026-12-27T23:32:36.125111+00:00",
+  "generatedAt": "2026-12-28T01:30:10.824298+00:00",
   "season": 2026,
   "week": 16,
   "complete": false,
   "games": [
-    {
-      "espnId": "401873152",
-      "name": "TEN @ LV",
-      "kickoff": "2026-12-27T21:05Z",
-      "home": "LV",
-      "away": "TEN",
-      "homeScore": 16,
-      "awayScore": 3,
-      "final": false
-    },
-    {
-      "espnId": "401873153",
-      "name": "SF @ KC",
-      "kickoff": "2026-12-27T21:25Z",
-      "home": "KC",
-      "away": "SF",
-      "homeScore": 13,
-      "awayScore": 6,
-      "final": false
-    },
     {
       "espnId": "401873146",
       "name": "TB @ ATL",
@@ -82,6 +62,26 @@
       "away": "CLE",
       "homeScore": 23,
       "awayScore": 20,
+      "final": true
+    },
+    {
+      "espnId": "401873152",
+      "name": "TEN @ LV",
+      "kickoff": "2026-12-27T21:05Z",
+      "home": "LV",
+      "away": "TEN",
+      "homeScore": 16,
+      "awayScore": 10,
+      "final": true
+    },
+    {
+      "espnId": "401873153",
+      "name": "SF @ KC",
+      "kickoff": "2026-12-27T21:25Z",
+      "home": "KC",
+      "away": "SF",
+      "homeScore": 20,
+      "awayScore": 9,
       "final": true
     },
     {
@@ -436,9 +436,19 @@
       "opponent": "TEN",
       "date": "2026-12-27"
     },
+    "11533": {
+      "team": "DAL",
+      "opponent": "JAX",
+      "date": "2026-12-27"
+    },
     "11576": {
       "team": "NYJ",
       "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "12490": {
+      "team": "JAX",
+      "opponent": "DAL",
       "date": "2026-12-27"
     },
     "12506": {
@@ -496,6 +506,11 @@
       "opponent": "BAL",
       "date": "2026-12-27"
     },
+    "3294": {
+      "team": "DAL",
+      "opponent": "JAX",
+      "date": "2026-12-27"
+    },
     "4046": {
       "team": "KC",
       "opponent": "SF",
@@ -516,6 +531,16 @@
       "opponent": "CAR",
       "date": "2026-12-27"
     },
+    "5947": {
+      "team": "JAX",
+      "opponent": "DAL",
+      "date": "2026-12-27"
+    },
+    "7588": {
+      "team": "DAL",
+      "opponent": "JAX",
+      "date": "2026-12-27"
+    },
     "7594": {
       "team": "CAR",
       "opponent": "PIT",
@@ -524,6 +549,11 @@
     "8146": {
       "team": "NYJ",
       "opponent": "NE",
+      "date": "2026-12-27"
+    },
+    "9487": {
+      "team": "JAX",
+      "opponent": "DAL",
       "date": "2026-12-27"
     },
     "NYJ": {
@@ -541,6 +571,11 @@
       "opponent": "TEN",
       "date": "2026-12-27"
     },
+    "11786": {
+      "team": "JAX",
+      "opponent": "DAL",
+      "date": "2026-12-27"
+    },
     "12499": {
       "team": "TEN",
       "opponent": "LV",
@@ -549,6 +584,11 @@
     "13287": {
       "team": "ARI",
       "opponent": "NO",
+      "date": "2026-12-27"
+    },
+    "6786": {
+      "team": "DAL",
+      "opponent": "JAX",
       "date": "2026-12-27"
     },
     "7553": {
@@ -599,6 +639,11 @@
     "5012": {
       "team": "BAL",
       "opponent": "CLE",
+      "date": "2026-12-27"
+    },
+    "7523": {
+      "team": "JAX",
+      "opponent": "DAL",
       "date": "2026-12-27"
     },
     "7694": {
@@ -654,6 +699,11 @@
     "7543": {
       "team": "NO",
       "opponent": "ARI",
+      "date": "2026-12-27"
+    },
+    "8137": {
+      "team": "DAL",
+      "opponent": "JAX",
       "date": "2026-12-27"
     },
     "9228": {

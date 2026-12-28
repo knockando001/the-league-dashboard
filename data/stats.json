@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:32:36.223795+00:00",
+ "generatedAt": "2026-12-28T01:30:10.936200+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 16,
@@ -11305,7 +11305,7 @@
      "name": "Cam Ward",
      "position": "QB",
      "rosterId": 6,
-     "startedPoints": 41.24,
+     "startedPoints": 43.8,
      "starts": 3,
      "weekPoints": 20.54,
      "type": "free_agent",
@@ -12071,19 +12071,69 @@
      "matchupId": 1,
      "teams": [
       {
+       "rosterId": 1,
+       "points": 76.66,
+       "optimal": 89.16,
+       "coach": 0.8598,
+       "benchPoints": 40.1,
+       "timeline": [
+        0.0,
+        12.46,
+        12.46,
+        41.16,
+        76.66,
+        76.66,
+        76.66
+       ],
+       "topStarters": [
+        {
+         "playerId": "12527",
+         "name": "Ashton Jeanty",
+         "position": "RB",
+         "points": 18.7
+        },
+        {
+         "playerId": "NO",
+         "name": "New Orleans Saints",
+         "position": "DEF",
+         "points": 17.0
+        },
+        {
+         "playerId": "8151",
+         "name": "Kenneth Walker III",
+         "position": "RB",
+         "points": 14.1
+        }
+       ],
+       "topBench": [
+        {
+         "playerId": "TB",
+         "name": "Tampa Bay Buccaneers",
+         "position": "DEF",
+         "points": 13.0
+        },
+        {
+         "playerId": "11586",
+         "name": "Blake Corum",
+         "position": "RB",
+         "points": 12.5
+        }
+       ]
+      },
+      {
        "rosterId": 4,
-       "points": 73.08,
-       "optimal": 95.08,
-       "coach": 0.7686,
+       "points": 70.96,
+       "optimal": 90.56,
+       "coach": 0.7836,
        "benchPoints": 49.3,
        "timeline": [
         0.0,
         30.1,
         48.4,
         67.62,
-        73.08,
-        73.08,
-        73.08
+        70.96,
+        70.96,
+        70.96
        ],
        "topStarters": [
         {
@@ -12119,62 +12169,12 @@
          "points": 11.0
         }
        ]
-      },
-      {
-       "rosterId": 1,
-       "points": 66.46,
-       "optimal": 78.96,
-       "coach": 0.8417,
-       "benchPoints": 43.1,
-       "timeline": [
-        0.0,
-        12.46,
-        12.46,
-        41.16,
-        66.46,
-        66.46,
-        66.46
-       ],
-       "topStarters": [
-        {
-         "playerId": "NO",
-         "name": "New Orleans Saints",
-         "position": "DEF",
-         "points": 17.0
-        },
-        {
-         "playerId": "12527",
-         "name": "Ashton Jeanty",
-         "position": "RB",
-         "points": 16.9
-        },
-        {
-         "playerId": "12526",
-         "name": "Tetairoa McMillan",
-         "position": "WR",
-         "points": 11.7
-        }
-       ],
-       "topBench": [
-        {
-         "playerId": "TB",
-         "name": "Tampa Bay Buccaneers",
-         "position": "DEF",
-         "points": 13.0
-        },
-        {
-         "playerId": "11586",
-         "name": "Blake Corum",
-         "position": "RB",
-         "points": 12.5
-        }
-       ]
       }
      ],
      "winner": null,
-     "leader": 4,
-     "margin": 6.62,
-     "total": 139.54
+     "leader": 1,
+     "margin": 5.7,
+     "total": 147.62
     },
     {
      "matchupId": 2,
@@ -12231,18 +12231,18 @@
       },
       {
        "rosterId": 6,
-       "points": 77.54,
-       "optimal": 88.74,
-       "coach": 0.8738,
-       "benchPoints": 17.1,
+       "points": 88.3,
+       "optimal": 99.5,
+       "coach": 0.8874,
+       "benchPoints": 18.06,
        "timeline": [
         0.0,
         20.0,
         37.4,
         67.3,
-        77.54,
-        77.54,
-        77.54
+        88.3,
+        88.3,
+        88.3
        ],
        "topStarters": [
         {
@@ -12258,10 +12258,10 @@
          "points": 20.0
         },
         {
-         "playerId": "6813",
-         "name": "Jonathan Taylor",
+         "playerId": "5967",
+         "name": "Tony Pollard",
          "position": "RB",
-         "points": 11.5
+         "points": 15.5
         }
        ],
        "topBench": [
@@ -12282,8 +12282,8 @@
      ],
      "winner": null,
      "leader": 2,
-     "margin": 12.84,
-     "total": 167.92
+     "margin": 2.08,
+     "total": 178.68
     },
     {
      "matchupId": 3,
@@ -12343,7 +12343,7 @@
        "points": 75.76,
        "optimal": 79.46,
        "coach": 0.9534,
-       "benchPoints": 19.6,
+       "benchPoints": 25.14,
        "timeline": [
         14.06,
         36.96,
@@ -12375,16 +12375,16 @@
        ],
        "topBench": [
         {
+         "playerId": "4046",
+         "name": "Patrick Mahomes",
+         "position": "QB",
+         "points": 12.84
+        },
+        {
          "playerId": "12474",
          "name": "Woody Marks",
          "position": "RB",
          "points": 7.9
-        },
-        {
-         "playerId": "4046",
-         "name": "Patrick Mahomes",
-         "position": "QB",
-         "points": 7.3
         }
        ]
       }
@@ -12449,18 +12449,18 @@
       },
       {
        "rosterId": 3,
-       "points": 54.5,
-       "optimal": 64.18,
-       "coach": 0.8492,
-       "benchPoints": 25.28,
+       "points": 60.0,
+       "optimal": 71.68,
+       "coach": 0.8371,
+       "benchPoints": 27.88,
        "timeline": [
         0.0,
         32.7,
         39.0,
         50.0,
-        54.5,
-        54.5,
-        54.5
+        60.0,
+        60.0,
+        60.0
        ],
        "topStarters": [
         {
@@ -12476,10 +12476,10 @@
          "points": 11.0
         },
         {
-         "playerId": "8138",
-         "name": "James Cook III",
-         "position": "RB",
-         "points": 9.6
+         "playerId": "11604",
+         "name": "Brock Bowers",
+         "position": "TE",
+         "points": 10.0
         }
        ],
        "topBench": [
@@ -12493,15 +12493,15 @@
          "playerId": "10229",
          "name": "Rashee Rice",
          "position": "WR",
-         "points": 9.6
+         "points": 11.6
         }
        ]
       }
      ],
      "winner": null,
      "leader": 7,
-     "margin": 16.8,
-     "total": 125.8
+     "margin": 11.3,
+     "total": 131.3
     }
    ],
    "awards": {
@@ -12513,7 +12513,7 @@
     "lowScore": {
      "rosterId": 3,
      "team": "Flota Oksywie",
-     "points": 54.5
+     "points": 60.0
     },
     "bestCoach": {
      "rosterId": 8,
@@ -12596,8 +12596,8 @@
    },
    "allPlay": {
     "1": [
-     1,
-     6,
+     4,
+     3,
      0
     ],
     "2": [
@@ -12611,18 +12611,18 @@
      0
     ],
     "4": [
-     3,
-     4,
+     1,
+     6,
      0
     ],
     "5": [
-     6,
-     1,
+     5,
+     2,
      0
     ],
     "6": [
-     5,
-     2,
+     6,
+     1,
      0
     ],
     "7": [
@@ -12631,8 +12631,8 @@
      0
     ],
     "8": [
-     4,
      3,
+     4,
      0
     ]
    }
@@ -13374,7 +13374,7 @@
       "name": "Cam Ward",
       "position": "QB",
       "rosterId": 6,
-      "startedPoints": 41.24,
+      "startedPoints": 43.8,
       "starts": 3,
       "weekPoints": 20.54
      }
@@ -19087,7 +19087,7 @@
       "name": "Brock Purdy",
       "position": "QB",
       "rosterId": 4,
-      "startedPoints": 256.44,
+      "startedPoints": 251.92,
       "starts": 12,
       "weekPoints": null
      }
@@ -19399,7 +19399,7 @@
     "name": "Brock Purdy",
     "position": "QB",
     "rosterId": 4,
-    "startedPoints": 256.44,
+    "startedPoints": 251.92,
     "starts": 12,
     "weekPoints": null,
     "week": 1,
@@ -19730,14 +19730,14 @@
     "waiverWins": 12,
     "freeAgents": 9,
     "trades": 0,
-    "pickupPoints": 558.72
+    "pickupPoints": 554.2
    },
    "6": {
     "waiverClaims": 15,
     "waiverWins": 7,
     "freeAgents": 19,
     "trades": 0,
-    "pickupPoints": 337.92
+    "pickupPoints": 340.48
    },
    "2": {
     "waiverClaims": 34,
