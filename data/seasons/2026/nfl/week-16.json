@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-12-29T00:30:26.029365+00:00",
+  "generatedAt": "2026-12-29T07:34:48.937558+00:00",
   "season": 2026,
   "week": 16,
-  "complete": false,
+  "complete": true,
   "games": [
-    {
-      "espnId": "401873155",
-      "name": "NYG @ DET",
-      "kickoff": "2026-12-29T01:15Z",
-      "home": "DET",
-      "away": "NYG",
-      "homeScore": 0,
-      "awayScore": 0,
-      "final": false
-    },
     {
       "espnId": "401873140",
       "name": "HOU @ PHI",
@@ -162,6 +152,16 @@
       "away": "JAX",
       "homeScore": 24,
       "awayScore": 30,
+      "final": true
+    },
+    {
+      "espnId": "401873155",
+      "name": "NYG @ DET",
+      "kickoff": "2026-12-29T01:15Z",
+      "home": "DET",
+      "away": "NYG",
+      "homeScore": 17,
+      "awayScore": 10,
       "final": true
     }
   ],
@@ -725,6 +725,61 @@
       "team": "CLE",
       "opponent": "BAL",
       "date": "2026-12-27"
+    },
+    "11632": {
+      "team": "NYG",
+      "opponent": "DET",
+      "date": "2026-12-28"
+    },
+    "12481": {
+      "team": "NYG",
+      "opponent": "DET",
+      "date": "2026-12-28"
+    },
+    "9221": {
+      "team": "DET",
+      "opponent": "NYG",
+      "date": "2026-12-28"
+    },
+    "7547": {
+      "team": "DET",
+      "opponent": "NYG",
+      "date": "2026-12-28"
+    },
+    "8131": {
+      "team": "NYG",
+      "opponent": "DET",
+      "date": "2026-12-28"
+    },
+    "3163": {
+      "team": "DET",
+      "opponent": "NYG",
+      "date": "2026-12-28"
+    },
+    "6130": {
+      "team": "NYG",
+      "opponent": "DET",
+      "date": "2026-12-28"
+    },
+    "DET": {
+      "team": "DET",
+      "opponent": "NYG",
+      "date": "2026-12-28"
+    },
+    "10859": {
+      "team": "DET",
+      "opponent": "NYG",
+      "date": "2026-12-28"
+    },
+    "11539": {
+      "team": "DET",
+      "opponent": "NYG",
+      "date": "2026-12-28"
+    },
+    "8148": {
+      "team": "DET",
+      "opponent": "NYG",
+      "date": "2026-12-28"
     }
   }
 }

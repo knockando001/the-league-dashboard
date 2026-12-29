@@ -1,0 +1,169 @@
+{
+  "generatedAt": "2026-12-29T07:34:49.001281+00:00",
+  "season": 2026,
+  "week": 17,
+  "complete": false,
+  "games": [
+    {
+      "espnId": "401873156",
+      "name": "BAL @ CIN",
+      "kickoff": "2027-01-01T01:15Z",
+      "home": "CIN",
+      "away": "BAL",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873160",
+      "name": "WSH @ JAX",
+      "kickoff": "2027-01-02T21:30Z",
+      "home": "JAX",
+      "away": "WAS",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873158",
+      "name": "KC @ LAC",
+      "kickoff": "2027-01-03T01:00Z",
+      "home": "LAC",
+      "away": "KC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873164",
+      "name": "NO @ ATL",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "ATL",
+      "away": "NO",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873162",
+      "name": "IND @ CLE",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "CLE",
+      "away": "IND",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873165",
+      "name": "NYG @ DAL",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "DAL",
+      "away": "NYG",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873166",
+      "name": "PIT @ TEN",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "TEN",
+      "away": "PIT",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873161",
+      "name": "BUF @ MIA",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "MIA",
+      "away": "BUF",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873163",
+      "name": "MIN @ NYJ",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "NYJ",
+      "away": "MIN",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873159",
+      "name": "LAR @ TB",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "TB",
+      "away": "LAR",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873167",
+      "name": "SEA @ CAR",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "CAR",
+      "away": "SEA",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873168",
+      "name": "LV @ ARI",
+      "kickoff": "2027-01-03T21:05Z",
+      "home": "ARI",
+      "away": "LV",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873169",
+      "name": "DET @ CHI",
+      "kickoff": "2027-01-03T21:25Z",
+      "home": "CHI",
+      "away": "DET",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873170",
+      "name": "PHI @ SF",
+      "kickoff": "2027-01-03T21:25Z",
+      "home": "SF",
+      "away": "PHI",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873157",
+      "name": "DEN @ NE",
+      "kickoff": "2027-01-04T01:20Z",
+      "home": "NE",
+      "away": "DEN",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    },
+    {
+      "espnId": "401873171",
+      "name": "HOU @ GB",
+      "kickoff": "2027-01-05T01:15Z",
+      "home": "GB",
+      "away": "HOU",
+      "homeScore": 0,
+      "awayScore": 0,
+      "final": false
+    }
+  ],
+  "players": {}
+}
