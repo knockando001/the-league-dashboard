@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T09:14:02.547000+00:00",
+ "generatedAt": "2026-12-29T17:46:06.161460+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 17,
@@ -12592,7 +12592,7 @@
      "position": "DEF",
      "rosterId": 1,
      "startedPoints": 17.0,
-     "starts": 2,
+     "starts": 1,
      "weekPoints": 17.0,
      "type": "waiver",
      "team": "Zamek Pancerne Dziki"
@@ -12748,8 +12748,8 @@
          "points": 0.0
         },
         {
-         "playerId": "12527",
-         "name": "Ashton Jeanty",
+         "playerId": "9221",
+         "name": "Jahmyr Gibbs",
          "position": "RB",
          "points": 0.0
         }
@@ -13385,7 +13385,7 @@
       "position": "DEF",
       "rosterId": 1,
       "startedPoints": 17.0,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 17.0
      }
     ],
@@ -15413,7 +15413,7 @@
       "position": "DEF",
       "rosterId": 1,
       "startedPoints": 0.0,
-      "starts": 0,
+      "starts": 1,
       "weekPoints": null
      }
     ],
@@ -17234,7 +17234,7 @@
       "position": "RB",
       "rosterId": 1,
       "startedPoints": 87.9,
-      "starts": 5,
+      "starts": 6,
       "weekPoints": null
      }
     ],
@@ -19971,7 +19971,7 @@
     "position": "RB",
     "rosterId": 1,
     "startedPoints": 87.9,
-    "starts": 5,
+    "starts": 6,
     "weekPoints": null,
     "week": 5,
     "type": "waiver",

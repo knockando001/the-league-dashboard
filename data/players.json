@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:51:08.636528+00:00",
+  "generatedAt": "2026-12-29T17:46:04.152791+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -2501,7 +2501,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "WAS",
       "active": true
     },
     "3338": {
@@ -3968,7 +3968,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": "MIA",
+      "team": null,
       "active": true
     },
     "5169": {
@@ -19005,12 +19005,12 @@
       "active": true
     },
     "13850": {
-      "name": "Octavian Smith",
+      "name": "Octavian Smith Jr.",
       "position": "WR",
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "BAL",
       "active": true
     },
     "1865": {
@@ -20243,7 +20243,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "SEA",
+      "team": null,
       "active": true
     },
     "5162": {
@@ -25708,7 +25708,7 @@
       "fantasyPositions": [
         "RB"
       ],
-      "team": "MIA",
+      "team": null,
       "active": true
     },
     "11583": {
@@ -35493,7 +35493,7 @@
       "fantasyPositions": [
         "TE"
       ],
-      "team": null,
+      "team": "BUF",
       "active": true
     },
     "13306": {
