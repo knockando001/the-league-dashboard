@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-16-01",
+ "date": "2026-12-16",
+ "edition": "2026-12-16-podsumowanie",
+ "outlet": "8SPN",
+ "outletStyle": "o1",
+ "author": {
+  "name": "Reporter 8SPN",
+  "photo": "posts/autorzy/48f01b07c4.jpg"
+ },
+ "kicker": "Stan półfinałów",
+ "title": "Po pierwszej z dwóch kolejek",
+ "byline": "8SPN Fantasy · wyniki oficjalne week 14, o awansie decyduje suma punktów z week 14 i 15",
+ "lead": null,
+ "cover": null,
+ "variant": null,
+ "body": "<h3 class=\"tbl-title\">Półfinały</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Mecz</th><th>Po week 14</th><th>Prowadzi</th><th>Różnica</th></tr></thead>\n    <tbody>\n      <tr class=\"top\"><td>Zamek (1) – Vegablanca (4)</td><td>100,08 : 111,84</td><td><b>Vegablanca</b></td><td>11,76</td></tr>\n      <tr class=\"top\"><td>Gdynia (2) – Agroplon (3)</td><td>126,28 : 78,74</td><td><b>Gdynia</b></td><td>47,54</td></tr>\n    </tbody>\n  </table></div>\n\n  <h3 class=\"tbl-title\">Dolna drabinka</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Mecz</th><th>Po week 14</th><th>Prowadzi</th><th>Różnica</th></tr></thead>\n    <tbody>\n      <tr><td>Flota (5) – Kiki (8)</td><td>95,58 : 74,76</td><td>Flota</td><td>20,82</td></tr>\n      <tr><td>Potęga (6) – DonTeam (7)</td><td>114,06 : 132,00</td><td>DonTeam</td><td>17,94</td></tr>\n    </tbody>\n  </table></div>\n  <p style=\"font-size:13px;color:var(--muted)\">Druga kolejka półfinałów to week 15, start w czwartek. Finał i mecz o trzecie miejsce w week 16 i 17.</p>"
+}

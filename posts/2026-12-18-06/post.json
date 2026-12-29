@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-18-06",
+ "date": "2026-12-18",
+ "edition": "2026-12-18-zapowiedz",
+ "outlet": "Pro Futbol Tok",
+ "outletStyle": "o5",
+ "author": {
+  "name": "Researcherka Pro Futbol Tok",
+  "photo": "posts/autorzy/2ed86a409f.jpg"
+ },
+ "kicker": "Co by było, gdyby",
+ "title": "Tabela, której nigdy nie było: sezon z czternastą kolejką dawał playoffy Potędze",
+ "byline": "Dział researchu Pro Futbol Tok · zabawa na prawdziwych wynikach week 14",
+ "lead": "Liga długo nie mogła ustalić, czy sezon zasadniczy ma trzynaście czy czternaście kolejek. Sprawdziliśmy, co dałaby czternasta. POTĘGA SKOŃCZYŁABY NA CZWARTYM MIEJSCU I GRAŁA TERAZ W PÓŁFINALE Z ZAMKIEM. O…",
+ "cover": null,
+ "variant": null,
+ "body": "<p class=\"lede-p\">Liga długo nie mogła ustalić, czy sezon zasadniczy ma trzynaście czy czternaście kolejek. Sprawdziliśmy, co dałaby czternasta. <span class=\"caps\">POTĘGA SKOŃCZYŁABY NA CZWARTYM MIEJSCU I GRAŁA TERAZ W PÓŁFINALE Z ZAMKIEM.</span> O awansie zdecydowałoby nieco ponad dziesięć punktów w całym sezonie.</p>\n\n  <h3 class=\"tbl-title\">Mecze czternastej kolejki według pierwotnego terminarza</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Zwycięzca</th><th>Przegrany</th><th>Wynik</th></tr></thead>\n    <tbody>\n      <tr><td>Zamek</td><td>Kiki</td><td>100,08 : 74,76</td></tr>\n      <tr><td>DonTeam</td><td>Vegablanca</td><td>132,00 : 111,84</td></tr>\n      <tr><td>Potęga</td><td>Flota</td><td>114,06 : 95,58</td></tr>\n      <tr><td>Gdynia</td><td>Agroplon</td><td>126,28 : 78,74</td></tr>\n    </tbody>\n  </table></div>\n\n  <h3 class=\"tbl-title\">Tabela po czternastu kolejkach, wersja alternatywna</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>#</th><th>Drużyna</th><th>Bilans</th><th>PF</th></tr></thead>\n    <tbody>\n      <tr><td>1</td><td>Zamek</td><td>10-4</td><td>1681,00</td></tr>\n      <tr><td>2</td><td>Gdynia</td><td>9-5</td><td>1543,88</td></tr>\n      <tr><td>3</td><td>Agroplon</td><td>8-6</td><td>1373,98</td></tr>\n      <tr class=\"top\"><td><b>4</b></td><td><b>Potęga</b></td><td><b>7-7</b></td><td><b>1371,78</b></td></tr>\n      <tr><td>5</td><td>Vegablanca</td><td>7-7</td><td>1361,66</td></tr>\n      <tr><td>6</td><td>Flota</td><td>6-8</td><td>1496,14</td></tr>\n      <tr><td>7</td><td>DonTeam</td><td>6-8</td><td>1263,64</td></tr>\n      <tr><td>8</td><td>Kiki</td><td>3-11</td><td>1253,76</td></tr>\n    </tbody>\n  </table></div>\n\n  <p>Kielce drugi tydzień z rzędu rozdałyby czwarte miejsce. W trzynastej kolejce zabrały je Potędze wygraną różnicą czterech punktów, w czternastej oddałyby jej z powrotem.</p>\n\n  <p style=\"font-size:13px;color:var(--muted)\">Pary pochodzą z terminarza, który Sleeper pokazywał dla week 14 przed ustawieniem drabinki playoffów. Wyniki są prawdziwe, ale przy innym rywalu i innej stawce menedżerowie mogliby wystawić inne składy.</p>"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-22-01",
+ "date": "2026-12-22",
+ "edition": "2026-12-22-podsumowanie",
+ "outlet": "8SPN",
+ "outletStyle": "o1",
+ "author": {
+  "name": "Reporter 8SPN",
+  "photo": "posts/autorzy/48f01b07c4.jpg"
+ },
+ "kicker": "Wyniki półfinałów",
+ "title": "Suma dwóch kolejek i pary na finał",
+ "byline": "8SPN Fantasy · wyniki oficjalne week 14 i 15, wyniki z poszczególnych kolejek w termometrze niżej",
+ "lead": null,
+ "cover": null,
+ "variant": null,
+ "body": "<h3 class=\"tbl-title\">Półfinały</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Awans</th><th>Odpada</th><th>Suma dwóch kolejek</th></tr></thead>\n    <tbody>\n      <tr class=\"top\"><td><b>Zamek (1)</b></td><td>Vegablanca (4)</td><td style=\"white-space:nowrap\"><b>274,52 : 182,84</b></td></tr>\n      <tr class=\"top\"><td><b>Gdynia (2)</b></td><td>Agroplon (3)</td><td style=\"white-space:nowrap\"><b>222,56 : 159,74</b></td></tr>\n    </tbody>\n  </table></div>\n\n  <h3 class=\"tbl-title\">Dolna drabinka</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Wygrywa</th><th>Przegrywa</th><th>Suma dwóch kolejek</th></tr></thead>\n    <tbody>\n      <tr><td><b>Potęga (6)</b></td><td>DonTeam (7)</td><td style=\"white-space:nowrap\"><b>240,56 : 236,14</b></td></tr>\n      <tr><td><b>Flota (5)</b></td><td>Kiki (8)</td><td style=\"white-space:nowrap\"><b>210,38 : 138,32</b></td></tr>\n    </tbody>\n  </table></div>\n\n  <h3 class=\"tbl-title\">Ostatnia runda, week 16 i 17</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Stawka</th><th>Mecz</th></tr></thead>\n    <tbody>\n      <tr class=\"top\"><td><b>Finał</b></td><td><b>Zamek – Gdynia</b></td></tr>\n      <tr><td>Trzecie miejsce</td><td>Vegablanca – Agroplon</td></tr>\n      <tr><td>Dolna drabinka</td><td>Flota – Potęga</td></tr>\n      <tr><td>Dolna drabinka</td><td>DonTeam – Kiki</td></tr>\n    </tbody>\n  </table></div>\n  <p style=\"font-size:13px;color:var(--muted)\">Ostatnia runda też trwa dwie kolejki i liczy się suma punktów. Pierwszy mecz week 16 w czwartek, w Wigilię.</p>"
+}

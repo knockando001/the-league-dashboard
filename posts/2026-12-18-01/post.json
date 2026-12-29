@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-18-01",
+ "date": "2026-12-18",
+ "edition": "2026-12-18-zapowiedz",
+ "outlet": "8SPN",
+ "outletStyle": "o1",
+ "author": {
+  "name": "Reporter 8SPN",
+  "photo": "posts/autorzy/48f01b07c4.jpg"
+ },
+ "kicker": "Stan po czwartku",
+ "title": "Półfinały w sumie dwóch kolejek",
+ "byline": "8SPN Fantasy · week 14 plus czwartkowy mecz week 15, o awansie decyduje suma punktów",
+ "lead": null,
+ "cover": null,
+ "variant": null,
+ "body": "<h3 class=\"tbl-title\">Półfinały</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Mecz</th><th>Suma po czwartku</th><th>Różnica</th><th>Zostało zawodników</th></tr></thead>\n    <tbody>\n      <tr class=\"top\"><td>Zamek (1) – Vegablanca (4)</td><td>109,88 : 111,84</td><td>1,96 dla Vegablanki</td><td>8 : 9</td></tr>\n      <tr class=\"top\"><td>Gdynia (2) – Agroplon (3)</td><td>168,06 : 78,74</td><td>89,32 dla Gdyni</td><td>7 : 9</td></tr>\n    </tbody>\n  </table></div>\n\n  <h3 class=\"tbl-title\">Dolna drabinka</h3>\n  <div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Mecz</th><th>Suma po czwartku</th><th>Różnica</th><th>Zostało zawodników</th></tr></thead>\n    <tbody>\n      <tr><td>Flota (5) – Kiki (8)</td><td>95,58 : 74,76</td><td>20,82 dla Floty</td><td>9 : 9</td></tr>\n      <tr><td>Potęga (6) – DonTeam (7)</td><td>114,06 : 135,90</td><td>21,84 dla Kielc</td><td>9 : 7</td></tr>\n    </tbody>\n  </table></div>\n  <p style=\"font-size:13px;color:var(--muted)\">Składy według stanu z piątku, menedżerowie mogą je jeszcze zmienić. Finał i mecz o trzecie miejsce w week 16 i 17.</p>"
+}

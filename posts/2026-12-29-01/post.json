@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-29-01",
+ "date": "2026-12-29",
+ "edition": "2026-12-29-podsumowanie",
+ "outlet": "8SPN",
+ "outletStyle": "o1",
+ "author": {
+  "name": "Reporter 8SPN",
+  "photo": "posts/autorzy/48f01b07c4.jpg"
+ },
+ "kicker": "Stan finałów",
+ "title": "Po pierwszej z dwóch kolejek",
+ "byline": "8SPN Fantasy · wyniki oficjalne week 16, o wszystkim decyduje suma z week 16 i 17",
+ "lead": null,
+ "cover": null,
+ "variant": null,
+ "body": "<div class=\"tbl-wrap\"><table class=\"tbl\">\n    <thead><tr><th>Stawka</th><th>Mecz</th><th>Po week 16</th><th>Różnica</th></tr></thead>\n    <tbody>\n      <tr class=\"top\"><td><b>Finał</b></td><td><b>Zamek z Gdynią</b></td><td style=\"white-space:nowrap\"><b>114,06 : 80,96</b></td><td>33,10</td></tr>\n      <tr><td>Trzecie miejsce</td><td>Agroplon z Vegablanką</td><td style=\"white-space:nowrap\">95,50 : 90,38</td><td>5,12</td></tr>\n      <tr><td>Dolna drabinka</td><td>Potęga z Flotą</td><td style=\"white-space:nowrap\">105,18 : 76,60</td><td>28,58</td></tr>\n      <tr><td>Dolna drabinka</td><td>DonTeam z Kiki</td><td style=\"white-space:nowrap\">84,94 : 84,76</td><td><b>0,18</b></td></tr>\n    </tbody>\n  </table></div>\n  <p style=\"font-size:13px;color:var(--muted)\">W każdej parze jako pierwsza podana jest drużyna prowadząca. Week 17 zaczyna się w czwartek, w sylwestra, a kończy w poniedziałek 4 stycznia.</p>"
+}
