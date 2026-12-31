@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T02:16:52.258717+00:00",
+ "generatedAt": "2026-12-31T11:58:46.583319+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 17,
@@ -12784,9 +12784,9 @@
          "points": 0.0
         },
         {
-         "playerId": "11435",
-         "name": "Emanuel Wilson",
-         "position": "RB",
+         "playerId": "0",
+         "name": "0",
+         "position": null,
          "points": 0.0
         }
        ],
@@ -12991,8 +12991,8 @@
          "points": 0.0
         },
         {
-         "playerId": "5850",
-         "name": "Josh Jacobs",
+         "playerId": "11579",
+         "name": "Audric Estime",
          "position": "RB",
          "points": 0.0
         }
@@ -13235,6 +13235,68 @@
  "transactions": {
   "feed": [
    {
+    "transactionId": "1444274841673809920",
+    "week": 17,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798704464885,
+    "rosterIds": [
+     3
+    ],
+    "adds": [
+     {
+      "playerId": "11579",
+      "name": "Audric Estime",
+      "position": "RB",
+      "rosterId": 3,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "12534",
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "rosterId": 3
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
+    "transactionId": "1444273635677188096",
+    "week": 17,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798704177353,
+    "rosterIds": [
+     3
+    ],
+    "adds": [
+     {
+      "playerId": "BUF",
+      "name": "Buffalo Bills",
+      "position": "DEF",
+      "rosterId": 3,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "BAL",
+      "name": "Baltimore Ravens",
+      "position": "DEF",
+      "rosterId": 3
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
+   {
     "transactionId": "1442606078842916864",
     "week": 16,
     "type": "free_agent",
@@ -13447,7 +13509,7 @@
       "position": "DEF",
       "rosterId": 3,
       "startedPoints": 11.0,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 11.0
      }
     ],
@@ -14860,7 +14922,7 @@
       "position": "DEF",
       "rosterId": 3,
       "startedPoints": 11.0,
-      "starts": 1,
+      "starts": 2,
       "weekPoints": null
      }
     ],
@@ -16996,7 +17058,7 @@
       "position": "RB",
       "rosterId": 3,
       "startedPoints": 52.4,
-      "starts": 5,
+      "starts": 4,
       "weekPoints": null
      }
     ],
@@ -20224,7 +20286,7 @@
    "3": {
     "waiverClaims": 14,
     "waiverWins": 9,
-    "freeAgents": 24,
+    "freeAgents": 26,
     "trades": 0,
     "pickupPoints": 571.28
    },
