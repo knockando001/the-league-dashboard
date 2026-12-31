@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:35:34.961270+00:00",
+  "generatedAt": "2026-12-31T19:44:51.810327+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -15221,7 +15221,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "JAX",
+      "team": null,
       "active": true
     },
     "3063": {
@@ -20036,7 +20036,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "SEA",
+      "team": "PHI",
       "active": true
     },
     "7568": {
@@ -20243,7 +20243,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": null,
+      "team": "SEA",
       "active": true
     },
     "5162": {
@@ -33333,7 +33333,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "PIT",
+      "team": null,
       "active": true
     },
     "6036": {
@@ -37501,7 +37501,7 @@
       "fantasyPositions": [
         "WR"
       ],
-      "team": "CIN",
+      "team": null,
       "active": true
     },
     "1215": {

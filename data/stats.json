@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:58:46.583319+00:00",
+ "generatedAt": "2026-12-31T19:44:53.663337+00:00",
  "season": 2026,
  "leagueName": "The League",
  "currentWeek": 17,
@@ -12784,9 +12784,9 @@
          "points": 0.0
         },
         {
-         "playerId": "0",
-         "name": "0",
-         "position": null,
+         "playerId": "12495",
+         "name": "Ollie Gordon II",
+         "position": "RB",
          "points": 0.0
         }
        ],
@@ -13027,8 +13027,8 @@
          "points": 0.0
         },
         {
-         "playerId": "7543",
-         "name": "Travis Etienne Jr.",
+         "playerId": "9506",
+         "name": "Sean Tucker",
          "position": "RB",
          "points": 0.0
         }
@@ -13234,6 +13234,37 @@
  ],
  "transactions": {
   "feed": [
+   {
+    "transactionId": "1444406549584809984",
+    "week": 17,
+    "type": "free_agent",
+    "status": "complete",
+    "time": 1798735866498,
+    "rosterIds": [
+     7
+    ],
+    "adds": [
+     {
+      "playerId": "KC",
+      "name": "Kansas City Chiefs",
+      "position": "DEF",
+      "rosterId": 7,
+      "startedPoints": 0.0,
+      "starts": 1,
+      "weekPoints": 0.0
+     }
+    ],
+    "drops": [
+     {
+      "playerId": "HOU",
+      "name": "Houston Texans",
+      "position": "DEF",
+      "rosterId": 7
+     }
+    ],
+    "waiverBid": null,
+    "draftPicks": []
+   },
    {
     "transactionId": "1444274841673809920",
     "week": 17,
@@ -13540,7 +13571,7 @@
       "position": "DEF",
       "rosterId": 4,
       "startedPoints": 13.32,
-      "starts": 2,
+      "starts": 1,
       "weekPoints": 13.32
      }
     ],
@@ -13571,7 +13602,7 @@
       "position": "DEF",
       "rosterId": 7,
       "startedPoints": 18.96,
-      "starts": 3,
+      "starts": 2,
       "weekPoints": 7.96
      }
     ],
@@ -20293,7 +20324,7 @@
    "7": {
     "waiverClaims": 19,
     "waiverWins": 15,
-    "freeAgents": 12,
+    "freeAgents": 13,
     "trades": 0,
     "pickupPoints": 631.12
    },
