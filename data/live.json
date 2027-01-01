@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:58:21.746386+00:00",
+  "generatedAt": "2027-01-01T23:27:56.470897+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,10 +79,10 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
-    "shard": 125,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 125,
     "scoring_settings": {
       "sack": 1.0,
       "qb_hit": 0.0,
@@ -245,11 +245,6 @@
     "last_pinned_message_id": "1398407155169656845",
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -268,13 +263,18 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
     "week": 17,
-    "season_type": "regular",
-    "season": "2026",
     "leg": 17,
+    "season": "2026",
+    "season_type": "regular",
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -441,7 +441,7 @@
         "8167",
         "12526",
         "4217",
-        "11586",
+        "12527",
         "11786",
         "SF"
       ]
@@ -13520,7 +13520,7 @@
             "points": 0.0
           },
           {
-            "playerId": "11586",
+            "playerId": "12527",
             "points": 0.0
           },
           {
@@ -13538,15 +13538,15 @@
             "points": 0.0
           },
           {
+            "playerId": "11586",
+            "points": 0.0
+          },
+          {
             "playerId": "12512",
             "points": 0.0
           },
           {
             "playerId": "12517",
-            "points": 0.0
-          },
-          {
-            "playerId": "12527",
             "points": 0.0
           },
           {
@@ -20805,12 +20805,12 @@
         "adds": {
           "KC": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "HOU": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -20831,12 +20831,12 @@
         "adds": {
           "11579": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "12534": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -20857,12 +20857,12 @@
         "adds": {
           "BUF": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "BAL": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
