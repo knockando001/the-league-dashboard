@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:15:26.036816+00:00",
+  "generatedAt": "2027-01-01T07:28:51.341526+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,6 +79,7 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
+    "last_message_id": "1444406549723250688",
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
@@ -233,7 +234,6 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "last_message_id": "1444406549723250688",
     "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -243,8 +243,13 @@
     "last_message_text_map": null,
     "last_message_time": 1798735866532,
     "last_pinned_message_id": "1398407155169656845",
-    "last_read_id": null,
     "previous_league_id": null,
+    "last_read_id": null,
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -263,11 +268,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -13594,12 +13594,12 @@
         "ownerId": "1397712793855139840",
         "ownerName": "Saszewski",
         "teamName": "Vegablanca Boars",
-        "points": 0.0,
+        "points": 32.6,
         "customPoints": null,
         "starters": [
           {
             "playerId": "6770",
-            "points": 0.0
+            "points": 32.6
           },
           {
             "playerId": "7611",
@@ -13649,11 +13649,11 @@
           },
           {
             "playerId": "3198",
-            "points": 0.0
+            "points": 23.7
           },
           {
             "playerId": "5995",
-            "points": 0.0
+            "points": 9.0
           },
           {
             "playerId": "7042",
@@ -13670,10 +13670,10 @@
           "12533": 0.0,
           "13345": 0.0,
           "3163": 0.0,
-          "3198": 0.0,
+          "3198": 23.7,
           "3451": 0.0,
-          "5995": 0.0,
-          "6770": 0.0,
+          "5995": 9.0,
+          "6770": 32.6,
           "7042": 0.0,
           "7611": 0.0,
           "8112": 0.0,
@@ -13691,7 +13691,7 @@
         "ownerId": "1395937838859579392",
         "ownerName": "knockando",
         "teamName": "Flota Oksywie",
-        "points": 0.0,
+        "points": 10.6,
         "customPoints": null,
         "starters": [
           {
@@ -13712,7 +13712,7 @@
           },
           {
             "playerId": "6801",
-            "points": 0.0
+            "points": 10.6
           },
           {
             "playerId": "11604",
@@ -13772,7 +13772,7 @@
           "5850": 0.0,
           "5872": 0.0,
           "5947": 0.0,
-          "6801": 0.0,
+          "6801": 10.6,
           "6804": 0.0,
           "7588": 0.0,
           "8138": 0.0,
@@ -13788,7 +13788,7 @@
         "ownerId": "1398407279245524992",
         "ownerName": "kiler7775",
         "teamName": "Gdynia Moustache Admirers",
-        "points": 0.0,
+        "points": 15.9,
         "customPoints": null,
         "starters": [
           {
@@ -13809,7 +13809,7 @@
           },
           {
             "playerId": "9997",
-            "points": 0.0
+            "points": 15.9
           },
           {
             "playerId": "12518",
@@ -13877,7 +13877,7 @@
           "8183": 0.0,
           "8408": 0.0,
           "9488": 0.0,
-          "9997": 0.0,
+          "9997": 15.9,
           "DEN": 0.0,
           "LAC": 0.0
         }
@@ -13949,7 +13949,7 @@
           },
           {
             "playerId": "5012",
-            "points": 0.0
+            "points": 1.2
           },
           {
             "playerId": "6130",
@@ -13970,7 +13970,7 @@
           "13276": 0.0,
           "13346": 0.0,
           "4984": 0.0,
-          "5012": 0.0,
+          "5012": 1.2,
           "5846": 0.0,
           "6083": 0.0,
           "6130": 0.0,
@@ -14084,7 +14084,7 @@
         "ownerId": "1398370307936354304",
         "ownerName": "PotegaWesiory",
         "teamName": "Potega Wesiory",
-        "points": 0.0,
+        "points": 54.5,
         "customPoints": null,
         "starters": [
           {
@@ -14101,7 +14101,7 @@
           },
           {
             "playerId": "7564",
-            "points": 0.0
+            "points": 36.5
           },
           {
             "playerId": "8137",
@@ -14117,7 +14117,7 @@
           },
           {
             "playerId": "7839",
-            "points": 0.0
+            "points": 18.0
           },
           {
             "playerId": "KC",
@@ -14151,7 +14151,7 @@
           },
           {
             "playerId": "9224",
-            "points": 0.0
+            "points": 4.2
           },
           {
             "playerId": "9487",
@@ -14166,13 +14166,13 @@
           "4983": 0.0,
           "5859": 0.0,
           "7543": 0.0,
-          "7564": 0.0,
+          "7564": 36.5,
           "7594": 0.0,
-          "7839": 0.0,
+          "7839": 18.0,
           "8131": 0.0,
           "8137": 0.0,
           "8228": 0.0,
-          "9224": 0.0,
+          "9224": 4.2,
           "9487": 0.0,
           "9506": 0.0,
           "KC": 0.0
@@ -14186,7 +14186,7 @@
         "ownerId": "1398643051898880000",
         "ownerName": "Janaka7",
         "teamName": "Kiki Owls",
-        "points": 0.0,
+        "points": 2.5,
         "customPoints": null,
         "starters": [
           {
@@ -14211,7 +14211,7 @@
           },
           {
             "playerId": "4993",
-            "points": 0.0
+            "points": 2.5
           },
           {
             "playerId": "12499",
@@ -14264,7 +14264,7 @@
           "12499": 0.0,
           "4046": 0.0,
           "4199": 0.0,
-          "4993": 0.0,
+          "4993": 2.5,
           "7525": 0.0,
           "7547": 0.0,
           "7600": 0.0,
