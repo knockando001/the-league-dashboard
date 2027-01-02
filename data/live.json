@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:27:56.470897+00:00",
+  "generatedAt": "2027-01-02T05:19:45.248001+00:00",
   "leagueId": "1397593463293239296",
   "season": "2026",
   "status": "post_season",
@@ -79,6 +79,7 @@
     "avatar": "8da7991069e3a7217718ff56366005c6",
     "company_id": null,
     "league_id": "1397593463293239296",
+    "last_message_id": "1444406549723250688",
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
@@ -233,7 +234,6 @@
       "st_ff": 0.0,
       "idp_tkl_ast": 0.0
     },
-    "last_message_id": "1444406549723250688",
     "draft_id": "1397593466170523648",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -243,8 +243,13 @@
     "last_message_text_map": null,
     "last_message_time": 1798735866532,
     "last_pinned_message_id": "1398407155169656845",
-    "last_read_id": null,
     "previous_league_id": null,
+    "last_read_id": null,
+    "bracket_id": 1436273869735366656,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1436273869739560960,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -263,11 +268,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1436273869735366656,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1436273869739560960,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nflState": {
@@ -516,12 +516,12 @@
         "NYJ"
       ],
       "starters": [
-        "12522",
+        "7523",
         "6790",
         "6813",
         "6794",
-        "6786",
-        "7694",
+        "11632",
+        "10236",
         "5967",
         "5119",
         "NYJ"
@@ -14007,7 +14007,7 @@
             "points": 0.0
           },
           {
-            "playerId": "6786",
+            "playerId": "11632",
             "points": 0.0
           },
           {
@@ -14029,10 +14029,6 @@
         ],
         "bench": [
           {
-            "playerId": "11632",
-            "points": 0.0
-          },
-          {
             "playerId": "11792",
             "points": 0.0
           },
@@ -14046,6 +14042,10 @@
           },
           {
             "playerId": "4866",
+            "points": 0.0
+          },
+          {
+            "playerId": "6786",
             "points": 0.0
           },
           {
